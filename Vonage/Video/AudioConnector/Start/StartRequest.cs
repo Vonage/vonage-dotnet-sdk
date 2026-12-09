@@ -86,6 +86,13 @@ public record WebSocket(
     [JsonConverter(typeof(MaybeJsonConverter<AudioTransport>))]
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingDefault)]
     public Maybe<AudioTransport> AudioTransport { get; init; }
+
+    /// <summary>
+    ///     Selects which streams the WebSocket subscribes to.
+    /// </summary>
+    [JsonConverter(typeof(EnumDescriptionJsonConverter<SubscritionModes>))]
+    [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingDefault)]
+    public SubscritionModes SubscriptionMode { get; init; }
 }
 
 /// <summary>
@@ -170,4 +177,28 @@ public enum SupportedAudioRates
     ///     24000Hz
     /// </summary>
     AUDIO_RATE_24000Hz = 24000,
+}
+
+/// <summary>
+///     Defines the supported WebSocket subscription modes.
+/// </summary>
+public enum SubscritionModes
+{
+    /// <summary>
+    ///     Subscribes to the selected streams.
+    /// </summary>
+    [Description("selected")]
+    Selected = 1,
+
+    /// <summary>
+    ///     Subscribes to all streams.
+    /// </summary>
+    [Description("all")]
+    All,
+
+    /// <summary>
+    ///     Subscribes to no streams.
+    /// </summary>
+    [Description("none")]
+    None,
 }

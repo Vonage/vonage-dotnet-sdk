@@ -18,6 +18,7 @@ internal struct StartRequestBuilder : IBuilderForApplicationId, IBuilderForOptio
     private Guid applicationId = Guid.Empty;
     private SupportedAudioRates audioRate = SupportedAudioRates.AUDIO_RATE_8000Hz;
     private bool bidirectional;
+    private SubscritionModes subscriptionMode;
     private Maybe<AudioTransport> audioTransport;
     private string sessionId = string.Empty;
     private string token = string.Empty;
@@ -38,6 +39,7 @@ internal struct StartRequestBuilder : IBuilderForApplicationId, IBuilderForOptio
                 this.bidirectional)
             {
                 AudioTransport = this.audioTransport,
+                SubscriptionMode = this.subscriptionMode,
             },
         })
         .Map(InputEvaluation<StartRequest>.Evaluate)
@@ -66,6 +68,8 @@ internal struct StartRequestBuilder : IBuilderForApplicationId, IBuilderForOptio
     public IBuilderForOptional WithAudioRate(SupportedAudioRates value) => this with {audioRate = value};
     public IBuilderForOptional EnableBidirectionalAudio() => this with {bidirectional = true};
     public IBuilderForOptional WithAudioTransport(AudioTransport value) => this with {audioTransport = value};
+    public IBuilderForOptional WithSubscriptionMode(SubscritionModes value) =>
+        this with {subscriptionMode = value};
 
     public IBuilderForToken WithSessionId(string value) => this with {sessionId = value};
 
@@ -180,4 +184,11 @@ public interface IBuilderForOptional : IVonageRequestBuilder<StartRequest>
     /// <param name="value">The audio transport configuration.</param>
     /// <returns>The builder.</returns>
     IBuilderForOptional WithAudioTransport(AudioTransport value);
+
+    /// <summary>
+    ///     Sets the WebSocket subscription mode.
+    /// </summary>
+    /// <param name="value">The subscription mode.</param>
+    /// <returns>The builder.</returns>
+    IBuilderForOptional WithSubscriptionMode(SubscritionModes value);
 }

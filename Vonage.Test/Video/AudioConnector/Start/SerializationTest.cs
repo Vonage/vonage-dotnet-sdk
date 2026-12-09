@@ -61,6 +61,7 @@ public class SerializationTest
             .WithStream("stream-1")
             .WithStream("stream-2")
             .WithAudioRate(SupportedAudioRates.AUDIO_RATE_16000Hz)
+            .WithSubscriptionMode(SupportedSubscritionModes.Selected)
             .EnableBidirectionalAudio()
             .WithAudioTransport(new AudioTransport
             {

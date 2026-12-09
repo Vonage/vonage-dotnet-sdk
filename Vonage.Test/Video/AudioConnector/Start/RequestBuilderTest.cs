@@ -101,6 +101,18 @@ public class RequestBuilderTest
             .Should()
             .BeSuccess(rate);
 
+    [Theory]
+    [InlineData(SupportedSubscritionModes.Selected)]
+    [InlineData(SupportedSubscritionModes.All)]
+    [InlineData(SupportedSubscritionModes.None)]
+    public void Build_ShouldSetSubscriptionMode(SupportedSubscritionModes mode) =>
+        this.BuildValidRequest()
+            .WithSubscriptionMode(mode)
+            .Create()
+            .Map(request => request.WebSocket.SubscriptionMode)
+            .Should()
+            .BeSuccess(mode);
+
     [Fact]
     public void Build_ShouldSetHeaders() =>
         this.BuildValidRequest()

@@ -13,6 +13,7 @@
     },
     "audioRate": 16000,
     "bidirectional": true,
+    "subscriptionMode": "selected",
     "audioTransport": {
       "transport": "json",
       "encoding": "base64",
