@@ -1,0 +1,26 @@
+Vonage.Test/Voice/Data/CreateCall-request.json
+  h_b0b759f4c5cf9e 49-50
+Vonage.Test/Voice/Data/CreateCallWithReturnCpsOnStartedFalse-request.json
+  h_b0b759f4c5cf9e 1-16
+Vonage.Test/Voice/Data/CreateCallWithoutReturnCpsOnStarted-request.json
+  h_b0b759f4c5cf9e 1-15
+Vonage.Test/Voice/VoiceTestData.cs
+  h_b0b759f4c5cf9e 42-51
+Vonage.Test/Voice/VoiceTests.cs
+  h_b0b759f4c5cf9e 75-102
+Vonage.Test/Vonage.Test.csproj
+  h_b0b759f4c5cf9e 1127-1132
+Vonage/Voice/CallCommand.cs
+  h_b0b759f4c5cf9e 80-85
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "1cd034d3816dfec708e66697da0c3675ffa8d9a7",
+  "prompts": {},
+  "humans": {
+    "h_b0b759f4c5cf9e": {
+      "author": "Chris Tankersley <chris@ctankersley.com>"
+    }
+  }
+}
