@@ -13,7 +13,6 @@
     },
     "audioRate": 16000,
     "bidirectional": true,
-    "subscriptionMode": "selected",
     "audioTransport": {
       "transport": "json",
       "encoding": "base64",
@@ -22,6 +21,7 @@
       "static_fields": {
         "call_id": "abc123"
       }
-    }
+    },
+    "subscriptionMode": "selected"
   }
 }
