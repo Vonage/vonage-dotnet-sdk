@@ -72,6 +72,34 @@ public class VoiceTests
         response.ShouldMatchExpectedCallResponse();
     }
 
+    [Fact]
+    public async Task CreateCallWithReturnCpsOnStartedFalse()
+    {
+        this.SetupCreateCallServer(this.helper.GetRequestJson());
+        var response = await this.context.VonageClient.VoiceClient
+            .CreateCallAsync(VoiceTestData.CreateMinimalCallCommand(false));
+        response.ShouldMatchExpectedCallResponse();
+    }
+
+    [Fact]
+    public async Task CreateCallWithoutReturnCpsOnStarted()
+    {
+        this.SetupCreateCallServer(this.helper.GetRequestJson());
+        var response = await this.context.VonageClient.VoiceClient
+            .CreateCallAsync(VoiceTestData.CreateMinimalCallCommand(null));
+        response.ShouldMatchExpectedCallResponse();
+    }
+
+    private void SetupCreateCallServer(string expectedRequestJson) =>
+        this.context.Server.Given(WireMock.RequestBuilders.Request.Create()
+                .WithPath(Endpoint)
+                .WithHeader("Authorization", this.context.ExpectedAuthorizationHeaderValue)
+                .WithBodyAsJson(expectedRequestJson)
+                .UsingPost())
+            .RespondWith(Response.Create()
+                .WithBody(this.helper.GetResponseJson(nameof(this.CreateCall)))
+                .WithStatusCode(HttpStatusCode.OK));
+
     private IVoiceClient SetupClient(VonageUrls.Region? region) =>
         region.HasValue
             ? this.context.VonageClient.VoiceClient.WithRegion(region.Value)

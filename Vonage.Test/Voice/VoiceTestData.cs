@@ -39,6 +39,16 @@ internal static class VoiceTestData
                 AdvancedMachineDetectionProperties.MachineDetectionBehavior.Continue,
                 AdvancedMachineDetectionProperties.MachineDetectionMode.Detect, 45),
             RandomFromNumber = true,
+            ReturnCpsOnStarted = true,
+        };
+
+    internal static CallCommand CreateMinimalCallCommand(bool? returnCpsOnStarted) =>
+        new CallCommand
+        {
+            To = new Endpoint[] {new PhoneEndpoint {Number = "14155550100"}},
+            From = new PhoneEndpoint {Number = "14155550100"},
+            AnswerUrl = new[] {"https://example.com/answer"},
+            ReturnCpsOnStarted = returnCpsOnStarted,
         };
 
     internal static CallSearchFilter CreateBasicCallSearchFilter() =>

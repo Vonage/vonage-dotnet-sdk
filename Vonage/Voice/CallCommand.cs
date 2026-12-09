@@ -78,6 +78,12 @@ public class CallCommand
     public uint? RingingTimer { get; set; }
 
     /// <summary>
+    ///     Set to <c>true</c> to include CPS usage details (cps_region_usage, cps_global_usage and cps_limit) in the "started" event webhook. When <c>false</c> or not set, the webhook is unchanged.
+    /// </summary>
+    [JsonProperty("return_cps_on_started", Order = 12)]
+    public bool? ReturnCpsOnStarted { get; set; }
+
+    /// <summary>
     ///     The destination endpoints to call. Supports phone numbers, SIP URIs, WebSocket endpoints, app users, and VBC extensions.
     /// </summary>
     [JsonProperty(Required = Required.Always, PropertyName = "to", Order = 0)]

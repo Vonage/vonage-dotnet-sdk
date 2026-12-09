@@ -1,0 +1,16 @@
+{
+  "to": [
+    {
+      "number": "14155550100",
+      "type": "phone"
+    }
+  ],
+  "from": {
+    "number": "14155550100",
+    "type": "phone"
+  },
+  "answer_url": [
+    "https://example.com/answer"
+  ],
+  "return_cps_on_started": false
+}
