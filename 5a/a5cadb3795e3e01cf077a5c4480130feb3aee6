@@ -1,0 +1,22 @@
+Vonage.Test/Voice/Data/Started.json
+  h_b0b759f4c5cf9e 1-9
+Vonage.Test/Voice/Data/StartedWithCps.json
+  h_b0b759f4c5cf9e 1-12
+Vonage.Test/Voice/WebhookStructsTest.cs
+  h_b0b759f4c5cf9e 182-208,382-401
+Vonage.Test/Vonage.Test.csproj
+  h_b0b759f4c5cf9e 1460-1465
+Vonage/Voice/EventWebhooks/Started.cs
+  h_b0b759f4c5cf9e 1-6,13-35
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "5aa5cadb3795e3e01cf077a5c4480130feb3aee6",
+  "prompts": {},
+  "humans": {
+    "h_b0b759f4c5cf9e": {
+      "author": "Chris Tankersley <chris@ctankersley.com>"
+    }
+  }
+}
