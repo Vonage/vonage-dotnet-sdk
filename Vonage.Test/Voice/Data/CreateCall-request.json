@@ -46,5 +46,6 @@
   },
   "length_timer": 1,
   "ringing_timer": 1,
-  "random_from_number": true
+  "random_from_number": true,
+  "return_cps_on_started": true
 }
