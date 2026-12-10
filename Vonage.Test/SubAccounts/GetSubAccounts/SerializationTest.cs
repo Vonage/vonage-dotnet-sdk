@@ -28,8 +28,8 @@ public class SerializationTest
             true,
             DateTimeOffset.Parse("2018-03-02T16:34:49Z"),
             false,
-            (decimal) 100.25,
-            (decimal) -100.25
+            100.25m,
+            -100.25m
         );
 
     public static Account[] GetExpectedSubAccounts() => new[]
@@ -41,7 +41,7 @@ public class SerializationTest
             false,
             DateTimeOffset.Parse("2018-03-02T17:34:49Z"),
             true,
-            (decimal) 1.25,
+            1.25m,
             15
         ),
     };

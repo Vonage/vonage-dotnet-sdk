@@ -26,7 +26,7 @@ public class SerializationTest
             false,
             DateTimeOffset.Parse("2018-03-02T17:34:49Z"),
             true,
-            (decimal) 1.25,
+            1.25m,
             15
         );
 
