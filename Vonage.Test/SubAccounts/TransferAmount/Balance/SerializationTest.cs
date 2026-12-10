@@ -20,7 +20,7 @@ public class SerializationTest
     public static Transfer GetExpectedTransfer() =>
         new Transfer(
             new Guid("297016aa-4061-430d-b805-a4d00522bb00"),
-            (decimal) 123.45,
+            123.45m,
             "7c9738e6",
             "ad6dc56f",
             "This gets added to the audit log",
