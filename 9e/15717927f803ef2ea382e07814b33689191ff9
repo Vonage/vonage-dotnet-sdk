@@ -1,0 +1,34 @@
+Vonage.Test/SubAccounts/CreateSubAccount/SerializationTest.cs
+  h_b0b759f4c5cf9e 29
+Vonage.Test/SubAccounts/GetSubAccount/SerializationTest.cs
+  h_b0b759f4c5cf9e 32
+Vonage.Test/SubAccounts/GetSubAccounts/SerializationTest.cs
+  h_b0b759f4c5cf9e 31-32,44
+Vonage.Test/SubAccounts/GetTransfers/Balance/SerializationTest.cs
+  h_b0b759f4c5cf9e 27
+Vonage.Test/SubAccounts/GetTransfers/Credit/SerializationTest.cs
+  h_b0b759f4c5cf9e 28
+Vonage.Test/SubAccounts/TransferAmount/Balance/E2ETest.cs
+  h_b0b759f4c5cf9e 37
+Vonage.Test/SubAccounts/TransferAmount/Balance/SerializationTest.cs
+  h_b0b759f4c5cf9e 23
+Vonage.Test/SubAccounts/TransferAmount/Credit/E2ETest.cs
+  h_b0b759f4c5cf9e 37
+Vonage.Test/SubAccounts/TransferAmount/Credit/SerializationTest.cs
+  h_b0b759f4c5cf9e 23
+Vonage.Test/SubAccounts/TransferAmount/SerializationTest.cs
+  h_b0b759f4c5cf9e 24
+Vonage.Test/SubAccounts/UpdateSubAccount/SerializationTest.cs
+  h_b0b759f4c5cf9e 29
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "9e15717927f803ef2ea382e07814b33689191ff9",
+  "prompts": {},
+  "humans": {
+    "h_b0b759f4c5cf9e": {
+      "author": "Chris Tankersley <chris@ctankersley.com>"
+    }
+  }
+}
