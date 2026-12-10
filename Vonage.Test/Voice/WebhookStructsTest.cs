@@ -179,6 +179,33 @@ public class WebhookStructsTest
             TimeStamp = StandardTimestamp,
         };
 
+    private static Started ExpectedStarted =>
+        new Started
+        {
+            From = From,
+            To = To,
+            Uuid = Uuid,
+            ConversationUuid = ConversationId,
+            Status = "started",
+            Direction = Direction.outbound,
+            TimeStamp = StandardTimestamp,
+        };
+
+    private static Started ExpectedStartedWithCps =>
+        new Started
+        {
+            From = From,
+            To = To,
+            Uuid = Uuid,
+            ConversationUuid = ConversationId,
+            Status = "started",
+            Direction = Direction.outbound,
+            TimeStamp = StandardTimestamp,
+            CpsRegionUsage = 1,
+            CpsGlobalUsage = 0,
+            CpsLimit = 3,
+        };
+
     private static Busy ExpectedBusy =>
         new Busy
         {
@@ -351,6 +378,26 @@ public class WebhookStructsTest
     [InlineData(JsonSerializerType.SystemTextJson)]
     public void DeserializeRecord(JsonSerializerType serializer) =>
         Deserialize<Record>(ReadJson("Voice/Data/Record.json"), serializer).Should().BeEquivalentTo(ExpectedRecord);
+
+    [Theory]
+    [InlineData(JsonSerializerType.Newtonsoft)]
+    [InlineData(JsonSerializerType.SystemTextJson)]
+    public void DeserializeStarted(JsonSerializerType serializer) =>
+        Deserialize<Started>(ReadJson("Voice/Data/Started.json"), serializer).Should()
+            .BeEquivalentTo(ExpectedStarted);
+
+    [Theory]
+    [InlineData(JsonSerializerType.Newtonsoft)]
+    [InlineData(JsonSerializerType.SystemTextJson)]
+    public void DeserializeStarted_WithCps(JsonSerializerType serializer) =>
+        Deserialize<Started>(ReadJson("Voice/Data/StartedWithCps.json"), serializer).Should()
+            .BeEquivalentTo(ExpectedStartedWithCps);
+
+    [Fact]
+    public void ParseEvent_StartedStatus_ReturnsStartedWithCps() =>
+        EventBase.ParseEvent(ReadJson("Voice/Data/StartedWithCps.json"))
+            .Should().BeOfType<Started>()
+            .Which.Should().BeEquivalentTo(ExpectedStartedWithCps);
 
     [Theory]
     [InlineData(JsonSerializerType.Newtonsoft)]
