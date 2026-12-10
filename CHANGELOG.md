@@ -1,4 +1,45 @@
 # Changelog
+## [v8.36.0](https://github.com/Vonage/vonage-dotnet-sdk/releases/tag/v8.36.0) (2026-12-10)
+
+### Documentation
+
+- Generate changelog for v8.35.0 ([8cad085](https://github.com/Vonage/vonage-dotnet-sdk/commit/8cad0859af710634ac70c2a5cd2f03c7b11903b9))
+
+- Bump version to v8.36.0 ([125ef17](https://github.com/Vonage/vonage-dotnet-sdk/commit/125ef1739c021e980fc8871005f834bb5516be2e))
+
+
+### Features
+
+- Add return_cps_on_started to create call request ([1cd034d](https://github.com/Vonage/vonage-dotnet-sdk/commit/1cd034d3816dfec708e66697da0c3675ffa8d9a7))
+
+- Add CPS usage and limit fields to Started webhook ([5aa5cad](https://github.com/Vonage/vonage-dotnet-sdk/commit/5aa5cadb3795e3e01cf077a5c4480130feb3aee6))
+
+
+### Merges
+
+- Merge pull request #645 from Vonage/fix-decimal-test-literals
+
+test: use decimal literals in SubAccounts tests ([fb4c316](https://github.com/Vonage/vonage-dotnet-sdk/commit/fb4c3164b6451296af6d0187fb504049e5002c6a))
+
+- Merge branch 'main' into DEVX-11546-return-cps-on-started ([1bf4c7e](https://github.com/Vonage/vonage-dotnet-sdk/commit/1bf4c7ed98e6821d1b070e13863473ef027aafc4))
+
+- Merge pull request #643 from Vonage/DEVX-11546-return-cps-on-started
+
+feat(voice): add return_cps_on_started to create call request ([1751aff](https://github.com/Vonage/vonage-dotnet-sdk/commit/1751aff4f47f0dc7a200f247396d16770a598291))
+
+- Merge branch 'main' into DEVX-11553-cps-started-webhook ([09f4c23](https://github.com/Vonage/vonage-dotnet-sdk/commit/09f4c2319ec9be10c37e75ffc7c748b87936bcf9))
+
+- Merge pull request #644 from Vonage/DEVX-11553-cps-started-webhook
+
+feat(voice): add CPS usage and limit fields to Started webhook ([a44bf87](https://github.com/Vonage/vonage-dotnet-sdk/commit/a44bf87cf23730e1802900210832759d42566177))
+
+
+### Other
+
+- Use decimal literals in SubAccounts tests ([9e15717](https://github.com/Vonage/vonage-dotnet-sdk/commit/9e15717927f803ef2ea382e07814b33689191ff9))
+
+Full Changelog: [v8.35.0...v8.36.0](https://github.com/Vonage/vonage-dotnet-sdk/compare/v8.35.0...v8.36.0)
+
 ## [v8.35.0](https://github.com/Vonage/vonage-dotnet-sdk/releases/tag/v8.35.0) (2026-06-10)
 
 ### Documentation
