@@ -24,7 +24,7 @@ public class SerializationTest
     {
         new Transfer(
             new Guid("c268d4a0-bff5-4865-a0c2-a8dbab781c3a"),
-            (decimal) 1.0,
+            1.0m,
             "7c9738e6",
             "ad6dc56f",
             "Test from SDK",
