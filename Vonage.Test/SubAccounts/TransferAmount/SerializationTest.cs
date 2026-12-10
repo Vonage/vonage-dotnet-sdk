@@ -21,7 +21,7 @@ public class SerializationTest
         TransferAmountRequest.Build()
             .WithFrom("7c9738e6")
             .WithTo("ad6dc56f")
-            .WithAmount(123.45M)
+            .WithAmount(123.45m)
             .WithReference("This gets added to the audit log")
             .Create()
             .GetStringContent()
