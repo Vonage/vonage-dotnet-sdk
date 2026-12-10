@@ -1,4 +1,45 @@
 # Changelog
+## [v8.36.0](https://github.com/Vonage/vonage-dotnet-sdk/releases/tag/v8.36.0) (2026-12-10)
+
+### Documentation
+
+- Generate changelog for v8.35.0 ([8cad085](https://github.com/Vonage/vonage-dotnet-sdk/commit/8cad0859af710634ac70c2a5cd2f03c7b11903b9))
+
+- Bump version to v8.36.0 ([125ef17](https://github.com/Vonage/vonage-dotnet-sdk/commit/125ef1739c021e980fc8871005f834bb5516be2e))
+
+
+### Features
+
+- Add return_cps_on_started to create call request ([1cd034d](https://github.com/Vonage/vonage-dotnet-sdk/commit/1cd034d3816dfec708e66697da0c3675ffa8d9a7))
+
+- Add CPS usage and limit fields to Started webhook ([5aa5cad](https://github.com/Vonage/vonage-dotnet-sdk/commit/5aa5cadb3795e3e01cf077a5c4480130feb3aee6))
+
+
+### Merges
+
+- Merge pull request #645 from Vonage/fix-decimal-test-literals
+
+test: use decimal literals in SubAccounts tests ([fb4c316](https://github.com/Vonage/vonage-dotnet-sdk/commit/fb4c3164b6451296af6d0187fb504049e5002c6a))
+
+- Merge branch 'main' into DEVX-11546-return-cps-on-started ([1bf4c7e](https://github.com/Vonage/vonage-dotnet-sdk/commit/1bf4c7ed98e6821d1b070e13863473ef027aafc4))
+
+- Merge pull request #643 from Vonage/DEVX-11546-return-cps-on-started
+
+feat(voice): add return_cps_on_started to create call request ([1751aff](https://github.com/Vonage/vonage-dotnet-sdk/commit/1751aff4f47f0dc7a200f247396d16770a598291))
+
+- Merge branch 'main' into DEVX-11553-cps-started-webhook ([09f4c23](https://github.com/Vonage/vonage-dotnet-sdk/commit/09f4c2319ec9be10c37e75ffc7c748b87936bcf9))
+
+- Merge pull request #644 from Vonage/DEVX-11553-cps-started-webhook
+
+feat(voice): add CPS usage and limit fields to Started webhook ([a44bf87](https://github.com/Vonage/vonage-dotnet-sdk/commit/a44bf87cf23730e1802900210832759d42566177))
+
+
+### Other
+
+- Use decimal literals in SubAccounts tests ([9e15717](https://github.com/Vonage/vonage-dotnet-sdk/commit/9e15717927f803ef2ea382e07814b33689191ff9))
+
+Full Changelog: [v8.35.0...v8.36.0](https://github.com/Vonage/vonage-dotnet-sdk/compare/v8.35.0...v8.36.0)
+
 ## [v8.35.0](https://github.com/Vonage/vonage-dotnet-sdk/releases/tag/v8.35.0) (2026-06-10)
 
 ### Documentation
@@ -15,8 +56,7 @@
 
 ### Merges
 
-- Merge branch 'missing-properties-identity-insights'
- ([765727f](https://github.com/Vonage/vonage-dotnet-sdk/commit/765727ff3f4bec06c2e30ba390123f2d7dca9916))
+- Merge branch 'missing-properties-identity-insights' ([765727f](https://github.com/Vonage/vonage-dotnet-sdk/commit/765727ff3f4bec06c2e30ba390123f2d7dca9916))
 
 Full Changelog: [v8.34.0...v8.35.0](https://github.com/Vonage/vonage-dotnet-sdk/compare/v8.34.0...v8.35.0)
 
@@ -184,8 +224,7 @@ Full Changelog: [v8.30.0...v8.31.0](https://github.com/Vonage/vonage-dotnet-sdk/
 
 ### Merges
 
-- Merge branch 'docs-video'
- ([efacad5](https://github.com/Vonage/vonage-dotnet-sdk/commit/efacad5e1982d3b37a9ccd30252e795642f0de61))
+- Merge branch 'docs-video' ([efacad5](https://github.com/Vonage/vonage-dotnet-sdk/commit/efacad5e1982d3b37a9ccd30252e795642f0de61))
 
 Full Changelog: [v8.29.0...v8.30.0](https://github.com/Vonage/vonage-dotnet-sdk/compare/v8.29.0...v8.30.0)
 
@@ -257,8 +296,7 @@ Full Changelog: [v8.28.1...v8.29.0](https://github.com/Vonage/vonage-dotnet-sdk/
 
 ### Merges
 
-- Merge remote-tracking branch 'origin/main'
- ([c30dc19](https://github.com/Vonage/vonage-dotnet-sdk/commit/c30dc198a3052f03ff17630a8afb66cd9bb82411))
+- Merge remote-tracking branch 'origin/main' ([c30dc19](https://github.com/Vonage/vonage-dotnet-sdk/commit/c30dc198a3052f03ff17630a8afb66cd9bb82411))
 
 Full Changelog: [v8.28.0...v8.28.1](https://github.com/Vonage/vonage-dotnet-sdk/compare/v8.28.0...v8.28.1)
 
@@ -485,8 +523,7 @@ Full Changelog: [v8.22.0...v8.23.0](https://github.com/Vonage/vonage-dotnet-sdk/
 
 ### Merges
 
-- Merge branch 'voice-talk-action'
- ([691146f](https://github.com/Vonage/vonage-dotnet-sdk/commit/691146fcca36802bd4c9547911efcd65d00d6922))
+- Merge branch 'voice-talk-action' ([691146f](https://github.com/Vonage/vonage-dotnet-sdk/commit/691146fcca36802bd4c9547911efcd65d00d6922))
 
 
 ### Refactoring
@@ -1354,8 +1391,7 @@ Full Changelog: [v7.20.1...v7.21.0](https://github.com/Vonage/vonage-dotnet-sdk/
 
 - Revert "build: add slack notifications (#608)"
 
-This reverts commit 87576ffadfaa6b35825d6568c069e9b4a459390d.
- ([bc73867](https://github.com/Vonage/vonage-dotnet-sdk/commit/bc7386706a23401d32311d2ccb4a520743f4887a))
+This reverts commit 87576ffadfaa6b35825d6568c069e9b4a459390d. ([bc73867](https://github.com/Vonage/vonage-dotnet-sdk/commit/bc7386706a23401d32311d2ccb4a520743f4887a))
 
 Full Changelog: [v7.20.0...v7.20.1](https://github.com/Vonage/vonage-dotnet-sdk/compare/v7.20.0...v7.20.1)
 
@@ -1412,8 +1448,7 @@ Full Changelog: [v7.20.0...v7.20.1](https://github.com/Vonage/vonage-dotnet-sdk/
 
 - Revert "refactor: use generated builders for SubAccounts"
 
-This reverts commit e3585640713ea97cf3102db2cf6524b6659d7f37.
- ([1dde6ef](https://github.com/Vonage/vonage-dotnet-sdk/commit/1dde6ef5291a7294f8fd1ce6024fa3a637db549a))
+This reverts commit e3585640713ea97cf3102db2cf6524b6659d7f37. ([1dde6ef](https://github.com/Vonage/vonage-dotnet-sdk/commit/1dde6ef5291a7294f8fd1ce6024fa3a637db549a))
 
 Full Changelog: [v7.19.0...v7.20.0](https://github.com/Vonage/vonage-dotnet-sdk/compare/v7.19.0...v7.20.0)
 
@@ -1582,8 +1617,7 @@ Full Changelog: [v7.16.0...v7.17.0](https://github.com/Vonage/vonage-dotnet-sdk/
 
 ### Merges
 
-- Merge remote-tracking branch 'origin/main'
- ([80a94ff](https://github.com/Vonage/vonage-dotnet-sdk/commit/80a94ffa6bb923611165add66524cb1913f1bd3f))
+- Merge remote-tracking branch 'origin/main' ([80a94ff](https://github.com/Vonage/vonage-dotnet-sdk/commit/80a94ffa6bb923611165add66524cb1913f1bd3f))
 
 Full Changelog: [v7.15.0...v7.16.0](https://github.com/Vonage/vonage-dotnet-sdk/compare/v7.15.0...v7.16.0)
 
@@ -1618,18 +1652,15 @@ Full Changelog: [v7.15.0...v7.16.0](https://github.com/Vonage/vonage-dotnet-sdk/
 
 - Revert "fix: update whitesource configuration to exclude test projects"
 
-This reverts commit e9f95e626b417843993c8c341a8812471aa01956.
- ([f664137](https://github.com/Vonage/vonage-dotnet-sdk/commit/f664137197b22e6d4465acce49251aa211a4c741))
+This reverts commit e9f95e626b417843993c8c341a8812471aa01956. ([f664137](https://github.com/Vonage/vonage-dotnet-sdk/commit/f664137197b22e6d4465acce49251aa211a4c741))
 
 - Revert "fix: address mend violation (non-critical: fake token in test case)"
 
-This reverts commit 71ba6b1907c205dc614f5387cf17e405ddced5ca.
- ([92b95a2](https://github.com/Vonage/vonage-dotnet-sdk/commit/92b95a21cea0d7b477c25a1bb167a2c72959a126))
+This reverts commit 71ba6b1907c205dc614f5387cf17e405ddced5ca. ([92b95a2](https://github.com/Vonage/vonage-dotnet-sdk/commit/92b95a21cea0d7b477c25a1bb167a2c72959a126))
 
 - Revert "fix: address mend violation (non-critical: fake token in test case)"
 
-This reverts commit 5ac1718bb71c8115266e20f8bf09c0c119c88384.
- ([0f403ca](https://github.com/Vonage/vonage-dotnet-sdk/commit/0f403ca1ad796dfa94c43bf96cd65723be7a40f6))
+This reverts commit 5ac1718bb71c8115266e20f8bf09c0c119c88384. ([0f403ca](https://github.com/Vonage/vonage-dotnet-sdk/commit/0f403ca1ad796dfa94c43bf96cd65723be7a40f6))
 
 Full Changelog: [v7.14.1...v7.15.0](https://github.com/Vonage/vonage-dotnet-sdk/compare/v7.14.1...v7.15.0)
 
@@ -1708,13 +1739,20 @@ Full Changelog: [v7.13.0...v7.13.1](https://github.com/Vonage/vonage-dotnet-sdk/
 
 ### Features
 
+- Update auth for Accounts ([165ab9a](https://github.com/Vonage/vonage-dotnet-sdk/commit/165ab9ad71216c2bc88d5c492239d323be7eb1fb))
+
+- Update auth for Numbers ([0d18216](https://github.com/Vonage/vonage-dotnet-sdk/commit/0d18216691a638abe7cafb36e150d1c65c94558a))
+
+- Update auth for Pricing ([eed0bcb](https://github.com/Vonage/vonage-dotnet-sdk/commit/eed0bcb89b7bb4d523bfc4f587be3cca2a73e797))
+
+- Update auth for ShortCodes ([b695c1f](https://github.com/Vonage/vonage-dotnet-sdk/commit/b695c1fb5daca7c7ddaed7356a7f4c3cfc34071e))
+
 - Add max bitrate on Video archives ([e8acea0](https://github.com/Vonage/vonage-dotnet-sdk/commit/e8acea085fad0cb2018ff94c8f94daddf4cfcadb))
 
 
 ### Merges
 
-- Merge remote-tracking branch 'origin/main'
- ([f417bdd](https://github.com/Vonage/vonage-dotnet-sdk/commit/f417bdd5aa1399909ac494e3bb26a9e6904e383c))
+- Merge remote-tracking branch 'origin/main' ([f417bdd](https://github.com/Vonage/vonage-dotnet-sdk/commit/f417bdd5aa1399909ac494e3bb26a9e6904e383c))
 
 Full Changelog: [v7.12.0...v7.13.0](https://github.com/Vonage/vonage-dotnet-sdk/compare/v7.12.0...v7.13.0)
 
@@ -1728,14 +1766,6 @@ Full Changelog: [v7.12.0...v7.13.0](https://github.com/Vonage/vonage-dotnet-sdk/
 
 
 ### Features
-
-- Update auth for Accounts ([165ab9a](https://github.com/Vonage/vonage-dotnet-sdk/commit/165ab9ad71216c2bc88d5c492239d323be7eb1fb))
-
-- Update auth for Numbers ([0d18216](https://github.com/Vonage/vonage-dotnet-sdk/commit/0d18216691a638abe7cafb36e150d1c65c94558a))
-
-- Update auth for Pricing ([eed0bcb](https://github.com/Vonage/vonage-dotnet-sdk/commit/eed0bcb89b7bb4d523bfc4f587be3cca2a73e797))
-
-- Update auth for ShortCodes ([b695c1f](https://github.com/Vonage/vonage-dotnet-sdk/commit/b695c1fb5daca7c7ddaed7356a7f4c3cfc34071e))
 
 - Add support for custom proxies ([99faaec](https://github.com/Vonage/vonage-dotnet-sdk/commit/99faaece16402d32551ad21d625b679251d5b745))
 
@@ -1757,8 +1787,7 @@ Full Changelog: [v7.11.0...v7.12.0](https://github.com/Vonage/vonage-dotnet-sdk/
 
 ### Merges
 
-- Merge remote-tracking branch 'origin/main'
- ([8c66087](https://github.com/Vonage/vonage-dotnet-sdk/commit/8c660870962e21001ce3957bb45e7203bf29063b))
+- Merge remote-tracking branch 'origin/main' ([8c66087](https://github.com/Vonage/vonage-dotnet-sdk/commit/8c660870962e21001ce3957bb45e7203bf29063b))
 
 
 ### Other
@@ -2117,8 +2146,7 @@ Full Changelog: [v7.6.0...v7.6.1](https://github.com/Vonage/vonage-dotnet-sdk/co
 
 - Revert "refactor: [breaking] remove EventUrl and EventMethod from ConversationAction, with a disclaimer in the Readme"
 
-This reverts commit fd02cd530c59ffa32eb111e545c7d6da44d83a7a.
- ([ac8c666](https://github.com/Vonage/vonage-dotnet-sdk/commit/ac8c66648ddf55797d4b65dfa60386e77422e439))
+This reverts commit fd02cd530c59ffa32eb111e545c7d6da44d83a7a. ([ac8c666](https://github.com/Vonage/vonage-dotnet-sdk/commit/ac8c66648ddf55797d4b65dfa60386e77422e439))
 
 Full Changelog: [v7.5.0...v7.6.0](https://github.com/Vonage/vonage-dotnet-sdk/compare/v7.5.0...v7.6.0)
 
@@ -2176,14 +2204,12 @@ Full Changelog: [v7.5.0...v7.6.0](https://github.com/Vonage/vonage-dotnet-sdk/co
 
 - Implement GetEvents in Conversations ([b43cf1f](https://github.com/Vonage/vonage-dotnet-sdk/commit/b43cf1fe3cae271c160bf2e80a95a7158cd7eefe))
 
-- Feat; implement CreateEvent in Conversations
- ([199c37f](https://github.com/Vonage/vonage-dotnet-sdk/commit/199c37fcca47899ca0e91c93d20fe2b30d1c3cdc))
+- Feat; implement CreateEvent in Conversations ([199c37f](https://github.com/Vonage/vonage-dotnet-sdk/commit/199c37fcca47899ca0e91c93d20fe2b30d1c3cdc))
 
 
 ### Merges
 
-- Merge remote-tracking branch 'origin/main'
- ([13e1477](https://github.com/Vonage/vonage-dotnet-sdk/commit/13e1477d3a36aea072491992f984e26359c65612))
+- Merge remote-tracking branch 'origin/main' ([13e1477](https://github.com/Vonage/vonage-dotnet-sdk/commit/13e1477d3a36aea072491992f984e26359c65612))
 
 
 ### Refactoring
@@ -2296,8 +2322,7 @@ Full Changelog: [v7.2.0...v7.2.1](https://github.com/Vonage/vonage-dotnet-sdk/co
 
 ### Merges
 
-- Merge remote-tracking branch 'origin/main'
- ([2d9aad7](https://github.com/Vonage/vonage-dotnet-sdk/commit/2d9aad7233f7ce12fce34950c658236c572d9bf8))
+- Merge remote-tracking branch 'origin/main' ([2d9aad7](https://github.com/Vonage/vonage-dotnet-sdk/commit/2d9aad7233f7ce12fce34950c658236c572d9bf8))
 
 
 ### Refactoring
@@ -2371,8 +2396,7 @@ Full Changelog: [v7.0.0...v7.1.0](https://github.com/Vonage/vonage-dotnet-sdk/co
 
 - Revert "build: add action to evaluate deployment frequency"
 
-This reverts commit edac971e77b38f7cdbb621bad513a20b9562a360.
- ([b82638e](https://github.com/Vonage/vonage-dotnet-sdk/commit/b82638e3670e1da849a7a1de9e4cb9cd87856a9a))
+This reverts commit edac971e77b38f7cdbb621bad513a20b9562a360. ([b82638e](https://github.com/Vonage/vonage-dotnet-sdk/commit/b82638e3670e1da849a7a1de9e4cb9cd87856a9a))
 
 Full Changelog: [v7.0.0-alpha.1...v7.0.0](https://github.com/Vonage/vonage-dotnet-sdk/compare/v7.0.0-alpha.1...v7.0.0)
 
@@ -2643,8 +2667,7 @@ Full Changelog: [v6.15.1...v6.15.2](https://github.com/Vonage/vonage-dotnet-sdk/
 
 ### Merges
 
-- Merge remote-tracking branch 'origin/main'
- ([be02e1c](https://github.com/Vonage/vonage-dotnet-sdk/commit/be02e1cb330a348645bf315d1030e9efeb78f633))
+- Merge remote-tracking branch 'origin/main' ([be02e1c](https://github.com/Vonage/vonage-dotnet-sdk/commit/be02e1cb330a348645bf315d1030e9efeb78f633))
 
 
 ### Other
@@ -2820,8 +2843,7 @@ Full Changelog: [v6.14.0...v6.15.0](https://github.com/Vonage/vonage-dotnet-sdk/
 
 ### Merges
 
-- Merge branch 'main' of https://github.com/Vonage/vonage-dotnet-sdk
- ([0573876](https://github.com/Vonage/vonage-dotnet-sdk/commit/057387692544222bc958c558c45bf44d4c0367d4))
+- Merge branch 'main' of https://github.com/Vonage/vonage-dotnet-sdk ([0573876](https://github.com/Vonage/vonage-dotnet-sdk/commit/057387692544222bc958c558c45bf44d4c0367d4))
 
 
 ### Pipelines
@@ -2847,8 +2869,7 @@ Full Changelog: [v6.14.0...v6.15.0](https://github.com/Vonage/vonage-dotnet-sdk/
 
 - Revert "fix: add specific System.Net.Http for Vonage.Common.Test to avoid mismatch when building with .NetFramework"
 
-This reverts commit aa6a2d1bd9b2b58bee0bc1833142f9978993df1f.
- ([3a39d06](https://github.com/Vonage/vonage-dotnet-sdk/commit/3a39d06200340c7a71623a872e576841c04a327d))
+This reverts commit aa6a2d1bd9b2b58bee0bc1833142f9978993df1f. ([3a39d06](https://github.com/Vonage/vonage-dotnet-sdk/commit/3a39d06200340c7a71623a872e576841c04a327d))
 
 Full Changelog: [v6.13.0...v6.14.0](https://github.com/Vonage/vonage-dotnet-sdk/compare/v6.13.0...v6.14.0)
 
@@ -2917,11 +2938,9 @@ Full Changelog: [v6.13.0...v6.14.0](https://github.com/Vonage/vonage-dotnet-sdk/
 
 ### Merges
 
-- Merge remote-tracking branch 'origin/main'
- ([0e25394](https://github.com/Vonage/vonage-dotnet-sdk/commit/0e253943f74fdc1034e881d32e027be84fec9c0c))
+- Merge remote-tracking branch 'origin/main' ([0e25394](https://github.com/Vonage/vonage-dotnet-sdk/commit/0e253943f74fdc1034e881d32e027be84fec9c0c))
 
-- Merge remote-tracking branch 'origin/main'
- ([4ae4dda](https://github.com/Vonage/vonage-dotnet-sdk/commit/4ae4ddacdf995168539f50396201cef00d16c93d))
+- Merge remote-tracking branch 'origin/main' ([4ae4dda](https://github.com/Vonage/vonage-dotnet-sdk/commit/4ae4ddacdf995168539f50396201cef00d16c93d))
 
 
 ### Pipelines
@@ -2961,18 +2980,15 @@ Full Changelog: [v6.13.0...v6.14.0](https://github.com/Vonage/vonage-dotnet-sdk/
 
 - Revert "ci: use auth token for changelog workflow"
 
-This reverts commit 35bff74dd2c2693485ad46db99fb49babc62facd.
- ([23084e2](https://github.com/Vonage/vonage-dotnet-sdk/commit/23084e2140552c3024a2f52e6ebc4ba0f51ab199))
+This reverts commit 35bff74dd2c2693485ad46db99fb49babc62facd. ([23084e2](https://github.com/Vonage/vonage-dotnet-sdk/commit/23084e2140552c3024a2f52e6ebc4ba0f51ab199))
 
 - Revert "fix: mutation testing ignoring test value for private key"
 
-This reverts commit b861905a438cfe47a0c627375d170ebfdcd7cbbf.
- ([646d460](https://github.com/Vonage/vonage-dotnet-sdk/commit/646d460276286b8557be527713372c580f547aa4))
+This reverts commit b861905a438cfe47a0c627375d170ebfdcd7cbbf. ([646d460](https://github.com/Vonage/vonage-dotnet-sdk/commit/646d460276286b8557be527713372c580f547aa4))
 
 - Revert "fix: mutation testing ignoring test value for private key"
 
-This reverts commit 00d89a309f02dbf0ac5720dbff379a22892bb3f7.
- ([f48fa0a](https://github.com/Vonage/vonage-dotnet-sdk/commit/f48fa0a5097cd9634defcf23ef1c0d4203370249))
+This reverts commit 00d89a309f02dbf0ac5720dbff379a22892bb3f7. ([f48fa0a](https://github.com/Vonage/vonage-dotnet-sdk/commit/f48fa0a5097cd9634defcf23ef1c0d4203370249))
 
 Full Changelog: [v6.12.3...v6.13.0](https://github.com/Vonage/vonage-dotnet-sdk/compare/v6.12.3...v6.13.0)
 
@@ -3002,8 +3018,7 @@ Full Changelog: [v6.12.3...v6.13.0](https://github.com/Vonage/vonage-dotnet-sdk/
 
 - Revert "release: reorganize dependencies in project file"
 
-This reverts commit 5ab30fc300223c8257727c0253bca24b36502c38.
- ([7c66b3d](https://github.com/Vonage/vonage-dotnet-sdk/commit/7c66b3d48f71eb4fb6a6c15cc70d05c710ee1e72))
+This reverts commit 5ab30fc300223c8257727c0253bca24b36502c38. ([7c66b3d](https://github.com/Vonage/vonage-dotnet-sdk/commit/7c66b3d48f71eb4fb6a6c15cc70d05c710ee1e72))
 
 Full Changelog: [v6.12.1...v6.12.3](https://github.com/Vonage/vonage-dotnet-sdk/compare/v6.12.1...v6.12.3)
 
@@ -3105,6 +3120,8 @@ Full Changelog: [v6.12.0...v6.12.1](https://github.com/Vonage/vonage-dotnet-sdk/
 
 ### Documentation
 
+- Add v6.11.0 in changelog ([c496cb1](https://github.com/Vonage/vonage-dotnet-sdk/commit/c496cb1f6883d1f2cbf0cde46c06a2e297cedf38))
+
 - Detail upcoming major v7.0.0 release ([ba41a7e](https://github.com/Vonage/vonage-dotnet-sdk/commit/ba41a7ed42da5567c51011ef1ffec64980fdfcbe))
 
 - Update code of conduct ([7ca9a2a](https://github.com/Vonage/vonage-dotnet-sdk/commit/7ca9a2a99f298b55181bf16c7362c9862b04817a))
@@ -3129,11 +3146,9 @@ Full Changelog: [v6.12.0...v6.12.1](https://github.com/Vonage/vonage-dotnet-sdk/
 
 ### Merges
 
-- Merge branch 'main' of https://github.com/Vonage/vonage-dotnet-sdk
- ([74453d9](https://github.com/Vonage/vonage-dotnet-sdk/commit/74453d9098f7d07f9c1faa26ec50fac7907559cb))
+- Merge branch 'main' of https://github.com/Vonage/vonage-dotnet-sdk ([74453d9](https://github.com/Vonage/vonage-dotnet-sdk/commit/74453d9098f7d07f9c1faa26ec50fac7907559cb))
 
-- Merge remote-tracking branch 'origin/main'
- ([4a6648d](https://github.com/Vonage/vonage-dotnet-sdk/commit/4a6648dec6f9c5f32cb6052c05cfb9889e474c16))
+- Merge remote-tracking branch 'origin/main' ([4a6648d](https://github.com/Vonage/vonage-dotnet-sdk/commit/4a6648dec6f9c5f32cb6052c05cfb9889e474c16))
 
 
 ### Other
@@ -3181,8 +3196,6 @@ Full Changelog: [v6.11.0...v6.12.0](https://github.com/Vonage/vonage-dotnet-sdk/
 - Update changelog with v6.10.1 ([a550a7b](https://github.com/Vonage/vonage-dotnet-sdk/commit/a550a7b516cc4b88231a82db5786fc7e79550527))
 
 - Add documentation on RequestTimeout configuration in readme ([bba0442](https://github.com/Vonage/vonage-dotnet-sdk/commit/bba04427d8b4b7bd64298e87ba4c6fd9909b1d05))
-
-- Add v6.11.0 in changelog ([c496cb1](https://github.com/Vonage/vonage-dotnet-sdk/commit/c496cb1f6883d1f2cbf0cde46c06a2e297cedf38))
 
 
 ### Features
@@ -3507,9 +3520,7 @@ Co-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.c
 
 * Update test for token generation ([82b65ee](https://github.com/Vonage/vonage-dotnet-sdk/commit/82b65eea57f1eafb56b01243c47f94ac924ab612))
 
-- Add unsafe methods on Maybe & Result (#310)
-
- ([692a0d0](https://github.com/Vonage/vonage-dotnet-sdk/commit/692a0d0c026ca3f65afbd9eec0fc770344e557bc))
+- Add unsafe methods on Maybe & Result (#310) ([692a0d0](https://github.com/Vonage/vonage-dotnet-sdk/commit/692a0d0c026ca3f65afbd9eec0fc770344e557bc))
 
 - DEVX-6545 | [Video] GetStream / GetStreams (#307)
 
@@ -3581,13 +3592,9 @@ Co-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.c
 
 * Add factory method for failure, handle empty response differently ([d774754](https://github.com/Vonage/vonage-dotnet-sdk/commit/d77475437a52ebafbda662cac73afe721d11d7d5))
 
-- Add workflow for publishing beta package for Vonage.Video (#312)
+- Add workflow for publishing beta package for Vonage.Video (#312) ([cc4fc7a](https://github.com/Vonage/vonage-dotnet-sdk/commit/cc4fc7a3500f159d60be14c2a21860b5b3f072bf))
 
- ([cc4fc7a](https://github.com/Vonage/vonage-dotnet-sdk/commit/cc4fc7a3500f159d60be14c2a21860b5b3f072bf))
-
-- Adding SonarCloud badge, removing unused codecov badge (#313)
-
- ([fd573d7](https://github.com/Vonage/vonage-dotnet-sdk/commit/fd573d7baed4485af93bd6e30b559c6ea5a8fd32))
+- Adding SonarCloud badge, removing unused codecov badge (#313) ([fd573d7](https://github.com/Vonage/vonage-dotnet-sdk/commit/fd573d7baed4485af93bd6e30b559c6ea5a8fd32))
 
 - DEVX-6545 | [Video] Change stream layout & Refactoring (#314)
 
@@ -3961,17 +3968,11 @@ The extension using clause wasn't discovered by the IDE.
 
 * Fix helper, fix property order in test ([a9c87ff](https://github.com/Vonage/vonage-dotnet-sdk/commit/a9c87ff2db0e161be36cfe29d438dd067ec38a9d))
 
-- Make nuget pipelines manual as they target different projects, mark main as default branch (#326)
+- Make nuget pipelines manual as they target different projects, mark main as default branch (#326) ([2c3ab4f](https://github.com/Vonage/vonage-dotnet-sdk/commit/2c3ab4f6a76fa5826b114b8f387af668c2d5cc76))
 
- ([2c3ab4f](https://github.com/Vonage/vonage-dotnet-sdk/commit/2c3ab4f6a76fa5826b114b8f387af668c2d5cc76))
+- Update version to 6.0.4 (#327) ([98bda78](https://github.com/Vonage/vonage-dotnet-sdk/commit/98bda78eb4f5de2e6843b44bcdd73940ceafa755))
 
-- Update version to 6.0.4 (#327)
-
- ([98bda78](https://github.com/Vonage/vonage-dotnet-sdk/commit/98bda78eb4f5de2e6843b44bcdd73940ceafa755))
-
-- Remove condition when configuration is not ReleaseSigned (#328)
-
- ([07c9321](https://github.com/Vonage/vonage-dotnet-sdk/commit/07c9321654ba9fabf9af571c190c83885655087d))
+- Remove condition when configuration is not ReleaseSigned (#328) ([07c9321](https://github.com/Vonage/vonage-dotnet-sdk/commit/07c9321654ba9fabf9af571c190c83885655087d))
 
 - Nuget release automation (#329)
 
@@ -3987,9 +3988,7 @@ The extension using clause wasn't discovered by the IDE.
 
 * Fix Vonage.Server version ([26b0cbc](https://github.com/Vonage/vonage-dotnet-sdk/commit/26b0cbc07f2ac63764320401e68df534d0d2cab3))
 
-- Fix nuget workflow, update Vonage.Server config (#331)
-
- ([9933936](https://github.com/Vonage/vonage-dotnet-sdk/commit/993393659aa175ca6732df112a15374acac79176))
+- Fix nuget workflow, update Vonage.Server config (#331) ([9933936](https://github.com/Vonage/vonage-dotnet-sdk/commit/993393659aa175ca6732df112a15374acac79176))
 
 - Create Vonage.Common project (#332)
 
@@ -4037,9 +4036,7 @@ Co-authored-by: NexmoDev <44278943+NexmoDev@users.noreply.github.com> ([87296e3]
 
 * Remove netcoreapp3.1 from Vonage.Test.Unit ([dcb6ce9](https://github.com/Vonage/vonage-dotnet-sdk/commit/dcb6ce9078fb89c1093f409ef7b6e0c959dc9bbf))
 
-- Use builder for HttpRequestMessage (#337)
-
- ([b92d2b7](https://github.com/Vonage/vonage-dotnet-sdk/commit/b92d2b7a89b59a4b446d9bb531754688a76adb74))
+- Use builder for HttpRequestMessage (#337) ([b92d2b7](https://github.com/Vonage/vonage-dotnet-sdk/commit/b92d2b7a89b59a4b446d9bb531754688a76adb74))
 
 - Meetings/get sessions (#338)
 
@@ -4065,9 +4062,7 @@ Co-authored-by: NexmoDev <44278943+NexmoDev@users.noreply.github.com> ([87296e3]
 
 * Add missing XML Doc ([98c9800](https://github.com/Vonage/vonage-dotnet-sdk/commit/98c98002455c7c889fabc28718fe28234cda48d8))
 
-- Add Polysharp, update C# to latest version (#340)
-
- ([dc03b7d](https://github.com/Vonage/vonage-dotnet-sdk/commit/dc03b7de823501632d855525c59d8dfc1272d01b))
+- Add Polysharp, update C# to latest version (#340) ([dc03b7d](https://github.com/Vonage/vonage-dotnet-sdk/commit/dc03b7de823501632d855525c59d8dfc1272d01b))
 
 - Pipeline updates (#342)
 
@@ -4097,13 +4092,9 @@ Co-authored-by: NexmoDev <44278943+NexmoDev@users.noreply.github.com> ([87296e3]
 
 * Fight primitive obsession on http client options ([d8de61a](https://github.com/Vonage/vonage-dotnet-sdk/commit/d8de61a68c6ee18641b4be6b1da1293defdf4321))
 
-- Use configuration for Video and Meetings, refactor Configuration (#349)
+- Use configuration for Video and Meetings, refactor Configuration (#349) ([4bd1dd3](https://github.com/Vonage/vonage-dotnet-sdk/commit/4bd1dd3178f53f9074702c8e9040a11de27cef91))
 
- ([4bd1dd3](https://github.com/Vonage/vonage-dotnet-sdk/commit/4bd1dd3178f53f9074702c8e9040a11de27cef91))
-
-- Fix multiframework build (#350)
-
- ([4b4d215](https://github.com/Vonage/vonage-dotnet-sdk/commit/4b4d2152c155ddd7b6fb236c10366d30ae67b09f))
+- Fix multiframework build (#350) ([4b4d215](https://github.com/Vonage/vonage-dotnet-sdk/commit/4b4d2152c155ddd7b6fb236c10366d30ae67b09f))
 
 - Meetings/rooms (#339)
 
@@ -4209,9 +4200,7 @@ Co-authored-by: NexmoDev <44278943+NexmoDev@users.noreply.github.com> ([87296e3]
 
 * Remove logger verbosity from build ([86d020f](https://github.com/Vonage/vonage-dotnet-sdk/commit/86d020fcd40467021d96d03bbcdacf0f8e6904a4))
 
-- Add missing environment variables on pipeline (#354)
-
- ([615029d](https://github.com/Vonage/vonage-dotnet-sdk/commit/615029de3f285eb93c257b5c59cb84d4cb869301))
+- Add missing environment variables on pipeline (#354) ([615029d](https://github.com/Vonage/vonage-dotnet-sdk/commit/615029de3f285eb93c257b5c59cb84d4cb869301))
 
 - Sip/devx 6866 (#355)
 
@@ -4281,9 +4270,7 @@ Co-authored-by: NexmoDev <44278943+NexmoDev@users.noreply.github.com> ([87296e3]
 
 * Fix broadcast layout creation ([e203bfc](https://github.com/Vonage/vonage-dotnet-sdk/commit/e203bfc4ee8f2e1d9bcff6acfc190d4281226958))
 
-- Package update (#358)
-
- ([824edcc](https://github.com/Vonage/vonage-dotnet-sdk/commit/824edcc22f7eb268216381eb6164f4e77e3f130d))
+- Package update (#358) ([824edcc](https://github.com/Vonage/vonage-dotnet-sdk/commit/824edcc22f7eb268216381eb6164f4e77e3f130d))
 
 - Pipeline performance improvement (#360)
 
@@ -4311,9 +4298,7 @@ Co-authored-by: NexmoDev <44278943+NexmoDev@users.noreply.github.com> ([87296e3]
 
 * Remove unused members ([ef9928a](https://github.com/Vonage/vonage-dotnet-sdk/commit/ef9928a304af3459bcb99c3ad7f0d7c3caa520a4))
 
-- Remove duplication following code health degradation (#361)
-
- ([96f63a6](https://github.com/Vonage/vonage-dotnet-sdk/commit/96f63a625b5ec554a1948c01e0810a7560cd5a16))
+- Remove duplication following code health degradation (#361) ([96f63a6](https://github.com/Vonage/vonage-dotnet-sdk/commit/96f63a625b5ec554a1948c01e0810a7560cd5a16))
 
 - Split Messages tests under separate categories (#363)
 
@@ -4321,13 +4306,9 @@ Co-authored-by: NexmoDev <44278943+NexmoDev@users.noreply.github.com> ([87296e3]
 
 * Split MessagesTests into several sub-sections (SMS, MMS, WhatsApp, etc). ([51792d5](https://github.com/Vonage/vonage-dotnet-sdk/commit/51792d570e4338e369f8addb9d0a579a61f978b6))
 
-- Use System.Text.Json instead of Newtonsoft, use fixed ordering on serialization to allow file reordering while cleaning (#366)
+- Use System.Text.Json instead of Newtonsoft, use fixed ordering on serialization to allow file reordering while cleaning (#366) ([0825fb0](https://github.com/Vonage/vonage-dotnet-sdk/commit/0825fb0509e92cf428ac0e2ebdb8e9bad56dcbcb))
 
- ([0825fb0](https://github.com/Vonage/vonage-dotnet-sdk/commit/0825fb0509e92cf428ac0e2ebdb8e9bad56dcbcb))
-
-- Simplify client constructors by using ClientConfiguration only (#367)
-
- ([5fb3c51](https://github.com/Vonage/vonage-dotnet-sdk/commit/5fb3c5162c39af040a481c8acc5d5d7b66faf3f1))
+- Simplify client constructors by using ClientConfiguration only (#367) ([5fb3c51](https://github.com/Vonage/vonage-dotnet-sdk/commit/5fb3c5162c39af040a481c8acc5d5d7b66faf3f1))
 
 - Improve IResultFailures (#368)
 
@@ -4401,13 +4382,9 @@ Co-authored-by: Karl Lingiah <karl@superchilled.co.uk>
 
 Co-authored-by: Karl Lingiah <karl@superchilled.co.uk> ([8edb64b](https://github.com/Vonage/vonage-dotnet-sdk/commit/8edb64b9c4f7bd7e1c3a8f2c895e3c44a92fe1b9))
 
-- Force Vonage.Common to be included in dotnet pack (#370)
+- Force Vonage.Common to be included in dotnet pack (#370) ([15ed790](https://github.com/Vonage/vonage-dotnet-sdk/commit/15ed7903d56590419ecdf0a4bfdb8b2a7bae4a97))
 
- ([15ed790](https://github.com/Vonage/vonage-dotnet-sdk/commit/15ed7903d56590419ecdf0a4bfdb8b2a7bae4a97))
-
-- Remove integration testing (not applicable) (#371)
-
- ([a7fff14](https://github.com/Vonage/vonage-dotnet-sdk/commit/a7fff148d57a4d10a2a2c090c186a355a46e2f5b))
+- Remove integration testing (not applicable) (#371) ([a7fff14](https://github.com/Vonage/vonage-dotnet-sdk/commit/a7fff148d57a4d10a2a2c090c186a355a46e2f5b))
 
 - Improve exceptions details for GetUnsafe methods on monads (#372)
 
@@ -4421,8 +4398,7 @@ Co-authored-by: Karl Lingiah <karl@superchilled.co.uk> ([8edb64b](https://github
 
 * Add missing Serializable attribute ([b9e8b38](https://github.com/Vonage/vonage-dotnet-sdk/commit/b9e8b3857ac7f03dd67f3b351a71ba7ce0b2f78d))
 
-- Bump Vonage.Server v7.0.2-beta
- ([bed1b4b](https://github.com/Vonage/vonage-dotnet-sdk/commit/bed1b4b7e08c0d3953160f2e79165b52f0162797))
+- Bump Vonage.Server v7.0.2-beta ([bed1b4b](https://github.com/Vonage/vonage-dotnet-sdk/commit/bed1b4b7e08c0d3953160f2e79165b52f0162797))
 
 - [DEVX-7140] Remove hardcoded keys (#373)
 
@@ -4462,17 +4438,13 @@ Co-authored-by: Karl Lingiah <karl@superchilled.co.uk> ([8edb64b](https://github
 
 - Unify test class names (#378) ([e31700e](https://github.com/Vonage/vonage-dotnet-sdk/commit/e31700e9fe88d94c643797439eed27f605ca57ae))
 
-- Bump version to v6.3.0
- ([1fb8362](https://github.com/Vonage/vonage-dotnet-sdk/commit/1fb8362a5c8a4474ab846bb283433ba56a266db8))
+- Bump version to v6.3.0 ([1fb8362](https://github.com/Vonage/vonage-dotnet-sdk/commit/1fb8362a5c8a4474ab846bb283433ba56a266db8))
 
-- Update changelog
- ([fb6c6cc](https://github.com/Vonage/vonage-dotnet-sdk/commit/fb6c6cc30de0c0e2eefe95c324bc1a2a2a3eb810))
+- Update changelog ([fb6c6cc](https://github.com/Vonage/vonage-dotnet-sdk/commit/fb6c6cc30de0c0e2eefe95c324bc1a2a2a3eb810))
 
-- Bump version to v6.3.1
- ([1135897](https://github.com/Vonage/vonage-dotnet-sdk/commit/113589739c5d7b283853151f6aca591e817c3a5f))
+- Bump version to v6.3.1 ([1135897](https://github.com/Vonage/vonage-dotnet-sdk/commit/113589739c5d7b283853151f6aca591e817c3a5f))
 
-- Add editorconfig file
- ([1ec8fce](https://github.com/Vonage/vonage-dotnet-sdk/commit/1ec8fce1053a53579a4f43974d311bac85349483))
+- Add editorconfig file ([1ec8fce](https://github.com/Vonage/vonage-dotnet-sdk/commit/1ec8fce1053a53579a4f43974d311bac85349483))
 
 
 ### Pipelines
@@ -4602,8 +4574,7 @@ Co-authored-by: Karl Lingiah <karl@superchilled.co.uk> ([8edb64b](https://github
 
 - Revert "Add editorconfig file"
 
-This reverts commit 1ec8fce1053a53579a4f43974d311bac85349483.
- ([4c56e47](https://github.com/Vonage/vonage-dotnet-sdk/commit/4c56e472eff2d2b9d2fff4669c8ec5404c21f22a))
+This reverts commit 1ec8fce1053a53579a4f43974d311bac85349483. ([4c56e47](https://github.com/Vonage/vonage-dotnet-sdk/commit/4c56e472eff2d2b9d2fff4669c8ec5404c21f22a))
 
 Full Changelog: [v6.0.2-rc...v6.9.0](https://github.com/Vonage/vonage-dotnet-sdk/compare/v6.0.2-rc...v6.9.0)
 
@@ -4618,11 +4589,9 @@ Adding RealTimeData option for AdvancedNumberInsights ([7d56853](https://github.
 
 ### Other
 
-- Adding RealTimeData option for AdvancedNumberInsights
- ([92bbd88](https://github.com/Vonage/vonage-dotnet-sdk/commit/92bbd8808ae2ecd30ed79cc85e244d355f349aca))
+- Adding RealTimeData option for AdvancedNumberInsights ([92bbd88](https://github.com/Vonage/vonage-dotnet-sdk/commit/92bbd8808ae2ecd30ed79cc85e244d355f349aca))
 
-- 'Bumping version to 6.0.2-rc'
- ([4189dab](https://github.com/Vonage/vonage-dotnet-sdk/commit/4189dab236817de8afdf73098cc8842b3cb25908))
+- 'Bumping version to 6.0.2-rc' ([4189dab](https://github.com/Vonage/vonage-dotnet-sdk/commit/4189dab236817de8afdf73098cc8842b3cb25908))
 
 Full Changelog: [v6.0.1-rc...v6.0.2-rc](https://github.com/Vonage/vonage-dotnet-sdk/compare/v6.0.1-rc...v6.0.2-rc)
 
@@ -4641,21 +4610,17 @@ Dev into Main for release ([5f929a7](https://github.com/Vonage/vonage-dotnet-sdk
 
 ### Other
 
-- Removing VersionPrefix from project file as to not confuse
- ([c7c3299](https://github.com/Vonage/vonage-dotnet-sdk/commit/c7c329958536081bd43c9bcc1765f515a80049a4))
+- Removing VersionPrefix from project file as to not confuse ([c7c3299](https://github.com/Vonage/vonage-dotnet-sdk/commit/c7c329958536081bd43c9bcc1765f515a80049a4))
 
-- Remaning number insight methods to remove confusion
- ([018153e](https://github.com/Vonage/vonage-dotnet-sdk/commit/018153e6c99b96296a6b7efdc610f4d4b0398f43))
+- Remaning number insight methods to remove confusion ([018153e](https://github.com/Vonage/vonage-dotnet-sdk/commit/018153e6c99b96296a6b7efdc610f4d4b0398f43))
 
-- 'Bumping version to 6.0.1-rc'
- ([1239541](https://github.com/Vonage/vonage-dotnet-sdk/commit/1239541cf3a9288c59d6e289f003a3b27ec7e85a))
+- 'Bumping version to 6.0.1-rc' ([1239541](https://github.com/Vonage/vonage-dotnet-sdk/commit/1239541cf3a9288c59d6e289f003a3b27ec7e85a))
 
 
 ### Reverts
 
 - Reverting the removal of .ToString on Ncco
-Making Serialisation Settings public
- ([c2ceb5f](https://github.com/Vonage/vonage-dotnet-sdk/commit/c2ceb5f8899976d632f76f9bbe614ccdb90f00fb))
+Making Serialisation Settings public ([c2ceb5f](https://github.com/Vonage/vonage-dotnet-sdk/commit/c2ceb5f8899976d632f76f9bbe614ccdb90f00fb))
 
 Full Changelog: [v6.0.0-rc...v6.0.1-rc](https://github.com/Vonage/vonage-dotnet-sdk/compare/v6.0.0-rc...v6.0.1-rc)
 
@@ -4694,24 +4659,18 @@ Pulling dev into main ready for release ([0ead3a3](https://github.com/Vonage/von
 
 ### Other
 
-- Removing legacy nexmo classes
- ([311ce6f](https://github.com/Vonage/vonage-dotnet-sdk/commit/311ce6f478a08bc675e16ae5fe46d7f302cdd4e4))
+- Removing legacy nexmo classes ([311ce6f](https://github.com/Vonage/vonage-dotnet-sdk/commit/311ce6f478a08bc675e16ae5fe46d7f302cdd4e4))
 
-- Updating to version 6
- ([848e504](https://github.com/Vonage/vonage-dotnet-sdk/commit/848e504b8d8f4c3ec9d20a2595c54babd4b1d74e))
+- Updating to version 6 ([848e504](https://github.com/Vonage/vonage-dotnet-sdk/commit/848e504b8d8f4c3ec9d20a2595c54babd4b1d74e))
 
-- Setting serialization settings in singular place
- ([93829cc](https://github.com/Vonage/vonage-dotnet-sdk/commit/93829cc05af1a193b5699b54539c0dbf95ba8518))
+- Setting serialization settings in singular place ([93829cc](https://github.com/Vonage/vonage-dotnet-sdk/commit/93829cc05af1a193b5699b54539c0dbf95ba8518))
 
-- Adding SMS, MMS and WhatsApp messages
- ([7befd35](https://github.com/Vonage/vonage-dotnet-sdk/commit/7befd35fab6f697ac67615bd7f7ff273a3cae5de))
+- Adding SMS, MMS and WhatsApp messages ([7befd35](https://github.com/Vonage/vonage-dotnet-sdk/commit/7befd35fab6f697ac67615bd7f7ff273a3cae5de))
 
-- Changing the auth type
- ([8924588](https://github.com/Vonage/vonage-dotnet-sdk/commit/8924588c41d451a52d0aac0fa7da800fcf9e7e7c))
+- Changing the auth type ([8924588](https://github.com/Vonage/vonage-dotnet-sdk/commit/8924588c41d451a52d0aac0fa7da800fcf9e7e7c))
 
 - Changing tests to use bearer auth
-Adjusting templates for array of objects not strings
- ([604f7f9](https://github.com/Vonage/vonage-dotnet-sdk/commit/604f7f9e373a6220106913ef1678559bec083fa8))
+Adjusting templates for array of objects not strings ([604f7f9](https://github.com/Vonage/vonage-dotnet-sdk/commit/604f7f9e373a6220106913ef1678559bec083fa8))
 
 - Update Vonage.Test.Unit/Data/MessagesTests/SendMmsVcardAsyncReturnsOk-request.json
 
@@ -4729,41 +4688,31 @@ Co-authored-by: Karl Lingiah <karl@superchilled.co.uk> ([780fc80](https://github
 
 Co-authored-by: Karl Lingiah <karl@superchilled.co.uk> ([3f6c7f4](https://github.com/Vonage/vonage-dotnet-sdk/commit/3f6c7f4ba0a3db1cffa3747f485a9f883d11fa05))
 
-- Fixing merge issues
- ([f12136a](https://github.com/Vonage/vonage-dotnet-sdk/commit/f12136a0e41e791bdd45a4afc74ee4a185290b25))
+- Fixing merge issues ([f12136a](https://github.com/Vonage/vonage-dotnet-sdk/commit/f12136a0e41e791bdd45a4afc74ee4a185290b25))
 
-- Messenger messages
- ([668d5dc](https://github.com/Vonage/vonage-dotnet-sdk/commit/668d5dcfd43d7470b3f4bc2a1e5c871ce566f72b))
+- Messenger messages ([668d5dc](https://github.com/Vonage/vonage-dotnet-sdk/commit/668d5dcfd43d7470b3f4bc2a1e5c871ce566f72b))
 
-- Adding Viber messaging to messagers API
- ([068d986](https://github.com/Vonage/vonage-dotnet-sdk/commit/068d986c904e77836da17184f01a3864f0f0346c))
+- Adding Viber messaging to messagers API ([068d986](https://github.com/Vonage/vonage-dotnet-sdk/commit/068d986c904e77836da17184f01a3864f0f0346c))
 
 - Typo in json test file ([e5186a8](https://github.com/Vonage/vonage-dotnet-sdk/commit/e5186a8d533f44b5d3e2725cd8b518bcf1116f72))
 
 - Fxing badly formed xml comment ([80e6bc2](https://github.com/Vonage/vonage-dotnet-sdk/commit/80e6bc2375d439f8fdc2e5ce22b428e8ab377862))
 
-- Fixing issue with unit tests that meant urls were not being checked if there was a request body
- ([70fdc16](https://github.com/Vonage/vonage-dotnet-sdk/commit/70fdc16c8a350b36f3ee6b4f6376b2f69d2e6cf3))
+- Fixing issue with unit tests that meant urls were not being checked if there was a request body ([70fdc16](https://github.com/Vonage/vonage-dotnet-sdk/commit/70fdc16c8a350b36f3ee6b4f6376b2f69d2e6cf3))
 
 - Refactoring NCCO Action to have get only property for action type
 Removal of NccoConverter
-Tests that use NCCO refactored
- ([2e56d85](https://github.com/Vonage/vonage-dotnet-sdk/commit/2e56d85c54475636df28c69a73ca329de3161ae4))
+Tests that use NCCO refactored ([2e56d85](https://github.com/Vonage/vonage-dotnet-sdk/commit/2e56d85c54475636df28c69a73ca329de3161ae4))
 
-- Moving to use bool in code instead of strings
- ([f151ea4](https://github.com/Vonage/vonage-dotnet-sdk/commit/f151ea4ab4f54506ae2ed598d2c59b5d11fbccbb))
+- Moving to use bool in code instead of strings ([f151ea4](https://github.com/Vonage/vonage-dotnet-sdk/commit/f151ea4ab4f54506ae2ed598d2c59b5d11fbccbb))
 
-- Application capabilities enum refactor
- ([0a8bd54](https://github.com/Vonage/vonage-dotnet-sdk/commit/0a8bd547e3c7b72e33b571983503ccb34dfe5d3e))
+- Application capabilities enum refactor ([0a8bd54](https://github.com/Vonage/vonage-dotnet-sdk/commit/0a8bd547e3c7b72e33b571983503ccb34dfe5d3e))
 
-- Correcting enum capitalisation for Messaging and Number Insights
- ([7bd3a17](https://github.com/Vonage/vonage-dotnet-sdk/commit/7bd3a17c4dd6ea9f423c246bc48f759726f26963))
+- Correcting enum capitalisation for Messaging and Number Insights ([7bd3a17](https://github.com/Vonage/vonage-dotnet-sdk/commit/7bd3a17c4dd6ea9f423c246bc48f759726f26963))
 
-- PhoneEndpoint enum rename
- ([a868485](https://github.com/Vonage/vonage-dotnet-sdk/commit/a8684857badb8c8b35b96846508dc2ee70aa1385))
+- PhoneEndpoint enum rename ([a868485](https://github.com/Vonage/vonage-dotnet-sdk/commit/a8684857badb8c8b35b96846508dc2ee70aa1385))
 
-- 'Bumping version to 6.0.0-rc'
- ([71cf431](https://github.com/Vonage/vonage-dotnet-sdk/commit/71cf43114e835e7a5b0da98df28bbed79be4c2bf))
+- 'Bumping version to 6.0.0-rc' ([71cf431](https://github.com/Vonage/vonage-dotnet-sdk/commit/71cf43114e835e7a5b0da98df28bbed79be4c2bf))
 
 Full Changelog: [v5.10.0...v6.0.0-rc](https://github.com/Vonage/vonage-dotnet-sdk/compare/v5.10.0...v6.0.0-rc)
 
@@ -4792,36 +4741,39 @@ Dev into Main for Release ([cd3c53a](https://github.com/Vonage/vonage-dotnet-sdk
 
 ### Other
 
+- Adding unit test for Redact and ShortCodes ([cb2e0d8](https://github.com/Vonage/vonage-dotnet-sdk/commit/cb2e0d8b63873bf77b8cc24f7b60bab477775574))
+
+- Adding hateos link checks ([7ccf0d1](https://github.com/Vonage/vonage-dotnet-sdk/commit/7ccf0d1a6dedce13fbbe11f1c808321c5316709a))
+
+- Moving redaction types to own files ([9ecb974](https://github.com/Vonage/vonage-dotnet-sdk/commit/9ecb974af96b1c313031175b99c3c3c4a1774de4))
+
+- Removing PemParser from code coverage ([5b6b252](https://github.com/Vonage/vonage-dotnet-sdk/commit/5b6b2523e522742640cd5a1a4ca4d59aa4b2a151))
+
+- MEssaging and Logprovider tests changes ([26dd393](https://github.com/Vonage/vonage-dotnet-sdk/commit/26dd393605924f0760df8b846b9c7ade32509091))
+
+- Removing logger tests ([5dc09c4](https://github.com/Vonage/vonage-dotnet-sdk/commit/5dc09c467750726929bba9057e7bf48bf1759cc8))
+
 - Update issue templates
 
 Adding issues templates ([ef3761a](https://github.com/Vonage/vonage-dotnet-sdk/commit/ef3761a69b05f140db9666ae3ba3858abc39891a))
 
-- Merging dev in
- ([a979d42](https://github.com/Vonage/vonage-dotnet-sdk/commit/a979d42ee2d4a9392e1e971d0df36551897ce630))
+- Merging dev in ([a979d42](https://github.com/Vonage/vonage-dotnet-sdk/commit/a979d42ee2d4a9392e1e971d0df36551897ce630))
 
-- Merging dev
- ([2f7fc0c](https://github.com/Vonage/vonage-dotnet-sdk/commit/2f7fc0c087a2f8e7ca2d3f30311525fa83fb2586))
+- Merging dev ([2f7fc0c](https://github.com/Vonage/vonage-dotnet-sdk/commit/2f7fc0c087a2f8e7ca2d3f30311525fa83fb2586))
 
-- Adding Auth exception
- ([0dd59ae](https://github.com/Vonage/vonage-dotnet-sdk/commit/0dd59aeb0600b01c4ac40cd8aa69a2b818819bea))
+- Adding Auth exception ([0dd59ae](https://github.com/Vonage/vonage-dotnet-sdk/commit/0dd59aeb0600b01c4ac40cd8aa69a2b818819bea))
 
-- Refactoring of Messaging tests
- ([ef15833](https://github.com/Vonage/vonage-dotnet-sdk/commit/ef15833363434e850b72f25bd571033365c57f8b))
+- Refactoring of Messaging tests ([ef15833](https://github.com/Vonage/vonage-dotnet-sdk/commit/ef15833363434e850b72f25bd571033365c57f8b))
 
-- Adding dev as PR build trigger
- ([82ef986](https://github.com/Vonage/vonage-dotnet-sdk/commit/82ef986e56cbb4db9bea553c942d7a87097fab2d))
+- Adding dev as PR build trigger ([82ef986](https://github.com/Vonage/vonage-dotnet-sdk/commit/82ef986e56cbb4db9bea553c942d7a87097fab2d))
 
-- Adding msbuild setup set to fix .net framework build issue
- ([5241795](https://github.com/Vonage/vonage-dotnet-sdk/commit/524179570062d9e3e9d977975b4696438597b22c))
+- Adding msbuild setup set to fix .net framework build issue ([5241795](https://github.com/Vonage/vonage-dotnet-sdk/commit/524179570062d9e3e9d977975b4696438597b22c))
 
-- Removing 461 from unit tests, 462 is sufficient
- ([eede53c](https://github.com/Vonage/vonage-dotnet-sdk/commit/eede53c70f30274cc7c001d9c963862a6a794d53))
+- Removing 461 from unit tests, 462 is sufficient ([eede53c](https://github.com/Vonage/vonage-dotnet-sdk/commit/eede53c70f30274cc7c001d9c963862a6a794d53))
 
-- Removing 461 from nexmo tests
- ([8ebe881](https://github.com/Vonage/vonage-dotnet-sdk/commit/8ebe8817d8bb643e35b9ee2ff08c2e57f731983f))
+- Removing 461 from nexmo tests ([8ebe881](https://github.com/Vonage/vonage-dotnet-sdk/commit/8ebe8817d8bb643e35b9ee2ff08c2e57f731983f))
 
-- Preparing for next release and adding real time data to advanced number insights
- ([3db1a68](https://github.com/Vonage/vonage-dotnet-sdk/commit/3db1a68e1ac956a497b02c17c7cf117993be687c))
+- Preparing for next release and adding real time data to advanced number insights ([3db1a68](https://github.com/Vonage/vonage-dotnet-sdk/commit/3db1a68e1ac956a497b02c17c7cf117993be687c))
 
 Full Changelog: [v5.9.5...v5.10.0](https://github.com/Vonage/vonage-dotnet-sdk/compare/v5.9.5...v5.10.0)
 
@@ -4829,8 +4781,7 @@ Full Changelog: [v5.9.5...v5.10.0](https://github.com/Vonage/vonage-dotnet-sdk/c
 
 ### Other
 
-- Bumping to version 5.9.5
- ([91b0f5e](https://github.com/Vonage/vonage-dotnet-sdk/commit/91b0f5ec13786c9259e79c9d4dcd95b50609246d))
+- Bumping to version 5.9.5 ([91b0f5e](https://github.com/Vonage/vonage-dotnet-sdk/commit/91b0f5ec13786c9259e79c9d4dcd95b50609246d))
 
 Full Changelog: [v5.9.4...v5.9.5](https://github.com/Vonage/vonage-dotnet-sdk/compare/v5.9.4...v5.9.5)
 
@@ -4851,23 +4802,17 @@ Devx 1999 ([189a7fe](https://github.com/Vonage/vonage-dotnet-sdk/commit/189a7fec
 
 - Removed line that breaks the code ([13d8d0d](https://github.com/Vonage/vonage-dotnet-sdk/commit/13d8d0d5f599cf3e7d85b5583056af0294eeeaf0))
 
-- Changing biuld action to reflect new main branch name
- ([f7d2199](https://github.com/Vonage/vonage-dotnet-sdk/commit/f7d219981248568b566332342578a945be1ef541))
+- Changing biuld action to reflect new main branch name ([f7d2199](https://github.com/Vonage/vonage-dotnet-sdk/commit/f7d219981248568b566332342578a945be1ef541))
 
-- Moving test json to json files for maintainability
- ([1734147](https://github.com/Vonage/vonage-dotnet-sdk/commit/1734147785adb9c4d2d801ae76f9b813e2785fa9))
+- Moving test json to json files for maintainability ([1734147](https://github.com/Vonage/vonage-dotnet-sdk/commit/1734147785adb9c4d2d801ae76f9b813e2785fa9))
 
-- Adding Type to NCCO Input
- ([4bb9d31](https://github.com/Vonage/vonage-dotnet-sdk/commit/4bb9d31789c30265901425ed68c54925a5921e59))
+- Adding Type to NCCO Input ([4bb9d31](https://github.com/Vonage/vonage-dotnet-sdk/commit/4bb9d31789c30265901425ed68c54925a5921e59))
 
-- CallUpdate Test refactor
- ([b24a252](https://github.com/Vonage/vonage-dotnet-sdk/commit/b24a2525a194c843ed9fdca16ddefc2f7419ec94))
+- CallUpdate Test refactor ([b24a252](https://github.com/Vonage/vonage-dotnet-sdk/commit/b24a2525a194c843ed9fdca16ddefc2f7419ec94))
 
-- Fixing build issue
- ([bf2c303](https://github.com/Vonage/vonage-dotnet-sdk/commit/bf2c3034a3b23620cbaa7c3cd5151fe1cd8f223a))
+- Fixing build issue ([bf2c303](https://github.com/Vonage/vonage-dotnet-sdk/commit/bf2c3034a3b23620cbaa7c3cd5151fe1cd8f223a))
 
-- 'Bumping version to 5.9.4'
- ([d1d9e81](https://github.com/Vonage/vonage-dotnet-sdk/commit/d1d9e819d123abd5b78e8f78306be8e003e35c66))
+- 'Bumping version to 5.9.4' ([d1d9e81](https://github.com/Vonage/vonage-dotnet-sdk/commit/d1d9e819d123abd5b78e8f78306be8e003e35c66))
 
 Full Changelog: [v5.9.3...v5.9.4](https://github.com/Vonage/vonage-dotnet-sdk/compare/v5.9.3...v5.9.4)
 
@@ -4882,14 +4827,11 @@ Fixing an issue caused by the usage of a non thread safe Dictionary. ([da8a1f0](
 
 ### Other
 
-- Replace Dictionary with ConcurrentDictionary
- ([2558b4b](https://github.com/Vonage/vonage-dotnet-sdk/commit/2558b4ba9d84b4200cc368e7a8fa670f6f2723c4))
+- Replace Dictionary with ConcurrentDictionary ([2558b4b](https://github.com/Vonage/vonage-dotnet-sdk/commit/2558b4ba9d84b4200cc368e7a8fa670f6f2723c4))
 
-- 'Bumping version to .5.9.3'
- ([8234083](https://github.com/Vonage/vonage-dotnet-sdk/commit/8234083a84ba1699e00e4b8c0cc0d5b9afb4084b))
+- 'Bumping version to .5.9.3' ([8234083](https://github.com/Vonage/vonage-dotnet-sdk/commit/8234083a84ba1699e00e4b8c0cc0d5b9afb4084b))
 
-- 'Bumping version to 5.9.3'
- ([7ab3784](https://github.com/Vonage/vonage-dotnet-sdk/commit/7ab3784a83f12cddae9f1d110993bcd58b847953))
+- 'Bumping version to 5.9.3' ([7ab3784](https://github.com/Vonage/vonage-dotnet-sdk/commit/7ab3784a83f12cddae9f1d110993bcd58b847953))
 
 Full Changelog: [v5.9.2...v5.9.3](https://github.com/Vonage/vonage-dotnet-sdk/compare/v5.9.2...v5.9.3)
 
@@ -4904,26 +4846,7 @@ Fixing bug with roaming being `not_roaming` and cleaning up some tests ([dfa8be7
 
 ### Other
 
-- Adding unit test for Redact and ShortCodes
- ([cb2e0d8](https://github.com/Vonage/vonage-dotnet-sdk/commit/cb2e0d8b63873bf77b8cc24f7b60bab477775574))
-
-- Adding hateos link checks
- ([7ccf0d1](https://github.com/Vonage/vonage-dotnet-sdk/commit/7ccf0d1a6dedce13fbbe11f1c808321c5316709a))
-
-- Moving redaction types to own files
- ([9ecb974](https://github.com/Vonage/vonage-dotnet-sdk/commit/9ecb974af96b1c313031175b99c3c3c4a1774de4))
-
-- Removing PemParser from code coverage
- ([5b6b252](https://github.com/Vonage/vonage-dotnet-sdk/commit/5b6b2523e522742640cd5a1a4ca4d59aa4b2a151))
-
-- MEssaging and Logprovider tests changes
- ([26dd393](https://github.com/Vonage/vonage-dotnet-sdk/commit/26dd393605924f0760df8b846b9c7ade32509091))
-
-- Removing logger tests
- ([5dc09c4](https://github.com/Vonage/vonage-dotnet-sdk/commit/5dc09c467750726929bba9057e7bf48bf1759cc8))
-
-- Fixing bug with roaming being not_roaming and cleaning up some tests
- ([1e73d21](https://github.com/Vonage/vonage-dotnet-sdk/commit/1e73d213d4ee8a6726fa8b4206452e8f5bc63dbf))
+- Fixing bug with roaming being not_roaming and cleaning up some tests ([1e73d21](https://github.com/Vonage/vonage-dotnet-sdk/commit/1e73d213d4ee8a6726fa8b4206452e8f5bc63dbf))
 
 Full Changelog: [v5.9.1...v5.9.2](https://github.com/Vonage/vonage-dotnet-sdk/compare/v5.9.1...v5.9.2)
 
@@ -4935,8 +4858,7 @@ Full Changelog: [v5.9.1...v5.9.2](https://github.com/Vonage/vonage-dotnet-sdk/co
 
 Source Linking, Symbols and Deterministic Building ([f010418](https://github.com/Vonage/vonage-dotnet-sdk/commit/f0104183e67e3f7f87675a238c818e46cc35fed0))
 
-- Merge from master
- ([0b08b63](https://github.com/Vonage/vonage-dotnet-sdk/commit/0b08b63270c050b051db4df1ec49a063d927da51))
+- Merge from master ([0b08b63](https://github.com/Vonage/vonage-dotnet-sdk/commit/0b08b63270c050b051db4df1ec49a063d927da51))
 
 - Merge pull request #257 from Vonage/strong-name
 
@@ -4945,35 +4867,25 @@ Strong-name Package ([7a4c3e0](https://github.com/Vonage/vonage-dotnet-sdk/commi
 
 ### Other
 
-- Creating an SNK file and strongly named build configuration
- ([8e937c5](https://github.com/Vonage/vonage-dotnet-sdk/commit/8e937c5ddce8291d6b2f5e27df64e14b5bd6a7f1))
+- Creating an SNK file and strongly named build configuration ([8e937c5](https://github.com/Vonage/vonage-dotnet-sdk/commit/8e937c5ddce8291d6b2f5e27df64e14b5bd6a7f1))
 
-- Changing package id for singed package
- ([a37758c](https://github.com/Vonage/vonage-dotnet-sdk/commit/a37758c84be58f957b984dde19afa7f3f86266f1))
+- Changing package id for singed package ([a37758c](https://github.com/Vonage/vonage-dotnet-sdk/commit/a37758c84be58f957b984dde19afa7f3f86266f1))
 
-- Changes to nuget publis action to create signed package
- ([f27aed8](https://github.com/Vonage/vonage-dotnet-sdk/commit/f27aed890054cb0369b9e97fc9656334cead7f39))
+- Changes to nuget publis action to create signed package ([f27aed8](https://github.com/Vonage/vonage-dotnet-sdk/commit/f27aed890054cb0369b9e97fc9656334cead7f39))
 
-- Adding switches to create symbol packages
- ([373abf2](https://github.com/Vonage/vonage-dotnet-sdk/commit/373abf266ccb0ba7276999208a4df0c34b7fc3d1))
+- Adding switches to create symbol packages ([373abf2](https://github.com/Vonage/vonage-dotnet-sdk/commit/373abf266ccb0ba7276999208a4df0c34b7fc3d1))
 
-- Adding source link and some repo details for packaging
- ([e6dbd2b](https://github.com/Vonage/vonage-dotnet-sdk/commit/e6dbd2b88c398e4046b4d72ec166086264d6f076))
+- Adding source link and some repo details for packaging ([e6dbd2b](https://github.com/Vonage/vonage-dotnet-sdk/commit/e6dbd2b88c398e4046b4d72ec166086264d6f076))
 
-- Version bump
- ([afc4e28](https://github.com/Vonage/vonage-dotnet-sdk/commit/afc4e28b6a3bfd2833a6fe8877174158af9d0e78))
+- Version bump ([afc4e28](https://github.com/Vonage/vonage-dotnet-sdk/commit/afc4e28b6a3bfd2833a6fe8877174158af9d0e78))
 
-- Adding description and assembly version bump
- ([338636e](https://github.com/Vonage/vonage-dotnet-sdk/commit/338636eeb50486aeec05eaaf94f835a7b5480311))
+- Adding description and assembly version bump ([338636e](https://github.com/Vonage/vonage-dotnet-sdk/commit/338636eeb50486aeec05eaaf94f835a7b5480311))
 
-- Package id
- ([d10ae1f](https://github.com/Vonage/vonage-dotnet-sdk/commit/d10ae1f332dcfc698b7248a72645cb4a7a29e328))
+- Package id ([d10ae1f](https://github.com/Vonage/vonage-dotnet-sdk/commit/d10ae1f332dcfc698b7248a72645cb4a7a29e328))
 
-- Conditional inclusion of System.Web in Unit Test projects
- ([041e8d6](https://github.com/Vonage/vonage-dotnet-sdk/commit/041e8d665539182bdc7bf2af12d1c6aa0944ef43))
+- Conditional inclusion of System.Web in Unit Test projects ([041e8d6](https://github.com/Vonage/vonage-dotnet-sdk/commit/041e8d665539182bdc7bf2af12d1c6aa0944ef43))
 
-- 'Bumping version to 5.9.1'
- ([bef1e70](https://github.com/Vonage/vonage-dotnet-sdk/commit/bef1e709f7f334eb0cd2a2c524d1899655dd7ef8))
+- 'Bumping version to 5.9.1' ([bef1e70](https://github.com/Vonage/vonage-dotnet-sdk/commit/bef1e709f7f334eb0cd2a2c524d1899655dd7ef8))
 
 Full Changelog: [v5.9.0...v5.9.1](https://github.com/Vonage/vonage-dotnet-sdk/compare/v5.9.0...v5.9.1)
 
@@ -4988,11 +4900,9 @@ adding random from number feature to .NET SDK ([9af7ddf](https://github.com/Vona
 
 ### Other
 
-- Adding random from number feature to .NET SDK
- ([bb39173](https://github.com/Vonage/vonage-dotnet-sdk/commit/bb391734ef10f7ceac69f9358882f4b20f444937))
+- Adding random from number feature to .NET SDK ([bb39173](https://github.com/Vonage/vonage-dotnet-sdk/commit/bb391734ef10f7ceac69f9358882f4b20f444937))
 
-- 'Bumping version to 5.9.0'
- ([6d27ade](https://github.com/Vonage/vonage-dotnet-sdk/commit/6d27ade0079059508a43d2b08d5f7b00867ca661))
+- 'Bumping version to 5.9.0' ([6d27ade](https://github.com/Vonage/vonage-dotnet-sdk/commit/6d27ade0079059508a43d2b08d5f7b00867ca661))
 
 Full Changelog: [v5.8.0...v5.9.0](https://github.com/Vonage/vonage-dotnet-sdk/compare/v5.8.0...v5.9.0)
 
@@ -5011,19 +4921,16 @@ Support for NI Null values ([4385f37](https://github.com/Vonage/vonage-dotnet-sd
 
 ### Other
 
-- Moving readme/GHA to 5.x
- ([fbf653e](https://github.com/Vonage/vonage-dotnet-sdk/commit/fbf653e873fa99c0c839e751ea5a6471ccb1e0b6))
+- Moving readme/GHA to 5.x ([fbf653e](https://github.com/Vonage/vonage-dotnet-sdk/commit/fbf653e873fa99c0c839e751ea5a6471ccb1e0b6))
 
 - Updating instillation instructions in README ([65ca22f](https://github.com/Vonage/vonage-dotnet-sdk/commit/65ca22f0310f783657e906b6a2b1293ec4bc7a21))
 
 - Added support new NI responses
 
 * Provides support for null fields
-* Custom serializer for Roaming
- ([7d7b65e](https://github.com/Vonage/vonage-dotnet-sdk/commit/7d7b65e8e2389c7d456fbf3dfbf82e5c321024a4))
+* Custom serializer for Roaming ([7d7b65e](https://github.com/Vonage/vonage-dotnet-sdk/commit/7d7b65e8e2389c7d456fbf3dfbf82e5c321024a4))
 
-- 'Bumping version to 5.8.0'
- ([75dd2ad](https://github.com/Vonage/vonage-dotnet-sdk/commit/75dd2adc29402bbf105fe53fac6366937c5b01f9))
+- 'Bumping version to 5.8.0' ([75dd2ad](https://github.com/Vonage/vonage-dotnet-sdk/commit/75dd2adc29402bbf105fe53fac6366937c5b01f9))
 
 Full Changelog: [v5.7.0...v5.8.0](https://github.com/Vonage/vonage-dotnet-sdk/compare/v5.7.0...v5.8.0)
 
@@ -5042,17 +4949,13 @@ adding detail to status-webhooks ([9266a31](https://github.com/Vonage/vonage-dot
 
 ### Other
 
-- Adding entity-id and content-id to sms request body
- ([8c3518d](https://github.com/Vonage/vonage-dotnet-sdk/commit/8c3518dc851d7125ecdad6c9fae471b42cc969e7))
+- Adding entity-id and content-id to sms request body ([8c3518d](https://github.com/Vonage/vonage-dotnet-sdk/commit/8c3518dc851d7125ecdad6c9fae471b42cc969e7))
 
-- Adding detail to status-webhooks
- ([b7bc802](https://github.com/Vonage/vonage-dotnet-sdk/commit/b7bc80247b149f5ac1d2ed1d11f236552eb11ff9))
+- Adding detail to status-webhooks ([b7bc802](https://github.com/Vonage/vonage-dotnet-sdk/commit/b7bc80247b149f5ac1d2ed1d11f236552eb11ff9))
 
-- Adding detail enumeration and parser handling
- ([a4e3c48](https://github.com/Vonage/vonage-dotnet-sdk/commit/a4e3c48cfcdbadf1feed6ce799c6630a22919035))
+- Adding detail enumeration and parser handling ([a4e3c48](https://github.com/Vonage/vonage-dotnet-sdk/commit/a4e3c48cfcdbadf1feed6ce799c6630a22919035))
 
-- 'Bumping version to 5.7.0'
- ([da30e6b](https://github.com/Vonage/vonage-dotnet-sdk/commit/da30e6b56dbfa2f5de7f67244a06486d138c6033))
+- 'Bumping version to 5.7.0' ([da30e6b](https://github.com/Vonage/vonage-dotnet-sdk/commit/da30e6b56dbfa2f5de7f67244a06486d138c6033))
 
 Full Changelog: [v5.6.5...v5.7.0](https://github.com/Vonage/vonage-dotnet-sdk/compare/v5.6.5...v5.7.0)
 
@@ -5067,14 +4970,11 @@ setting Channels parameter to nullable ([9a59f73](https://github.com/Vonage/vona
 
 ### Other
 
-- Setting Channels parameter to nullable
- ([8ad19ca](https://github.com/Vonage/vonage-dotnet-sdk/commit/8ad19ca4744bd7ae8f49b73c326976025fbd537d))
+- Setting Channels parameter to nullable ([8ad19ca](https://github.com/Vonage/vonage-dotnet-sdk/commit/8ad19ca4744bd7ae8f49b73c326976025fbd537d))
 
-- Adding clean/clear bit to GHA to clear out nuget cache
- ([c887576](https://github.com/Vonage/vonage-dotnet-sdk/commit/c887576a1532837cd9deceb2491dbf81405f299b))
+- Adding clean/clear bit to GHA to clear out nuget cache ([c887576](https://github.com/Vonage/vonage-dotnet-sdk/commit/c887576a1532837cd9deceb2491dbf81405f299b))
 
-- 'Bumping version to 5.6.5'
- ([35ce2a8](https://github.com/Vonage/vonage-dotnet-sdk/commit/35ce2a8a1a4252093a07fb9d7e293e56d01278e0))
+- 'Bumping version to 5.6.5' ([35ce2a8](https://github.com/Vonage/vonage-dotnet-sdk/commit/35ce2a8a1a4252093a07fb9d7e293e56d01278e0))
 
 Full Changelog: [v5.6.4...v5.6.5](https://github.com/Vonage/vonage-dotnet-sdk/compare/v5.6.4...v5.6.5)
 
@@ -5082,8 +4982,7 @@ Full Changelog: [v5.6.4...v5.6.5](https://github.com/Vonage/vonage-dotnet-sdk/co
 
 ### Bug Fixes
 
-- Fixing unit test
- ([fd79e0d](https://github.com/Vonage/vonage-dotnet-sdk/commit/fd79e0d5e76d7506c6424dd0968504fac57c6943))
+- Fixing unit test ([fd79e0d](https://github.com/Vonage/vonage-dotnet-sdk/commit/fd79e0d5e76d7506c6424dd0968504fac57c6943))
 
 
 ### Merges
@@ -5092,8 +4991,7 @@ Full Changelog: [v5.6.4...v5.6.5](https://github.com/Vonage/vonage-dotnet-sdk/co
 
 fixing unit test ([159dcd9](https://github.com/Vonage/vonage-dotnet-sdk/commit/159dcd95afd953aa05d2bb0e1d7e4793ca59e97f))
 
-- Merge branch 'master' into syncronous_methods_blazor
- ([bed0e67](https://github.com/Vonage/vonage-dotnet-sdk/commit/bed0e672ff335d7fc3ae8450234b03311da8e16d))
+- Merge branch 'master' into syncronous_methods_blazor ([bed0e67](https://github.com/Vonage/vonage-dotnet-sdk/commit/bed0e672ff335d7fc3ae8450234b03311da8e16d))
 
 - Merge pull request #243 from Vonage/syncronous_methods_blazor
 
@@ -5106,17 +5004,13 @@ moving nexmo GHA -> main ([3ca85a9](https://github.com/Vonage/vonage-dotnet-sdk/
 
 ### Other
 
-- Removing GetAwaiter().GetResult() pattern from sync methods
- ([1831275](https://github.com/Vonage/vonage-dotnet-sdk/commit/18312754c0fb9200b53aa86218dd02e145eeb273))
+- Removing GetAwaiter().GetResult() pattern from sync methods ([1831275](https://github.com/Vonage/vonage-dotnet-sdk/commit/18312754c0fb9200b53aa86218dd02e145eeb273))
 
-- Adding async unit tests
- ([131bd58](https://github.com/Vonage/vonage-dotnet-sdk/commit/131bd58879d3fbbe5fc2d55ef720897a4e6a58d3))
+- Adding async unit tests ([131bd58](https://github.com/Vonage/vonage-dotnet-sdk/commit/131bd58879d3fbbe5fc2d55ef720897a4e6a58d3))
 
-- Moving nexmo GHA -> main
- ([eab0095](https://github.com/Vonage/vonage-dotnet-sdk/commit/eab0095153b1b06994a8dfb90fa8f7ad238fce03))
+- Moving nexmo GHA -> main ([eab0095](https://github.com/Vonage/vonage-dotnet-sdk/commit/eab0095153b1b06994a8dfb90fa8f7ad238fce03))
 
-- 'Bumping version to 5.6.4'
- ([91b58a7](https://github.com/Vonage/vonage-dotnet-sdk/commit/91b58a784939c0cf96164647f06990389f96f83a))
+- 'Bumping version to 5.6.4' ([91b58a7](https://github.com/Vonage/vonage-dotnet-sdk/commit/91b58a784939c0cf96164647f06990389f96f83a))
 
 Full Changelog: [v5.6.3...v5.6.4](https://github.com/Vonage/vonage-dotnet-sdk/compare/v5.6.3...v5.6.4)
 
@@ -5131,11 +5025,9 @@ Ignoring status for Vonage.Messaging.DeliveryReceipt. ([d0a1fe1](https://github.
 
 ### Other
 
-- Ignoring status for Vonage.Messaging.DeliveryReceipt.
- ([54f1bcf](https://github.com/Vonage/vonage-dotnet-sdk/commit/54f1bcf0a9f313d4c2fbbcdeff7f5b647e5e9ac1))
+- Ignoring status for Vonage.Messaging.DeliveryReceipt. ([54f1bcf](https://github.com/Vonage/vonage-dotnet-sdk/commit/54f1bcf0a9f313d4c2fbbcdeff7f5b647e5e9ac1))
 
-- 'Bumping version to 5.6.3'
- ([ae5816b](https://github.com/Vonage/vonage-dotnet-sdk/commit/ae5816baf746a4054d28cac78e1ee5cdf5cf5b20))
+- 'Bumping version to 5.6.3' ([ae5816b](https://github.com/Vonage/vonage-dotnet-sdk/commit/ae5816baf746a4054d28cac78e1ee5cdf5cf5b20))
 
 Full Changelog: [v5.6.2...v5.6.3](https://github.com/Vonage/vonage-dotnet-sdk/compare/v5.6.2...v5.6.3)
 
@@ -5145,8 +5037,7 @@ Full Changelog: [v5.6.2...v5.6.3](https://github.com/Vonage/vonage-dotnet-sdk/co
 
 - Adding output path ([34c0f81](https://github.com/Vonage/vonage-dotnet-sdk/commit/34c0f8174596fbd657ded8b4dde2a23ec69975c5))
 
-- 'Bumping version to 5.6.2'
- ([515ae01](https://github.com/Vonage/vonage-dotnet-sdk/commit/515ae0175df62c61af93b969f2b4e9e59a886dfe))
+- 'Bumping version to 5.6.2' ([515ae01](https://github.com/Vonage/vonage-dotnet-sdk/commit/515ae0175df62c61af93b969f2b4e9e59a886dfe))
 
 Full Changelog: [v5.6.1...v5.6.2](https://github.com/Vonage/vonage-dotnet-sdk/compare/v5.6.1...v5.6.2)
 
@@ -5154,8 +5045,7 @@ Full Changelog: [v5.6.1...v5.6.2](https://github.com/Vonage/vonage-dotnet-sdk/co
 
 ### Other
 
-- 'Bumping version to 5.6.1'
- ([2787abf](https://github.com/Vonage/vonage-dotnet-sdk/commit/2787abf6db04b7c953b519631a008d7e8985f481))
+- 'Bumping version to 5.6.1' ([2787abf](https://github.com/Vonage/vonage-dotnet-sdk/commit/2787abf6db04b7c953b519631a008d7e8985f481))
 
 Full Changelog: [v5.6.0...v5.6.1](https://github.com/Vonage/vonage-dotnet-sdk/compare/v5.6.0...v5.6.1)
 
@@ -5179,17 +5069,13 @@ adding Nuget release workflow - removing nuspec file. ([58e89aa](https://github.
 
 ### Other
 
-- Enhancements to the ISmsClient
- ([d7d1c2e](https://github.com/Vonage/vonage-dotnet-sdk/commit/d7d1c2e8af69d285723b44752c5b29a82807fa07))
+- Enhancements to the ISmsClient ([d7d1c2e](https://github.com/Vonage/vonage-dotnet-sdk/commit/d7d1c2e8af69d285723b44752c5b29a82807fa07))
 
-- Fixup for sms type.
- ([d0143e5](https://github.com/Vonage/vonage-dotnet-sdk/commit/d0143e53b9318e92480ed24b9205ed7e9550292a))
+- Fixup for sms type. ([d0143e5](https://github.com/Vonage/vonage-dotnet-sdk/commit/d0143e53b9318e92480ed24b9205ed7e9550292a))
 
-- Simplified names.
- ([e72a406](https://github.com/Vonage/vonage-dotnet-sdk/commit/e72a40690ba37a1c234bdf993d60193bfd0a3054))
+- Simplified names. ([e72a406](https://github.com/Vonage/vonage-dotnet-sdk/commit/e72a40690ba37a1c234bdf993d60193bfd0a3054))
 
-- Adding Nuget release workflow - removing nuspec file.
- ([5d66cc7](https://github.com/Vonage/vonage-dotnet-sdk/commit/5d66cc794489d267c0228062d4a05083dc7f1ff2))
+- Adding Nuget release workflow - removing nuspec file. ([5d66cc7](https://github.com/Vonage/vonage-dotnet-sdk/commit/5d66cc794489d267c0228062d4a05083dc7f1ff2))
 
 Full Changelog: [v5.5.0...v5.6.0](https://github.com/Vonage/vonage-dotnet-sdk/compare/v5.5.0...v5.6.0)
 
@@ -5197,8 +5083,7 @@ Full Changelog: [v5.5.0...v5.6.0](https://github.com/Vonage/vonage-dotnet-sdk/co
 
 ### Bug Fixes
 
-- Fixing unit tests
- ([c487097](https://github.com/Vonage/vonage-dotnet-sdk/commit/c487097bb76f7dc5dfb8288798f950b965786cec))
+- Fixing unit tests ([c487097](https://github.com/Vonage/vonage-dotnet-sdk/commit/c487097bb76f7dc5dfb8288798f950b965786cec))
 
 
 ### Merges
@@ -5212,8 +5097,9 @@ Adding Language and style, marking VoiceName as obsolete ([9e006b5](https://gith
 
 ### Other
 
-- Revving nuspec version
- ([8f6bdb3](https://github.com/Vonage/vonage-dotnet-sdk/commit/8f6bdb3ce90f76c46f769c3f1b6d84cd4dc08681))
+- Adding Language and style, marking VoiceName as obsolete, also removing some unnecessary usings ([6070d98](https://github.com/Vonage/vonage-dotnet-sdk/commit/6070d986a4a1a00d245ff06124df21fff6026da8))
+
+- Revving nuspec version ([8f6bdb3](https://github.com/Vonage/vonage-dotnet-sdk/commit/8f6bdb3ce90f76c46f769c3f1b6d84cd4dc08681))
 
 Full Changelog: [v5.4.0...v5.5.0](https://github.com/Vonage/vonage-dotnet-sdk/compare/v5.4.0...v5.5.0)
 
@@ -5245,8 +5131,7 @@ Adding FAQ Section - one question for async at the moment. ([b445e0c](https://gi
 
 Async calls implementation ([c0b4f7c](https://github.com/Vonage/vonage-dotnet-sdk/commit/c0b4f7c5a42af2b61b1c10f23d947c1f97800ef8))
 
-- Merge branch 'master' of https://github.com/Vonage/vonage-dotnet-sdk into master
- ([71b2d8f](https://github.com/Vonage/vonage-dotnet-sdk/commit/71b2d8fd536db5c18a19ac2caf901baabda77c85))
+- Merge branch 'master' of https://github.com/Vonage/vonage-dotnet-sdk into master ([71b2d8f](https://github.com/Vonage/vonage-dotnet-sdk/commit/71b2d8fd536db5c18a19ac2caf901baabda77c85))
 
 - Merge pull request #231 from gagandeepp/master
 
@@ -5261,8 +5146,7 @@ Readying for 5.4.0 release. ([1d75720](https://github.com/Vonage/vonage-dotnet-s
 
 - Updating NuGet badge ([af1d91e](https://github.com/Vonage/vonage-dotnet-sdk/commit/af1d91e31c0f4736c0c2a063ef78a101882f45a1))
 
-- Adding compatibility list, fixing nuspec
- ([788dd1c](https://github.com/Vonage/vonage-dotnet-sdk/commit/788dd1c9115c02af62171aed87a8e09fb631be2e))
+- Adding compatibility list, fixing nuspec ([788dd1c](https://github.com/Vonage/vonage-dotnet-sdk/commit/788dd1c9115c02af62171aed87a8e09fb631be2e))
 
 - Query null check issue
 
@@ -5280,70 +5164,47 @@ query null check issue to InboundSms.cs ([38f2a79](https://github.com/Vonage/von
 
 fixed spelling of word 'globally'. ([ebe45b3](https://github.com/Vonage/vonage-dotnet-sdk/commit/ebe45b323e4d4d0c2eba52c87d28939166313930))
 
-- Adding FAQ Section - one question for async at the moment.
- ([24d64c2](https://github.com/Vonage/vonage-dotnet-sdk/commit/24d64c210b72dc29bed1d4be95b84c6826d3893e))
+- Adding FAQ Section - one question for async at the moment. ([24d64c2](https://github.com/Vonage/vonage-dotnet-sdk/commit/24d64c210b72dc29bed1d4be95b84c6826d3893e))
 
-- Adding Language and style, marking VoiceName as obsolete, also removing some unnecessary usings
- ([6070d98](https://github.com/Vonage/vonage-dotnet-sdk/commit/6070d986a4a1a00d245ff06124df21fff6026da8))
+- Issue 1221 Fix ([32537f7](https://github.com/Vonage/vonage-dotnet-sdk/commit/32537f70ca4c2a20cf63afa344e023bd1d5f5efa))
 
-- Issue 1221 Fix
- ([32537f7](https://github.com/Vonage/vonage-dotnet-sdk/commit/32537f70ca4c2a20cf63afa344e023bd1d5f5efa))
+- Review Pointer : Method signature fixes ([bced564](https://github.com/Vonage/vonage-dotnet-sdk/commit/bced564eb2fd3d0579da0b4646eebb53d5d1331c))
 
-- Review Pointer : Method signature fixes
- ([bced564](https://github.com/Vonage/vonage-dotnet-sdk/commit/bced564eb2fd3d0579da0b4646eebb53d5d1331c))
+- Method implmentation Added ([cc21629](https://github.com/Vonage/vonage-dotnet-sdk/commit/cc21629fe2b2bfed33cff464b85e1cc8d2264bf7))
 
-- Method implmentation Added
- ([cc21629](https://github.com/Vonage/vonage-dotnet-sdk/commit/cc21629fe2b2bfed33cff464b85e1cc8d2264bf7))
+- Method implementation added ([dd7a51d](https://github.com/Vonage/vonage-dotnet-sdk/commit/dd7a51d5162f20dc8850232be02f6f397f4a04f2))
 
-- Method implementation added
- ([dd7a51d](https://github.com/Vonage/vonage-dotnet-sdk/commit/dd7a51d5162f20dc8850232be02f6f397f4a04f2))
+- Unit test needs to be fixed ([30a0c5a](https://github.com/Vonage/vonage-dotnet-sdk/commit/30a0c5ad8f2a1dab0ae812f12bea976ee00f8d41))
 
-- Unit test needs to be fixed
- ([30a0c5a](https://github.com/Vonage/vonage-dotnet-sdk/commit/30a0c5ad8f2a1dab0ae812f12bea976ee00f8d41))
+- Code Review pointer added ([535b219](https://github.com/Vonage/vonage-dotnet-sdk/commit/535b2195eaa81b4efc74b01ab4145dcc9f5fbda3))
 
-- Code Review pointer added
- ([535b219](https://github.com/Vonage/vonage-dotnet-sdk/commit/535b2195eaa81b4efc74b01ab4145dcc9f5fbda3))
+- Async calls implementation ([cbf2e85](https://github.com/Vonage/vonage-dotnet-sdk/commit/cbf2e850fd4a701d680e9fa375f26671e5676196))
 
-- Async calls implementation
- ([cbf2e85](https://github.com/Vonage/vonage-dotnet-sdk/commit/cbf2e850fd4a701d680e9fa375f26671e5676196))
+- Add additional methods for non async calls ([eeb4d26](https://github.com/Vonage/vonage-dotnet-sdk/commit/eeb4d2672e7678b7bf8fd1590b291071f944f0ca))
 
-- Add additional methods for non async calls
- ([eeb4d26](https://github.com/Vonage/vonage-dotnet-sdk/commit/eeb4d2672e7678b7bf8fd1590b291071f944f0ca))
+- Remove async code from unit tests ([ac19ef1](https://github.com/Vonage/vonage-dotnet-sdk/commit/ac19ef1e4eb44dc9156c71276126fc83c1ea92c6))
 
-- Remove async code from unit tests
- ([ac19ef1](https://github.com/Vonage/vonage-dotnet-sdk/commit/ac19ef1e4eb44dc9156c71276126fc83c1ea92c6))
+- #126 Use async stream reading method ([cc2d180](https://github.com/Vonage/vonage-dotnet-sdk/commit/cc2d18002c713459c83fdd5c5a1988c29f71c7a5))
 
-- #126 Use async stream reading method
- ([cc2d180](https://github.com/Vonage/vonage-dotnet-sdk/commit/cc2d18002c713459c83fdd5c5a1988c29f71c7a5))
+- Code Review Pointer Implemented ([61fbc63](https://github.com/Vonage/vonage-dotnet-sdk/commit/61fbc63e91a371ac52f8adf65f72922f273c7a8c))
 
-- Code Review Pointer Implemented
- ([61fbc63](https://github.com/Vonage/vonage-dotnet-sdk/commit/61fbc63e91a371ac52f8adf65f72922f273c7a8c))
-
-- Pointer Implemented
- ([dde9aa4](https://github.com/Vonage/vonage-dotnet-sdk/commit/dde9aa447ec1329662c839a37aa9df23c9f25abb))
+- Pointer Implemented ([dde9aa4](https://github.com/Vonage/vonage-dotnet-sdk/commit/dde9aa447ec1329662c839a37aa9df23c9f25abb))
 
 - Fixing package name in readme ([491e57f](https://github.com/Vonage/vonage-dotnet-sdk/commit/491e57f24808217460b9c0deae4ddaa54664f0d6))
 
-- Code Review Pointer Added
- ([5e4356b](https://github.com/Vonage/vonage-dotnet-sdk/commit/5e4356bfa97e19b37d06e0639c344aa3a4ff692c))
+- Code Review Pointer Added ([5e4356b](https://github.com/Vonage/vonage-dotnet-sdk/commit/5e4356bfa97e19b37d06e0639c344aa3a4ff692c))
 
-- Code Review poinrer added
- ([ad0fe18](https://github.com/Vonage/vonage-dotnet-sdk/commit/ad0fe18a9c138c1b34cdcd753ae8219a93b1b6e0))
+- Code Review poinrer added ([ad0fe18](https://github.com/Vonage/vonage-dotnet-sdk/commit/ad0fe18a9c138c1b34cdcd753ae8219a93b1b6e0))
 
-- Code review pointers implemented
- ([968f901](https://github.com/Vonage/vonage-dotnet-sdk/commit/968f90138e635a8cf923ad536eac0c65bd198886))
+- Code review pointers implemented ([968f901](https://github.com/Vonage/vonage-dotnet-sdk/commit/968f90138e635a8cf923ad536eac0c65bd198886))
 
-- Code pointer added
- ([dcad93e](https://github.com/Vonage/vonage-dotnet-sdk/commit/dcad93e4fd313c4383f5fa329e7c8a19ab6069a3))
+- Code pointer added ([dcad93e](https://github.com/Vonage/vonage-dotnet-sdk/commit/dcad93e4fd313c4383f5fa329e7c8a19ab6069a3))
 
-- Code review pointer fixed
- ([219bc62](https://github.com/Vonage/vonage-dotnet-sdk/commit/219bc62433bb72f9c137181937c981aed6a44bb5))
+- Code review pointer fixed ([219bc62](https://github.com/Vonage/vonage-dotnet-sdk/commit/219bc62433bb72f9c137181937c981aed6a44bb5))
 
-- Build Fixes
- ([92488f4](https://github.com/Vonage/vonage-dotnet-sdk/commit/92488f443d5c2abf202fb3345b73fc0373413771))
+- Build Fixes ([92488f4](https://github.com/Vonage/vonage-dotnet-sdk/commit/92488f443d5c2abf202fb3345b73fc0373413771))
 
-- Readying for 5.4.0 release.
- ([c9f402b](https://github.com/Vonage/vonage-dotnet-sdk/commit/c9f402bb3b710cba5941af86e91addbd3516afa8))
+- Readying for 5.4.0 release. ([c9f402b](https://github.com/Vonage/vonage-dotnet-sdk/commit/c9f402bb3b710cba5941af86e91addbd3516afa8))
 
 Full Changelog: [v5.3.0...v5.4.0](https://github.com/Vonage/vonage-dotnet-sdk/compare/v5.3.0...v5.4.0)
 
@@ -5351,8 +5212,7 @@ Full Changelog: [v5.3.0...v5.4.0](https://github.com/Vonage/vonage-dotnet-sdk/co
 
 ### Merges
 
-- Merge branch 'Vonage-rename' of https://github.com/Nexmo/nexmo-dotnet into Vonage-rename
- ([98619b2](https://github.com/Vonage/vonage-dotnet-sdk/commit/98619b2df82829b7c8ca6231d1873bf96f5989b6))
+- Merge branch 'Vonage-rename' of https://github.com/Nexmo/nexmo-dotnet into Vonage-rename ([98619b2](https://github.com/Vonage/vonage-dotnet-sdk/commit/98619b2df82829b7c8ca6231d1873bf96f5989b6))
 
 - Merge pull request #215 from Vonage/Vonage-rename
 
@@ -5365,67 +5225,47 @@ Fix GHA ([9857b8a](https://github.com/Vonage/vonage-dotnet-sdk/commit/9857b8a564
 
 ### Other
 
-- Switching over to vonage naming
- ([0702bf1](https://github.com/Vonage/vonage-dotnet-sdk/commit/0702bf19afdd90fa3faf482a4dda5e8c10fd1069))
+- Switching over to vonage naming ([0702bf1](https://github.com/Vonage/vonage-dotnet-sdk/commit/0702bf19afdd90fa3faf482a4dda5e8c10fd1069))
 
 - Removing Nexmo directories, trying github action
 
-removing config file, removing redudant internal utility classes
- ([98fc815](https://github.com/Vonage/vonage-dotnet-sdk/commit/98fc815e8998699282e20315eae84f2d7bad534f))
+removing config file, removing redudant internal utility classes ([98fc815](https://github.com/Vonage/vonage-dotnet-sdk/commit/98fc815e8998699282e20315eae84f2d7bad534f))
 
-- Removing Nexmo directories, trying github action
- ([ab08add](https://github.com/Vonage/vonage-dotnet-sdk/commit/ab08addfd54465682f258bc4b2ecc86beacd8c82))
+- Removing Nexmo directories, trying github action ([ab08add](https://github.com/Vonage/vonage-dotnet-sdk/commit/ab08addfd54465682f258bc4b2ecc86beacd8c82))
 
-- Trying choco to install codecov
- ([fa1efed](https://github.com/Vonage/vonage-dotnet-sdk/commit/fa1efed18bcac6b8876708869d765a95c481f2a9))
+- Trying choco to install codecov ([fa1efed](https://github.com/Vonage/vonage-dotnet-sdk/commit/fa1efed18bcac6b8876708869d765a95c481f2a9))
 
-- Moving codecov action
- ([fbcbe52](https://github.com/Vonage/vonage-dotnet-sdk/commit/fbcbe527d136277cca3b6c4eb9ae41c62b9b2f90))
+- Moving codecov action ([fbcbe52](https://github.com/Vonage/vonage-dotnet-sdk/commit/fbcbe527d136277cca3b6c4eb9ae41c62b9b2f90))
 
-- Removing extra codecov step
- ([d362cb4](https://github.com/Vonage/vonage-dotnet-sdk/commit/d362cb4e3a993964b1f87d82c5576eac20ae616f))
+- Removing extra codecov step ([d362cb4](https://github.com/Vonage/vonage-dotnet-sdk/commit/d362cb4e3a993964b1f87d82c5576eac20ae616f))
 
-- Moving codecov test project
- ([fe85bf7](https://github.com/Vonage/vonage-dotnet-sdk/commit/fe85bf737f6d5b9bb582e354620ef65d52bfbb8d))
+- Moving codecov test project ([fe85bf7](https://github.com/Vonage/vonage-dotnet-sdk/commit/fe85bf737f6d5b9bb582e354620ef65d52bfbb8d))
 
-- Testing with enviornment variable
- ([92baf0f](https://github.com/Vonage/vonage-dotnet-sdk/commit/92baf0fccfc5ca5af0af118063aa6e35b67d9802))
+- Testing with enviornment variable ([92baf0f](https://github.com/Vonage/vonage-dotnet-sdk/commit/92baf0fccfc5ca5af0af118063aa6e35b67d9802))
 
-- Trying alternate env var format
- ([10915fb](https://github.com/Vonage/vonage-dotnet-sdk/commit/10915fb3412a837a5fba54121f259e2426e09f2a))
+- Trying alternate env var format ([10915fb](https://github.com/Vonage/vonage-dotnet-sdk/commit/10915fb3412a837a5fba54121f259e2426e09f2a))
 
-- Trying alternate env var format
- ([6672d41](https://github.com/Vonage/vonage-dotnet-sdk/commit/6672d4145e7aebef68821b665f4614377d57e55e))
+- Trying alternate env var format ([6672d41](https://github.com/Vonage/vonage-dotnet-sdk/commit/6672d4145e7aebef68821b665f4614377d57e55e))
 
-- Trying codecov ignore
- ([28597e7](https://github.com/Vonage/vonage-dotnet-sdk/commit/28597e7cbd90ad6309eabbc1a55ec0939c80fa41))
+- Trying codecov ignore ([28597e7](https://github.com/Vonage/vonage-dotnet-sdk/commit/28597e7cbd90ad6309eabbc1a55ec0939c80fa41))
 
-- Removing config file, removing redudant internal utility classes
- ([44cecb8](https://github.com/Vonage/vonage-dotnet-sdk/commit/44cecb842ca5da761ecf686afed4015ca1391214))
+- Removing config file, removing redudant internal utility classes ([44cecb8](https://github.com/Vonage/vonage-dotnet-sdk/commit/44cecb842ca5da761ecf686afed4015ca1391214))
 
-- Removing legacy Call objects
- ([744b45c](https://github.com/Vonage/vonage-dotnet-sdk/commit/744b45cd89202312211788f6f69658caacd65b6f))
+- Removing legacy Call objects ([744b45c](https://github.com/Vonage/vonage-dotnet-sdk/commit/744b45cd89202312211788f6f69658caacd65b6f))
 
-- Removing RequiredIfAttribute
- ([c4efc98](https://github.com/Vonage/vonage-dotnet-sdk/commit/c4efc98b4be7e91d85a90efab4e90b114685a32c))
+- Removing RequiredIfAttribute ([c4efc98](https://github.com/Vonage/vonage-dotnet-sdk/commit/c4efc98b4be7e91d85a90efab4e90b114685a32c))
 
-- Adding Status badge
- ([7ff2222](https://github.com/Vonage/vonage-dotnet-sdk/commit/7ff2222f82cea27916ee9d0d579a6fc138088b83))
+- Adding Status badge ([7ff2222](https://github.com/Vonage/vonage-dotnet-sdk/commit/7ff2222f82cea27916ee9d0d579a6fc138088b83))
 
-- Removing extra ! from README
- ([148935a](https://github.com/Vonage/vonage-dotnet-sdk/commit/148935a610c3ec58e19799aa710c64f94cf4c13d))
+- Removing extra ! from README ([148935a](https://github.com/Vonage/vonage-dotnet-sdk/commit/148935a610c3ec58e19799aa710c64f94cf4c13d))
 
-- Fixing action by changing dotnet-version
- ([881ba83](https://github.com/Vonage/vonage-dotnet-sdk/commit/881ba8302b07e70dba34f919c9f87acfc79ebcab))
+- Fixing action by changing dotnet-version ([881ba83](https://github.com/Vonage/vonage-dotnet-sdk/commit/881ba8302b07e70dba34f919c9f87acfc79ebcab))
 
-- Revving version
- ([f06ef91](https://github.com/Vonage/vonage-dotnet-sdk/commit/f06ef918d0c319e46717cbf337a698364557f748))
+- Revving version ([f06ef91](https://github.com/Vonage/vonage-dotnet-sdk/commit/f06ef918d0c319e46717cbf337a698364557f748))
 
-- Updating license
- ([5b5dcc8](https://github.com/Vonage/vonage-dotnet-sdk/commit/5b5dcc834fef62e7eb7748e0cdaffe07f534591e))
+- Updating license ([5b5dcc8](https://github.com/Vonage/vonage-dotnet-sdk/commit/5b5dcc834fef62e7eb7748e0cdaffe07f534591e))
 
-- Moving nuspec to Apache-2.0 Licence
- ([8431f4d](https://github.com/Vonage/vonage-dotnet-sdk/commit/8431f4d94991efa6fd16584a14e00433850fcc0f))
+- Moving nuspec to Apache-2.0 Licence ([8431f4d](https://github.com/Vonage/vonage-dotnet-sdk/commit/8431f4d94991efa6fd16584a14e00433850fcc0f))
 
 - Fixing badge ([1e92fa1](https://github.com/Vonage/vonage-dotnet-sdk/commit/1e92fa186a42d653c39d5400a73265b47897f9b1))
 
@@ -5450,17 +5290,13 @@ Fixing issue with ParseEvent for multiinput ([62f4cbb](https://github.com/Vonage
 
 ### Other
 
-- Adding utility methods for parsing webhooks
- ([7af6361](https://github.com/Vonage/vonage-dotnet-sdk/commit/7af63610d8e5ab2c5bb252e94588832a8a61fae5))
+- Adding utility methods for parsing webhooks ([7af6361](https://github.com/Vonage/vonage-dotnet-sdk/commit/7af63610d8e5ab2c5bb252e94588832a8a61fae5))
 
-- Adding Url Decoding to URL parser, updating tests so that they check for multi-word inbound messages, updating readme
- ([ce00e8e](https://github.com/Vonage/vonage-dotnet-sdk/commit/ce00e8ecf14b840a7e9edd6b1f29b64931b90c8c))
+- Adding Url Decoding to URL parser, updating tests so that they check for multi-word inbound messages, updating readme ([ce00e8e](https://github.com/Vonage/vonage-dotnet-sdk/commit/ce00e8ecf14b840a7e9edd6b1f29b64931b90c8c))
 
-- Fixing issue with ParseEvent for multiinput
- ([9fa3001](https://github.com/Vonage/vonage-dotnet-sdk/commit/9fa300130f314ef663bbf1c0748b0d93ee59ec8f))
+- Fixing issue with ParseEvent for multiinput ([9fa3001](https://github.com/Vonage/vonage-dotnet-sdk/commit/9fa300130f314ef663bbf1c0748b0d93ee59ec8f))
 
-- Bumping version to 5.2.0
- ([df91e20](https://github.com/Vonage/vonage-dotnet-sdk/commit/df91e206e2767a2ac566024e6df493a3d281b7e1))
+- Bumping version to 5.2.0 ([df91e20](https://github.com/Vonage/vonage-dotnet-sdk/commit/df91e206e2767a2ac566024e6df493a3d281b7e1))
 
 Full Changelog: [v5.1.0...v5.2.0](https://github.com/Vonage/vonage-dotnet-sdk/compare/v5.1.0...v5.2.0)
 
@@ -5468,8 +5304,7 @@ Full Changelog: [v5.1.0...v5.2.0](https://github.com/Vonage/vonage-dotnet-sdk/co
 
 ### Bug Fixes
 
-- Fixing path for psd2, updating version in nuspec
- ([adeab69](https://github.com/Vonage/vonage-dotnet-sdk/commit/adeab69c894d4672f88c9dff341b9d8511923341))
+- Fixing path for psd2, updating version in nuspec ([adeab69](https://github.com/Vonage/vonage-dotnet-sdk/commit/adeab69c894d4672f88c9dff341b9d8511923341))
 
 
 ### Merges
@@ -5483,14 +5318,11 @@ Adding Psd2 functionality ([e506f2f](https://github.com/Vonage/vonage-dotnet-sdk
 
 - Delete codecov.yml ([e70b763](https://github.com/Vonage/vonage-dotnet-sdk/commit/e70b76341a97ceb2e60cc7a4bc79b8fed354ec4b))
 
-- Adding psd2
- ([4d1eba3](https://github.com/Vonage/vonage-dotnet-sdk/commit/4d1eba39513b8e54a3ea7531141bb85cf5aa4038))
+- Adding psd2 ([4d1eba3](https://github.com/Vonage/vonage-dotnet-sdk/commit/4d1eba39513b8e54a3ea7531141bb85cf5aa4038))
 
-- Reving version
- ([59518df](https://github.com/Vonage/vonage-dotnet-sdk/commit/59518dfe15221d0807f8ae938c0ad9902a1c7e17))
+- Reving version ([59518df](https://github.com/Vonage/vonage-dotnet-sdk/commit/59518dfe15221d0807f8ae938c0ad9902a1c7e17))
 
-- Updating tests for correct path
- ([f53bc15](https://github.com/Vonage/vonage-dotnet-sdk/commit/f53bc15f3dabf61cb2fff1d395b4be25b82a4156))
+- Updating tests for correct path ([f53bc15](https://github.com/Vonage/vonage-dotnet-sdk/commit/f53bc15f3dabf61cb2fff1d395b4be25b82a4156))
 
 Full Changelog: [v5.0.0...v5.1.0](https://github.com/Vonage/vonage-dotnet-sdk/compare/v5.0.0...v5.1.0)
 
@@ -5498,11 +5330,58 @@ Full Changelog: [v5.0.0...v5.1.0](https://github.com/Vonage/vonage-dotnet-sdk/co
 
 ### Bug Fixes
 
-- Fixing minor bugs in voice client per spec issue
- ([4f0a3e0](https://github.com/Vonage/vonage-dotnet-sdk/commit/4f0a3e0fe47e11203c032390e75e036ccd43d7d9))
+- Fixing search numbers test ([28db3ec](https://github.com/Vonage/vonage-dotnet-sdk/commit/28db3ecf5166c45a149538c39ee678064e115ae1))
+
+- Fixing build issue ([02d38fc](https://github.com/Vonage/vonage-dotnet-sdk/commit/02d38fcf8cf673d834daea1b473adbd3a6fc691c))
+
+- Fixing broken tests - setting optional parameters in application list call to nullable ([a3964e5](https://github.com/Vonage/vonage-dotnet-sdk/commit/a3964e5859923ddd90506bdaded2a99b4241e433))
+
+- Fixing test input ([8902e58](https://github.com/Vonage/vonage-dotnet-sdk/commit/8902e58a1ec6621b8a996c8ed5b5c606691103e5))
+
+- Fixing call converter, adding first Call Test ([9011bdc](https://github.com/Vonage/vonage-dotnet-sdk/commit/9011bdc5c09c0e66ce3abe2151f770d228783944))
+
+- Fixing some issues with the summary docs and adding back 452/46 - managing rearranging some depdnencies in the nuspec file ([4d7b36e](https://github.com/Vonage/vonage-dotnet-sdk/commit/4d7b36e2a06e49c80ea5ff27665299fe00520dd6))
+
+- Fixing the nuget package so it adds xml files ([b504122](https://github.com/Vonage/vonage-dotnet-sdk/commit/b504122d5ec9ad18830a3cb80723e6418bca1b43))
+
+- Fixing typo for netcoreapp3.0 ([0495c00](https://github.com/Vonage/vonage-dotnet-sdk/commit/0495c00efa40e9de73ff930aec3eeaddc997511c))
+
+- Fixing minor bugs in voice client per spec issue ([4f0a3e0](https://github.com/Vonage/vonage-dotnet-sdk/commit/4f0a3e0fe47e11203c032390e75e036ccd43d7d9))
 
 
 ### Merges
+
+- Merge branch 'unit_test_rework' of https://github.com/Nexmo/nexmo-dotnet into unit_test_rework ([bac43e9](https://github.com/Vonage/vonage-dotnet-sdk/commit/bac43e98a1af25f04e0911f73c8de3f0c52700a8))
+
+- Merge branch 'add_logging_extensions' of https://github.com/Nexmo/nexmo-dotnet into add_logging_extensions ([b5e6ed6](https://github.com/Vonage/vonage-dotnet-sdk/commit/b5e6ed663c99931f31b378700e2ad78621afbf55))
+
+- Merge pull request #189 from Nexmo/add_logging_extensions
+
+Add logging extensions ([d733b62](https://github.com/Vonage/vonage-dotnet-sdk/commit/d733b62ce5d8371a7731866e27d1a6be9f131829))
+
+- Merge branch 'v5.0.0' into unit_test_rework ([d511b07](https://github.com/Vonage/vonage-dotnet-sdk/commit/d511b07b438d7451d575e199bab3484d9e8c5403))
+
+- Merge pull request #187 from Nexmo/exception_handling
+
+Fix error handling so that well formed exceptions are thrown explicity. ([5972445](https://github.com/Vonage/vonage-dotnet-sdk/commit/59724450bb16fac59433c92ff2f4a76e90300525))
+
+- Merge branch 'v5.0.0' into unit_test_rework ([c23a015](https://github.com/Vonage/vonage-dotnet-sdk/commit/c23a0156d6386db96abd73c23b0cf8d0b44dae55))
+
+- Merge branch 'conform_to_naming_conventions' of https://github.com/Nexmo/nexmo-dotnet into conform_to_naming_conventions ([27bd158](https://github.com/Vonage/vonage-dotnet-sdk/commit/27bd158e7244873d179e1cf454d1c7677f6298ab))
+
+- Merge pull request #194 from Nexmo/conform_to_naming_conventions
+
+Conforming .NET library to standard .NET naming conventions - adding obsolete tags over old data structures ([38d74b7](https://github.com/Vonage/vonage-dotnet-sdk/commit/38d74b7530003dd7280e8af737514a1fa5e9c458))
+
+- Merge branch 'v5.0.0' into unit_test_rework ([21bd708](https://github.com/Vonage/vonage-dotnet-sdk/commit/21bd708626711a93827f1267dc6c3a551bdaec47))
+
+- Merge pull request #188 from Nexmo/unit_test_rework
+
+Unit test rework ([b8e476a](https://github.com/Vonage/vonage-dotnet-sdk/commit/b8e476a88d2a9e922d427bc7ee1f75edefdc46d0))
+
+- Merge pull request #202 from Nexmo/dotnet_standard_summary_docs
+
+.NET standard consolidation, summary docs, couple of enums ([12599da](https://github.com/Vonage/vonage-dotnet-sdk/commit/12599daecdf119845493c468a71e02e47de4a783))
 
 - Merge pull request #204 from Nexmo/v5.0.0
 
@@ -5511,14 +5390,199 @@ Merging 5.0.0 PR for release. ([66b393a](https://github.com/Vonage/vonage-dotnet
 
 ### Other
 
-- Adding unicode test cases for sms and voice - changing encoding for json to UTF8
- ([f2c43d3](https://github.com/Vonage/vonage-dotnet-sdk/commit/f2c43d3e5c0f4cf53a250c2220312a157796251a))
+- Creating branch ([f74a027](https://github.com/Vonage/vonage-dotnet-sdk/commit/f74a0275d9008cbc0d5dc8f8dbd8186ed0757a15))
 
-- Removing sms search
- ([9f26e6c](https://github.com/Vonage/vonage-dotnet-sdk/commit/9f26e6c2e5a2cb352b0f9d94542a37bc2f051749))
+- Switching to xUnit ([956cbbe](https://github.com/Vonage/vonage-dotnet-sdk/commit/956cbbe1462842eacaeaa910b45cc242ccf1f7f1))
 
-- Revving version
- ([0c704c0](https://github.com/Vonage/vonage-dotnet-sdk/commit/0c704c07aee541a8b85eab770ebed1f51bd2cbc7))
+- Adding signature and inbound test ([9aa2ee4](https://github.com/Vonage/vonage-dotnet-sdk/commit/9aa2ee43828595e6cf83146f76ecac9b70d2dabe))
+
+- Adding full set of signing tests and dlr test ([0ffe46d](https://github.com/Vonage/vonage-dotnet-sdk/commit/0ffe46d07ac7aacf80e28ea0f92303d4dc0f5a28))
+
+- Adding verify test ([7b6e013](https://github.com/Vonage/vonage-dotnet-sdk/commit/7b6e013369c6437f1cc26356e54bb173a75e1bd6))
+
+- Committing unit test work ([a3e75cb](https://github.com/Vonage/vonage-dotnet-sdk/commit/a3e75cb618b4943d80d38659c8e323c507f90421))
+
+- Switching to xUnit ([30d6e44](https://github.com/Vonage/vonage-dotnet-sdk/commit/30d6e445c90707985f6912960d72d03c0cfe7cf9))
+
+- Adding signature and inbound test ([847583c](https://github.com/Vonage/vonage-dotnet-sdk/commit/847583c26029854acdacb34a7872addd49678bd2))
+
+- Adding full set of signing tests and dlr test ([e86442c](https://github.com/Vonage/vonage-dotnet-sdk/commit/e86442cd30b11e13418d6258d2e4c7417a15ec6a))
+
+- Switching to xUnit ([3c4cc89](https://github.com/Vonage/vonage-dotnet-sdk/commit/3c4cc8928d9cb268fd054668c136bbfc2039aaf5))
+
+- Adding signature and inbound test ([9aab50f](https://github.com/Vonage/vonage-dotnet-sdk/commit/9aab50f1843e0721543616426989b04415cc44cf))
+
+- Adding full set of signing tests and dlr test ([15462b1](https://github.com/Vonage/vonage-dotnet-sdk/commit/15462b1e66f8c951e17a56a3bf8c115a17d6dc13))
+
+- Adding verify test ([8b43fec](https://github.com/Vonage/vonage-dotnet-sdk/commit/8b43fecca2c642fa1e833be55433d16677891e3d))
+
+- Committing unit test work ([1aaf0ab](https://github.com/Vonage/vonage-dotnet-sdk/commit/1aaf0abd7b1b1ac95bded5f917c8e6f4b98df8a0))
+
+- Switching to xUnit ([5f3c383](https://github.com/Vonage/vonage-dotnet-sdk/commit/5f3c38395eddf26127bbf118a938d26662627809))
+
+- Adding signature and inbound test ([da3f3a1](https://github.com/Vonage/vonage-dotnet-sdk/commit/da3f3a1f5c738bbd08b450cbbbec120806f60d65))
+
+- Adding full set of signing tests and dlr test ([6f02a5e](https://github.com/Vonage/vonage-dotnet-sdk/commit/6f02a5e24f73497cae1a48db3eea33b422ffbf0a))
+
+- Adding verify test ([eea5e41](https://github.com/Vonage/vonage-dotnet-sdk/commit/eea5e418ff9ecddb060113a4aeac5f7da2b98c09))
+
+- Committing unit test work ([028b22a](https://github.com/Vonage/vonage-dotnet-sdk/commit/028b22aabe77604756a654b6f1431f50360698fb))
+
+- Resolving merge conflicts ([fb1f64a](https://github.com/Vonage/vonage-dotnet-sdk/commit/fb1f64af2ce1706caee2f2b7135b4a4ef23fed7c))
+
+- Adding logging extension ([5ddddbe](https://github.com/Vonage/vonage-dotnet-sdk/commit/5ddddbe6974d24ffadfb935ad80224ce1772f88b))
+
+- Adding Microsoft.Extensions.Logging to cs file - synchonizing extensions at 1.1.2 ([3c07b8c](https://github.com/Vonage/vonage-dotnet-sdk/commit/3c07b8c9186b31e3917251053c1904c921e6d007))
+
+- Adding nullable contingencies ([f7fc6a0](https://github.com/Vonage/vonage-dotnet-sdk/commit/f7fc6a09404f36465156089bc39bfecd50a4a750))
+
+- Adding logging extension ([a0ede24](https://github.com/Vonage/vonage-dotnet-sdk/commit/a0ede2490d31e6f9c1a459470184f79293bbf437))
+
+- Adding Microsoft.Extensions.Logging to cs file - synchonizing extensions at 1.1.2 ([132ff4a](https://github.com/Vonage/vonage-dotnet-sdk/commit/132ff4a2ff4fe3faf47baeacdd50e473173c9841))
+
+- Adding nullable contingencies ([00c9583](https://github.com/Vonage/vonage-dotnet-sdk/commit/00c95833099b209b28788b529172fdf7403f8c29))
+
+- Removing old LibLog ([7bdd7da](https://github.com/Vonage/vonage-dotnet-sdk/commit/7bdd7da8b7ab771f6ad0312d0056bc5cd4c88ab6))
+
+- Axing merge flags ([07b1644](https://github.com/Vonage/vonage-dotnet-sdk/commit/07b1644a7e1be9fbd4068975b6dd210ed1eeec0e))
+
+- Changing exception handling ([d0568fb](https://github.com/Vonage/vonage-dotnet-sdk/commit/d0568fb4706e30828b50b1e7f6b1f64d1869be22))
+
+- Further cleanup and exception throwing ([c6e458c](https://github.com/Vonage/vonage-dotnet-sdk/commit/c6e458c52e56bcfc92396cf5e9fc5172951845e8))
+
+- Adding VerifyResponseException, moving common response stuff to VerifyResponseBase class, making Verify Request, Check, and Control throw VerifyResponseExceptions when a failure is detected ([731f53e](https://github.com/Vonage/vonage-dotnet-sdk/commit/731f53e0d4046b4063b4e7a4754815ee77c9a129))
+
+- Moving all requesting logic to ApiRequest - deleting VersionedApiRequest class pointing everything at the more common methods ([9e0e233](https://github.com/Vonage/vonage-dotnet-sdk/commit/9e0e2331193433c3175cd69a324ca2194deb2d83))
+
+- Cleaning up stuff for unit tests ([8242b17](https://github.com/Vonage/vonage-dotnet-sdk/commit/8242b1764c2f9378cdee67b6ec3521186146f752))
+
+- Merging with the v5.0.0 branch ([40a6481](https://github.com/Vonage/vonage-dotnet-sdk/commit/40a64819659b3958adf7065b975627a634c2dec2))
+
+- Adding some summary documentation, changing names of the tons of DoRequest calls ([8084e8b](https://github.com/Vonage/vonage-dotnet-sdk/commit/8084e8b431d671e63e3c82bb92c95a4b1c3887b0))
+
+- Adding summary docs to all the client methods indicating the new exception throws ([21a9a81](https://github.com/Vonage/vonage-dotnet-sdk/commit/21a9a81dfc3bb608ea3abc5b2ce1b4dfaf190b99))
+
+- Updating for error handling PR ([aea57a6](https://github.com/Vonage/vonage-dotnet-sdk/commit/aea57a6c3060f1dcea8b463160fa62e8da69fc6b))
+
+- Merging with master ([086d985](https://github.com/Vonage/vonage-dotnet-sdk/commit/086d9852bf76fb8eea52b11556603bbb4ad8b71e))
+
+- Merging ([d174401](https://github.com/Vonage/vonage-dotnet-sdk/commit/d174401c26f65ce6636afe64fd39bf99ee042d37))
+
+- Reforming voice client ([25cabdc](https://github.com/Vonage/vonage-dotnet-sdk/commit/25cabdc9357771f49c8814c673a452b4134386ca))
+
+- Pushing up ([c2d2818](https://github.com/Vonage/vonage-dotnet-sdk/commit/c2d281806c87ab7d7ea037f0c710bb8a5c0b2f44))
+
+- Some preliminary changes to accounts API ([7cca5bf](https://github.com/Vonage/vonage-dotnet-sdk/commit/7cca5bf6fdbb34ec1ca98308439cdde592d97db7))
+
+- Account / secrets names fixed ([8a39abd](https://github.com/Vonage/vonage-dotnet-sdk/commit/8a39abd2128a7e8cfc98a9e6759cdc3b2feb60c9))
+
+- Application renaming ([fbaa6ec](https://github.com/Vonage/vonage-dotnet-sdk/commit/fbaa6ec85dea1a099105a2c805c62347e68a72ec))
+
+- Account renaming ([be09252](https://github.com/Vonage/vonage-dotnet-sdk/commit/be09252ee2bcec343c559f2b9937ee6114fe75ad))
+
+- Pricing numbers and redact ([4d4930d](https://github.com/Vonage/vonage-dotnet-sdk/commit/4d4930d287fe8f38e64793f02e343d07cd61404c))
+
+- Adding back client ([413db19](https://github.com/Vonage/vonage-dotnet-sdk/commit/413db19fb008b8db55a637e17cefc9188731851c))
+
+- Finishing off the actual renaming part ([8fb70fd](https://github.com/Vonage/vonage-dotnet-sdk/commit/8fb70fd73a41a497182ad51a288c807e9e5adfe3))
+
+- Adding obsolete tags ([2b953df](https://github.com/Vonage/vonage-dotnet-sdk/commit/2b953df1d326a7dd6d7be7d44589209c383d8d32))
+
+- Adding factory methods for creating Credentials ([fd97e0a](https://github.com/Vonage/vonage-dotnet-sdk/commit/fd97e0a2f82060d2e6cef110b44c20af9350b84b))
+
+- Various updates made while creating code snippets ([9091d5a](https://github.com/Vonage/vonage-dotnet-sdk/commit/9091d5a7118d74c91542fba08f7294f47e35e5bb))
+
+- Updating naming stuff to make sure they work and work cleanly ([e2b0414](https://github.com/Vonage/vonage-dotnet-sdk/commit/e2b0414352f05ade6ba7d6f888212cbc3b6dc6e4))
+
+- Adding logger to nuspec ([0ba05c4](https://github.com/Vonage/vonage-dotnet-sdk/commit/0ba05c4e07027cb2799b501221597ddc388f13aa))
+
+- Merging naming convention stuff and doing some minor name-space cleanup ([251de99](https://github.com/Vonage/vonage-dotnet-sdk/commit/251de99d9aeb166ea8fa0922beb6f519a69ad5e2))
+
+- Adding pricing client to NemxoClient, cleaning up property names in Account settings, adding pricing and Account APIs ([dcd006b](https://github.com/Vonage/vonage-dotnet-sdk/commit/dcd006b787260756b075f783640260f68edf86dc))
+
+- Adding more pricing tests in both legacy and new ([5cc5d84](https://github.com/Vonage/vonage-dotnet-sdk/commit/5cc5d84b4c246ee5e22a5dd2f4bb2a5263d66b06))
+
+- Adding new Secrets tests - adding HALLink to secret object ([0a1b5e5](https://github.com/Vonage/vonage-dotnet-sdk/commit/0a1b5e538cc633e25d33bab7c73edd73552636c5))
+
+- Adding tests for legacy api secret api ([5286c1c](https://github.com/Vonage/vonage-dotnet-sdk/commit/5286c1c37a6ef93e8db80477df32d2021e020326))
+
+- Removing redundant List Applications method, Deleting Legacy ApplicationV1 client as it's been tagged as obsolete through a full Major Release Cycle ([1bc5b06](https://github.com/Vonage/vonage-dotnet-sdk/commit/1bc5b06dce61816c05653a1141213b29e277f688))
+
+- Making ApiKey a required parameter for secrets APIs ([593c28e](https://github.com/Vonage/vonage-dotnet-sdk/commit/593c28eb2c18997d83557ceb7b22ef1894f47dd2))
+
+- Updates to Application structures for correctness, adding create Application test ([d864b12](https://github.com/Vonage/vonage-dotnet-sdk/commit/d864b12f3611bff652512c01b397e563dd3f01e2))
+
+- Adding path coverage for credentials passing ([2d8de3b](https://github.com/Vonage/vonage-dotnet-sdk/commit/2d8de3b14b5bcc3deab60117adee5d839224cbb4))
+
+- Adding more applicaiton tests ([7eb5192](https://github.com/Vonage/vonage-dotnet-sdk/commit/7eb5192102be6715cb5a55181355a56ef086107e))
+
+- Adding credential testing paths to legacy tests ([1ef1042](https://github.com/Vonage/vonage-dotnet-sdk/commit/1ef10424a2d298cae0c355c996c624af35dc9fd6))
+
+- Adding Conversion tests ([062ebf0](https://github.com/Vonage/vonage-dotnet-sdk/commit/062ebf0db7ec8260a7e6a375405a49b364a004d8))
+
+- Adding MessagesSearch tests, updating MessagesSearch request, and ApiRequest to accomodate multiple search ids ([ec07ed5](https://github.com/Vonage/vonage-dotnet-sdk/commit/ec07ed53f742571dadf5eeff0b4db1f553338db0))
+
+- Adding send SMS tests ([e1bf8e0](https://github.com/Vonage/vonage-dotnet-sdk/commit/e1bf8e066b3cad06fc0775d9822c7de5119653b4))
+
+- Adding some missing stuff to messaging structs, adding inbound/dlr tests ([860b190](https://github.com/Vonage/vonage-dotnet-sdk/commit/860b1906a1fa8d3fe57a616bdb223dd361b7ea0f))
+
+- Signature generation/validation test ([7beb202](https://github.com/Vonage/vonage-dotnet-sdk/commit/7beb202a69c84f0d332e915dffa288422c7d5cc4))
+
+- Adding webhook tests ([77010c9](https://github.com/Vonage/vonage-dotnet-sdk/commit/77010c9ecf3fa2210ced8c36204d5c43e6303df7))
+
+- Adding notification test, unanswered test, and null test ([c0a27e2](https://github.com/Vonage/vonage-dotnet-sdk/commit/c0a27e2ed2b4f95c7bbcb07517f8b2ad7614dcee))
+
+- Adding Ncco Serializations tests ([67b66df](https://github.com/Vonage/vonage-dotnet-sdk/commit/67b66df5cfea2f4981cd535ea7834f74fbc22278))
+
+- Adding legacy create call test ([372d25d](https://github.com/Vonage/vonage-dotnet-sdk/commit/372d25d399bbf4f00d00c661899a8c32b8f766d2))
+
+- Adding list calls test ([7d459d3](https://github.com/Vonage/vonage-dotnet-sdk/commit/7d459d34d834d465cd7161f272379e1b5e7e472f))
+
+- Adding streaming tests ([c46abad](https://github.com/Vonage/vonage-dotnet-sdk/commit/c46abadf5d4f9abed6f06c0c48f7838eec877aa4))
+
+- Adding get recordings test ([69fb233](https://github.com/Vonage/vonage-dotnet-sdk/commit/69fb23374b523c378ff4c587131fcf3454169459))
+
+- Removing superfolous voice class ([756879d](https://github.com/Vonage/vonage-dotnet-sdk/commit/756879deb818a6eb25f0709d0ce89ad3e5a13a32))
+
+- Removing signature helper and unused request in ApiRequest.cs ([eafafe4](https://github.com/Vonage/vonage-dotnet-sdk/commit/eafafe45e9bbf9a5ed37f11db0b44f9a9ee1a893))
+
+- Renaming ApiRequest method 'DoGetRequestWithUrlContent' to 'DoGetRequestWithQueryContent' adding NumberInsights exceptions, adding numberinsights tests ([ace90e7](https://github.com/Vonage/vonage-dotnet-sdk/commit/ace90e7f7089b37b0b1eac81568ddb960a8dbae6))
+
+- Adding response to NexmoNumberResponseException, changing name of NumberInsightsResponseException to NexmoNumberInsightResponseException adding Number tests fixing minor issues with Number class structure ([6b7607b](https://github.com/Vonage/vonage-dotnet-sdk/commit/6b7607b66cb03265762f822ba6d47c5c243805db))
+
+- Adding codecov file ([7f58921](https://github.com/Vonage/vonage-dotnet-sdk/commit/7f58921a6959e5aad72d2aa47af27facbd173c56))
+
+- Updates to codecov file ([9da4020](https://github.com/Vonage/vonage-dotnet-sdk/commit/9da4020b3aded7953b9d0956c25aff1ad599ff6c))
+
+- Changing path for codecov ignore ([a76fcc3](https://github.com/Vonage/vonage-dotnet-sdk/commit/a76fcc3d203103f3194d8f0b98538dce1dc1fd94))
+
+- Adding error handling to verify, adding Verify tests ([9a23461](https://github.com/Vonage/vonage-dotnet-sdk/commit/9a2346189c7a284ac3d86a80c6a48f6e4c5f73fb))
+
+- Adding summary docs as well as some new enumerated types ([13bdc66](https://github.com/Vonage/vonage-dotnet-sdk/commit/13bdc6628d5aa5e35a8c6fd80eb887e0673e0685))
+
+- Making unit tests compiliant to the new enums ([b577430](https://github.com/Vonage/vonage-dotnet-sdk/commit/b57743005489c8825e9b919e3db361919ceecdcf))
+
+- Dropping core 3.0 tests ([27e7b83](https://github.com/Vonage/vonage-dotnet-sdk/commit/27e7b8308c50348b534e23ecad635f1f240ff9e6))
+
+- Adding some extra path testing for missing status ([8a56ff6](https://github.com/Vonage/vonage-dotnet-sdk/commit/8a56ff6c3c5220147cfc82696d2e5ad2ce33e891))
+
+- Tearing out weird hard-coded path ([849d9e5](https://github.com/Vonage/vonage-dotnet-sdk/commit/849d9e5c301b31de11b07653fb4238c16cfd4c21))
+
+- Merging with 4.4.0 ([9dcbf94](https://github.com/Vonage/vonage-dotnet-sdk/commit/9dcbf9459e4942aaf678b3693ed852dec19cb89e))
+
+- Updating merge to fix the test cases ([3c160c1](https://github.com/Vonage/vonage-dotnet-sdk/commit/3c160c107d50cac1593a908126502c31212abf3b))
+
+- Updating readme for 5.0 ([ad45f66](https://github.com/Vonage/vonage-dotnet-sdk/commit/ad45f669f728a9d7bc1f21b7d1dfa615ac0e9abc))
+
+- Removing unecessary BC ([aa56b6d](https://github.com/Vonage/vonage-dotnet-sdk/commit/aa56b6d62d98f5fd0a14098125b5ce69be64e235))
+
+- Adding codecov badge ([b1b738b](https://github.com/Vonage/vonage-dotnet-sdk/commit/b1b738b04575de1279564122a84554e9f8379234))
+
+- Adding unicode test cases for sms and voice - changing encoding for json to UTF8 ([f2c43d3](https://github.com/Vonage/vonage-dotnet-sdk/commit/f2c43d3e5c0f4cf53a250c2220312a157796251a))
+
+- Removing sms search ([9f26e6c](https://github.com/Vonage/vonage-dotnet-sdk/commit/9f26e6c2e5a2cb352b0f9d94542a37bc2f051749))
+
+- Revving version ([0c704c0](https://github.com/Vonage/vonage-dotnet-sdk/commit/0c704c07aee541a8b85eab770ebed1f51bd2cbc7))
 
 Full Changelog: [v4.4.1...v5.0.0](https://github.com/Vonage/vonage-dotnet-sdk/compare/v4.4.1...v5.0.0)
 
@@ -5533,22 +5597,7 @@ changing payload encoding to utf8 ([27ec412](https://github.com/Vonage/vonage-do
 
 ### Other
 
-- Merging with 4.4.0
- ([9dcbf94](https://github.com/Vonage/vonage-dotnet-sdk/commit/9dcbf9459e4942aaf678b3693ed852dec19cb89e))
-
-- Updating merge to fix the test cases
- ([3c160c1](https://github.com/Vonage/vonage-dotnet-sdk/commit/3c160c107d50cac1593a908126502c31212abf3b))
-
-- Updating readme for 5.0
- ([ad45f66](https://github.com/Vonage/vonage-dotnet-sdk/commit/ad45f669f728a9d7bc1f21b7d1dfa615ac0e9abc))
-
-- Removing unecessary BC
- ([aa56b6d](https://github.com/Vonage/vonage-dotnet-sdk/commit/aa56b6d62d98f5fd0a14098125b5ce69be64e235))
-
-- Adding codecov badge ([b1b738b](https://github.com/Vonage/vonage-dotnet-sdk/commit/b1b738b04575de1279564122a84554e9f8379234))
-
-- Changing payload encoding to utf8
- ([14de643](https://github.com/Vonage/vonage-dotnet-sdk/commit/14de643e309fdaefe081e87120883c489d837fe4))
+- Changing payload encoding to utf8 ([14de643](https://github.com/Vonage/vonage-dotnet-sdk/commit/14de643e309fdaefe081e87120883c489d837fe4))
 
 Full Changelog: [v4.4.0...v4.4.1](https://github.com/Vonage/vonage-dotnet-sdk/compare/v4.4.0...v4.4.1)
 
@@ -5563,71 +5612,21 @@ adding ASR webhook and input items ([71037fd](https://github.com/Vonage/vonage-d
 
 ### Other
 
-- Adding ASR webhook and input items
- ([3821b63](https://github.com/Vonage/vonage-dotnet-sdk/commit/3821b63e8da1311567aa58d3821ba2ae7bf020b1))
+- Adding ASR webhook and input items ([3821b63](https://github.com/Vonage/vonage-dotnet-sdk/commit/3821b63e8da1311567aa58d3821ba2ae7bf020b1))
 
-- Rolling back input updates adding new multiInput class and tests for it
- ([9f4b30b](https://github.com/Vonage/vonage-dotnet-sdk/commit/9f4b30b27394a0fc089cd33d2e4f276b99a07fa3))
+- Rolling back input updates adding new multiInput class and tests for it ([9f4b30b](https://github.com/Vonage/vonage-dotnet-sdk/commit/9f4b30b27394a0fc089cd33d2e4f276b99a07fa3))
 
-- Apparently first run at switching out ASR with multi-input tests didn't take
- ([e39127d](https://github.com/Vonage/vonage-dotnet-sdk/commit/e39127d73612d74c2254557746639daf338d7742))
+- Apparently first run at switching out ASR with multi-input tests didn't take ([e39127d](https://github.com/Vonage/vonage-dotnet-sdk/commit/e39127d73612d74c2254557746639daf338d7742))
 
-- Adding error field to speech webhook struct
- ([d9810af](https://github.com/Vonage/vonage-dotnet-sdk/commit/d9810aff5f3ac178e4fa9697721e6cac8faf4b11))
+- Adding error field to speech webhook struct ([d9810af](https://github.com/Vonage/vonage-dotnet-sdk/commit/d9810aff5f3ac178e4fa9697721e6cac8faf4b11))
 
-- Updating release notes in nuspec
- ([59ff4b6](https://github.com/Vonage/vonage-dotnet-sdk/commit/59ff4b6fcf0b8c02f87d1d99273712442110fd2c))
+- Updating release notes in nuspec ([59ff4b6](https://github.com/Vonage/vonage-dotnet-sdk/commit/59ff4b6fcf0b8c02f87d1d99273712442110fd2c))
 
 Full Changelog: [v4.3.2...v4.4.0](https://github.com/Vonage/vonage-dotnet-sdk/compare/v4.3.2...v4.4.0)
 
 ## [v4.3.2](https://github.com/Vonage/vonage-dotnet-sdk/releases/tag/v4.3.2) (2020-04-08)
 
-### Bug Fixes
-
-- Fixing build issue
- ([02d38fc](https://github.com/Vonage/vonage-dotnet-sdk/commit/02d38fcf8cf673d834daea1b473adbd3a6fc691c))
-
-- Fixing broken tests - setting optional parameters in application list call to nullable
- ([a3964e5](https://github.com/Vonage/vonage-dotnet-sdk/commit/a3964e5859923ddd90506bdaded2a99b4241e433))
-
-- Fixing test input
- ([8902e58](https://github.com/Vonage/vonage-dotnet-sdk/commit/8902e58a1ec6621b8a996c8ed5b5c606691103e5))
-
-- Fixing call converter, adding first Call Test
- ([9011bdc](https://github.com/Vonage/vonage-dotnet-sdk/commit/9011bdc5c09c0e66ce3abe2151f770d228783944))
-
-- Fixing some issues with the summary docs and adding back 452/46 - managing rearranging some depdnencies in the nuspec file
- ([4d7b36e](https://github.com/Vonage/vonage-dotnet-sdk/commit/4d7b36e2a06e49c80ea5ff27665299fe00520dd6))
-
-- Fixing the nuget package so it adds xml files
- ([b504122](https://github.com/Vonage/vonage-dotnet-sdk/commit/b504122d5ec9ad18830a3cb80723e6418bca1b43))
-
-- Fixing typo for netcoreapp3.0
- ([0495c00](https://github.com/Vonage/vonage-dotnet-sdk/commit/0495c00efa40e9de73ff930aec3eeaddc997511c))
-
-
 ### Merges
-
-- Merge branch 'v5.0.0' into unit_test_rework
- ([c23a015](https://github.com/Vonage/vonage-dotnet-sdk/commit/c23a0156d6386db96abd73c23b0cf8d0b44dae55))
-
-- Merge branch 'conform_to_naming_conventions' of https://github.com/Nexmo/nexmo-dotnet into conform_to_naming_conventions
- ([27bd158](https://github.com/Vonage/vonage-dotnet-sdk/commit/27bd158e7244873d179e1cf454d1c7677f6298ab))
-
-- Merge pull request #194 from Nexmo/conform_to_naming_conventions
-
-Conforming .NET library to standard .NET naming conventions - adding obsolete tags over old data structures ([38d74b7](https://github.com/Vonage/vonage-dotnet-sdk/commit/38d74b7530003dd7280e8af737514a1fa5e9c458))
-
-- Merge branch 'v5.0.0' into unit_test_rework
- ([21bd708](https://github.com/Vonage/vonage-dotnet-sdk/commit/21bd708626711a93827f1267dc6c3a551bdaec47))
-
-- Merge pull request #188 from Nexmo/unit_test_rework
-
-Unit test rework ([b8e476a](https://github.com/Vonage/vonage-dotnet-sdk/commit/b8e476a88d2a9e922d427bc7ee1f75edefdc46d0))
-
-- Merge pull request #202 from Nexmo/dotnet_standard_summary_docs
-
-.NET standard consolidation, summary docs, couple of enums ([12599da](https://github.com/Vonage/vonage-dotnet-sdk/commit/12599daecdf119845493c468a71e02e47de4a783))
 
 - Merge pull request #193 from Nexmo/add-code-of-conduct
 
@@ -5648,218 +5647,33 @@ changing headers type to object to allow it to serialize cleanly. ([b8013c6](htt
 
 ### Other
 
-- Merging with master
- ([086d985](https://github.com/Vonage/vonage-dotnet-sdk/commit/086d9852bf76fb8eea52b11556603bbb4ad8b71e))
-
-- Merging
- ([d174401](https://github.com/Vonage/vonage-dotnet-sdk/commit/d174401c26f65ce6636afe64fd39bf99ee042d37))
-
-- Reforming voice client
- ([25cabdc](https://github.com/Vonage/vonage-dotnet-sdk/commit/25cabdc9357771f49c8814c673a452b4134386ca))
-
-- Pushing up
- ([c2d2818](https://github.com/Vonage/vonage-dotnet-sdk/commit/c2d281806c87ab7d7ea037f0c710bb8a5c0b2f44))
-
-- Some preliminary changes to accounts API
- ([7cca5bf](https://github.com/Vonage/vonage-dotnet-sdk/commit/7cca5bf6fdbb34ec1ca98308439cdde592d97db7))
-
-- Account / secrets names fixed
- ([8a39abd](https://github.com/Vonage/vonage-dotnet-sdk/commit/8a39abd2128a7e8cfc98a9e6759cdc3b2feb60c9))
-
-- Application renaming
- ([fbaa6ec](https://github.com/Vonage/vonage-dotnet-sdk/commit/fbaa6ec85dea1a099105a2c805c62347e68a72ec))
-
-- Account renaming
- ([be09252](https://github.com/Vonage/vonage-dotnet-sdk/commit/be09252ee2bcec343c559f2b9937ee6114fe75ad))
-
-- Pricing numbers and redact
- ([4d4930d](https://github.com/Vonage/vonage-dotnet-sdk/commit/4d4930d287fe8f38e64793f02e343d07cd61404c))
-
-- Adding back client
- ([413db19](https://github.com/Vonage/vonage-dotnet-sdk/commit/413db19fb008b8db55a637e17cefc9188731851c))
-
-- Finishing off the actual renaming part
- ([8fb70fd](https://github.com/Vonage/vonage-dotnet-sdk/commit/8fb70fd73a41a497182ad51a288c807e9e5adfe3))
-
-- Adding obsolete tags
- ([2b953df](https://github.com/Vonage/vonage-dotnet-sdk/commit/2b953df1d326a7dd6d7be7d44589209c383d8d32))
-
-- Adding factory methods for creating Credentials
- ([fd97e0a](https://github.com/Vonage/vonage-dotnet-sdk/commit/fd97e0a2f82060d2e6cef110b44c20af9350b84b))
-
-- Various updates made while creating code snippets
- ([9091d5a](https://github.com/Vonage/vonage-dotnet-sdk/commit/9091d5a7118d74c91542fba08f7294f47e35e5bb))
-
-- Updating naming stuff to make sure they work and work cleanly
- ([e2b0414](https://github.com/Vonage/vonage-dotnet-sdk/commit/e2b0414352f05ade6ba7d6f888212cbc3b6dc6e4))
-
-- Adding logger to nuspec
- ([0ba05c4](https://github.com/Vonage/vonage-dotnet-sdk/commit/0ba05c4e07027cb2799b501221597ddc388f13aa))
-
-- Merging naming convention stuff and doing some minor name-space cleanup
- ([251de99](https://github.com/Vonage/vonage-dotnet-sdk/commit/251de99d9aeb166ea8fa0922beb6f519a69ad5e2))
-
-- Adding pricing client to NemxoClient, cleaning up property names in Account settings, adding pricing and Account APIs
- ([dcd006b](https://github.com/Vonage/vonage-dotnet-sdk/commit/dcd006b787260756b075f783640260f68edf86dc))
-
-- Adding more pricing tests in both legacy and new
- ([5cc5d84](https://github.com/Vonage/vonage-dotnet-sdk/commit/5cc5d84b4c246ee5e22a5dd2f4bb2a5263d66b06))
-
-- Adding new Secrets tests - adding HALLink to secret object
- ([0a1b5e5](https://github.com/Vonage/vonage-dotnet-sdk/commit/0a1b5e538cc633e25d33bab7c73edd73552636c5))
-
-- Adding tests for legacy api secret api
- ([5286c1c](https://github.com/Vonage/vonage-dotnet-sdk/commit/5286c1c37a6ef93e8db80477df32d2021e020326))
-
-- Removing redundant List Applications method, Deleting Legacy ApplicationV1 client as it's been tagged as obsolete through a full Major Release Cycle
- ([1bc5b06](https://github.com/Vonage/vonage-dotnet-sdk/commit/1bc5b06dce61816c05653a1141213b29e277f688))
-
-- Making ApiKey a required parameter for secrets APIs
- ([593c28e](https://github.com/Vonage/vonage-dotnet-sdk/commit/593c28eb2c18997d83557ceb7b22ef1894f47dd2))
-
-- Updates to Application structures for correctness, adding create Application test
- ([d864b12](https://github.com/Vonage/vonage-dotnet-sdk/commit/d864b12f3611bff652512c01b397e563dd3f01e2))
-
-- Adding path coverage for credentials passing
- ([2d8de3b](https://github.com/Vonage/vonage-dotnet-sdk/commit/2d8de3b14b5bcc3deab60117adee5d839224cbb4))
-
-- Adding more applicaiton tests
- ([7eb5192](https://github.com/Vonage/vonage-dotnet-sdk/commit/7eb5192102be6715cb5a55181355a56ef086107e))
-
-- Adding credential testing paths to legacy tests
- ([1ef1042](https://github.com/Vonage/vonage-dotnet-sdk/commit/1ef10424a2d298cae0c355c996c624af35dc9fd6))
-
-- Adding Conversion tests
- ([062ebf0](https://github.com/Vonage/vonage-dotnet-sdk/commit/062ebf0db7ec8260a7e6a375405a49b364a004d8))
-
-- Adding MessagesSearch tests, updating MessagesSearch request, and ApiRequest to accomodate multiple search ids
- ([ec07ed5](https://github.com/Vonage/vonage-dotnet-sdk/commit/ec07ed53f742571dadf5eeff0b4db1f553338db0))
-
-- Adding send SMS tests
- ([e1bf8e0](https://github.com/Vonage/vonage-dotnet-sdk/commit/e1bf8e066b3cad06fc0775d9822c7de5119653b4))
-
-- Adding some missing stuff to messaging structs, adding inbound/dlr tests
- ([860b190](https://github.com/Vonage/vonage-dotnet-sdk/commit/860b1906a1fa8d3fe57a616bdb223dd361b7ea0f))
-
-- Signature generation/validation test
- ([7beb202](https://github.com/Vonage/vonage-dotnet-sdk/commit/7beb202a69c84f0d332e915dffa288422c7d5cc4))
-
-- Adding webhook tests
- ([77010c9](https://github.com/Vonage/vonage-dotnet-sdk/commit/77010c9ecf3fa2210ced8c36204d5c43e6303df7))
-
-- Adding notification test, unanswered test, and null test
- ([c0a27e2](https://github.com/Vonage/vonage-dotnet-sdk/commit/c0a27e2ed2b4f95c7bbcb07517f8b2ad7614dcee))
-
-- Adding Ncco Serializations tests
- ([67b66df](https://github.com/Vonage/vonage-dotnet-sdk/commit/67b66df5cfea2f4981cd535ea7834f74fbc22278))
-
-- Adding legacy create call test
- ([372d25d](https://github.com/Vonage/vonage-dotnet-sdk/commit/372d25d399bbf4f00d00c661899a8c32b8f766d2))
-
-- Adding list calls test
- ([7d459d3](https://github.com/Vonage/vonage-dotnet-sdk/commit/7d459d34d834d465cd7161f272379e1b5e7e472f))
-
-- Adding streaming tests
- ([c46abad](https://github.com/Vonage/vonage-dotnet-sdk/commit/c46abadf5d4f9abed6f06c0c48f7838eec877aa4))
-
-- Adding get recordings test
- ([69fb233](https://github.com/Vonage/vonage-dotnet-sdk/commit/69fb23374b523c378ff4c587131fcf3454169459))
-
-- Removing superfolous voice class
- ([756879d](https://github.com/Vonage/vonage-dotnet-sdk/commit/756879deb818a6eb25f0709d0ce89ad3e5a13a32))
-
-- Removing signature helper and unused request in ApiRequest.cs
- ([eafafe4](https://github.com/Vonage/vonage-dotnet-sdk/commit/eafafe45e9bbf9a5ed37f11db0b44f9a9ee1a893))
-
-- Renaming ApiRequest method 'DoGetRequestWithUrlContent' to 'DoGetRequestWithQueryContent' adding NumberInsights exceptions, adding numberinsights tests
- ([ace90e7](https://github.com/Vonage/vonage-dotnet-sdk/commit/ace90e7f7089b37b0b1eac81568ddb960a8dbae6))
-
-- Adding response to NexmoNumberResponseException, changing name of NumberInsightsResponseException to NexmoNumberInsightResponseException adding Number tests fixing minor issues with Number class structure
- ([6b7607b](https://github.com/Vonage/vonage-dotnet-sdk/commit/6b7607b66cb03265762f822ba6d47c5c243805db))
-
-- Adding codecov file
- ([7f58921](https://github.com/Vonage/vonage-dotnet-sdk/commit/7f58921a6959e5aad72d2aa47af27facbd173c56))
-
-- Updates to codecov file
- ([9da4020](https://github.com/Vonage/vonage-dotnet-sdk/commit/9da4020b3aded7953b9d0956c25aff1ad599ff6c))
-
-- Changing path for codecov ignore
- ([a76fcc3](https://github.com/Vonage/vonage-dotnet-sdk/commit/a76fcc3d203103f3194d8f0b98538dce1dc1fd94))
-
-- Adding error handling to verify, adding Verify tests
- ([9a23461](https://github.com/Vonage/vonage-dotnet-sdk/commit/9a2346189c7a284ac3d86a80c6a48f6e4c5f73fb))
-
-- Adding summary docs as well as some new enumerated types
- ([13bdc66](https://github.com/Vonage/vonage-dotnet-sdk/commit/13bdc6628d5aa5e35a8c6fd80eb887e0673e0685))
-
-- Making unit tests compiliant to the new enums
- ([b577430](https://github.com/Vonage/vonage-dotnet-sdk/commit/b57743005489c8825e9b919e3db361919ceecdcf))
-
-- Dropping core 3.0 tests
- ([27e7b83](https://github.com/Vonage/vonage-dotnet-sdk/commit/27e7b8308c50348b534e23ecad635f1f240ff9e6))
-
-- Adding some extra path testing for missing status
- ([8a56ff6](https://github.com/Vonage/vonage-dotnet-sdk/commit/8a56ff6c3c5220147cfc82696d2e5ad2ce33e891))
-
-- Tearing out weird hard-coded path
- ([849d9e5](https://github.com/Vonage/vonage-dotnet-sdk/commit/849d9e5c301b31de11b07653fb4238c16cfd4c21))
-
 - Create CODE_OF_CONDUCT.md ([14f0085](https://github.com/Vonage/vonage-dotnet-sdk/commit/14f00857ac5afdb04e262ee24e13c23b915c64dc))
 
-- Adding badge
- ([a1df6c9](https://github.com/Vonage/vonage-dotnet-sdk/commit/a1df6c9bbc2a28cc5b9f9d3c5fc6fdcd51b9b80f))
+- Adding badge ([a1df6c9](https://github.com/Vonage/vonage-dotnet-sdk/commit/a1df6c9bbc2a28cc5b9f9d3c5fc6fdcd51b9b80f))
 
-- Add Vonage wordmark to Nexmo repo
- ([e7b542c](https://github.com/Vonage/vonage-dotnet-sdk/commit/e7b542c0bac43e8795bb177897b5d55f12568666))
+- Add Vonage wordmark to Nexmo repo ([e7b542c](https://github.com/Vonage/vonage-dotnet-sdk/commit/e7b542c0bac43e8795bb177897b5d55f12568666))
 
-- Serialize streamUrl as array per docs to avoid bad request
- ([0d804c9](https://github.com/Vonage/vonage-dotnet-sdk/commit/0d804c91bceee0f92470fd9cc26b968f006c22dc))
+- Serialize streamUrl as array per docs to avoid bad request ([0d804c9](https://github.com/Vonage/vonage-dotnet-sdk/commit/0d804c91bceee0f92470fd9cc26b968f006c22dc))
 
 - Adding Taylus to the contributors section of the readme ([fc03f32](https://github.com/Vonage/vonage-dotnet-sdk/commit/fc03f32085cd866a828b55fe2da4356d105c47df))
 
 - Update Release GH Action workflow ([f8ce237](https://github.com/Vonage/vonage-dotnet-sdk/commit/f8ce2379ac388c41a6745842824213db1e6f2568))
 
-- Changing headers type to object to allow it to serialize cleanly.
- ([1e38527](https://github.com/Vonage/vonage-dotnet-sdk/commit/1e385276fbc1cb40e2a6b7419504ae85f4b9b04a))
+- Changing headers type to object to allow it to serialize cleanly. ([1e38527](https://github.com/Vonage/vonage-dotnet-sdk/commit/1e385276fbc1cb40e2a6b7419504ae85f4b9b04a))
 
-- Updating for 4.3.2 release
- ([ce90660](https://github.com/Vonage/vonage-dotnet-sdk/commit/ce9066088dd058eb6967b19a23a8438c02d56121))
+- Updating for 4.3.2 release ([ce90660](https://github.com/Vonage/vonage-dotnet-sdk/commit/ce9066088dd058eb6967b19a23a8438c02d56121))
 
 Full Changelog: [v4.3.1...v4.3.2](https://github.com/Vonage/vonage-dotnet-sdk/compare/v4.3.1...v4.3.2)
 
 ## [v4.3.1](https://github.com/Vonage/vonage-dotnet-sdk/releases/tag/v4.3.1) (2020-02-18)
 
-### Bug Fixes
-
-- Fixing search numbers test
- ([28db3ec](https://github.com/Vonage/vonage-dotnet-sdk/commit/28db3ecf5166c45a149538c39ee678064e115ae1))
-
-
 ### Merges
-
-- Merge branch 'unit_test_rework' of https://github.com/Nexmo/nexmo-dotnet into unit_test_rework
- ([bac43e9](https://github.com/Vonage/vonage-dotnet-sdk/commit/bac43e98a1af25f04e0911f73c8de3f0c52700a8))
-
-- Merge branch 'add_logging_extensions' of https://github.com/Nexmo/nexmo-dotnet into add_logging_extensions
- ([b5e6ed6](https://github.com/Vonage/vonage-dotnet-sdk/commit/b5e6ed663c99931f31b378700e2ad78621afbf55))
-
-- Merge pull request #189 from Nexmo/add_logging_extensions
-
-Add logging extensions ([d733b62](https://github.com/Vonage/vonage-dotnet-sdk/commit/d733b62ce5d8371a7731866e27d1a6be9f131829))
-
-- Merge branch 'v5.0.0' into unit_test_rework
- ([d511b07](https://github.com/Vonage/vonage-dotnet-sdk/commit/d511b07b438d7451d575e199bab3484d9e8c5403))
-
-- Merge pull request #187 from Nexmo/exception_handling
-
-Fix error handling so that well formed exceptions are thrown explicity. ([5972445](https://github.com/Vonage/vonage-dotnet-sdk/commit/59724450bb16fac59433c92ff2f4a76e90300525))
 
 - Merge pull request #191 from Nexmo/bugfix/malformed_user_agents
 
 Fixing malformed user agents ([211055b](https://github.com/Vonage/vonage-dotnet-sdk/commit/211055b8f365b61f6cf6f48e2ad99574276210a1))
 
-- Merge branch 'master' into bugfix/loop_param_ignored_when_zero
- ([be8c4fd](https://github.com/Vonage/vonage-dotnet-sdk/commit/be8c4fde827ca3ae3e7b3afde73ef6fa8f53c246))
+- Merge branch 'master' into bugfix/loop_param_ignored_when_zero ([be8c4fd](https://github.com/Vonage/vonage-dotnet-sdk/commit/be8c4fde827ca3ae3e7b3afde73ef6fa8f53c246))
 
 - Merge pull request #190 from Nexmo/bugfix/loop_param_ignored_when_zero
 
@@ -5868,128 +5682,13 @@ Fixing default serialization of zero's in loop ([a51d9ec](https://github.com/Von
 
 ### Other
 
-- Creating branch
- ([f74a027](https://github.com/Vonage/vonage-dotnet-sdk/commit/f74a0275d9008cbc0d5dc8f8dbd8186ed0757a15))
+- Allowing loop for talk and stream and making the seralizer ignore if null and include if zero ([51c5019](https://github.com/Vonage/vonage-dotnet-sdk/commit/51c50198b2634a71948fa02bd571c2ae133031b4))
 
-- Switching to xUnit
- ([956cbbe](https://github.com/Vonage/vonage-dotnet-sdk/commit/956cbbe1462842eacaeaa910b45cc242ccf1f7f1))
+- Removing OS description from User agent - making sure to scrub the runtimeVersion of any parentheses that could cause an error to propogate from the runtime. ([597873a](https://github.com/Vonage/vonage-dotnet-sdk/commit/597873a0641c6be8569350bb3465fd14fd4c0b7a))
 
-- Adding signature and inbound test
- ([9aa2ee4](https://github.com/Vonage/vonage-dotnet-sdk/commit/9aa2ee43828595e6cf83146f76ecac9b70d2dabe))
+- Revving version for release ([e899ae6](https://github.com/Vonage/vonage-dotnet-sdk/commit/e899ae612a744682d2e54ab1b9dd33e095d63150))
 
-- Adding full set of signing tests and dlr test
- ([0ffe46d](https://github.com/Vonage/vonage-dotnet-sdk/commit/0ffe46d07ac7aacf80e28ea0f92303d4dc0f5a28))
-
-- Adding verify test
- ([7b6e013](https://github.com/Vonage/vonage-dotnet-sdk/commit/7b6e013369c6437f1cc26356e54bb173a75e1bd6))
-
-- Committing unit test work
- ([a3e75cb](https://github.com/Vonage/vonage-dotnet-sdk/commit/a3e75cb618b4943d80d38659c8e323c507f90421))
-
-- Switching to xUnit
- ([30d6e44](https://github.com/Vonage/vonage-dotnet-sdk/commit/30d6e445c90707985f6912960d72d03c0cfe7cf9))
-
-- Adding signature and inbound test
- ([847583c](https://github.com/Vonage/vonage-dotnet-sdk/commit/847583c26029854acdacb34a7872addd49678bd2))
-
-- Adding full set of signing tests and dlr test
- ([e86442c](https://github.com/Vonage/vonage-dotnet-sdk/commit/e86442cd30b11e13418d6258d2e4c7417a15ec6a))
-
-- Switching to xUnit
- ([3c4cc89](https://github.com/Vonage/vonage-dotnet-sdk/commit/3c4cc8928d9cb268fd054668c136bbfc2039aaf5))
-
-- Adding signature and inbound test
- ([9aab50f](https://github.com/Vonage/vonage-dotnet-sdk/commit/9aab50f1843e0721543616426989b04415cc44cf))
-
-- Adding full set of signing tests and dlr test
- ([15462b1](https://github.com/Vonage/vonage-dotnet-sdk/commit/15462b1e66f8c951e17a56a3bf8c115a17d6dc13))
-
-- Adding verify test
- ([8b43fec](https://github.com/Vonage/vonage-dotnet-sdk/commit/8b43fecca2c642fa1e833be55433d16677891e3d))
-
-- Committing unit test work
- ([1aaf0ab](https://github.com/Vonage/vonage-dotnet-sdk/commit/1aaf0abd7b1b1ac95bded5f917c8e6f4b98df8a0))
-
-- Switching to xUnit
- ([5f3c383](https://github.com/Vonage/vonage-dotnet-sdk/commit/5f3c38395eddf26127bbf118a938d26662627809))
-
-- Adding signature and inbound test
- ([da3f3a1](https://github.com/Vonage/vonage-dotnet-sdk/commit/da3f3a1f5c738bbd08b450cbbbec120806f60d65))
-
-- Adding full set of signing tests and dlr test
- ([6f02a5e](https://github.com/Vonage/vonage-dotnet-sdk/commit/6f02a5e24f73497cae1a48db3eea33b422ffbf0a))
-
-- Adding verify test
- ([eea5e41](https://github.com/Vonage/vonage-dotnet-sdk/commit/eea5e418ff9ecddb060113a4aeac5f7da2b98c09))
-
-- Committing unit test work
- ([028b22a](https://github.com/Vonage/vonage-dotnet-sdk/commit/028b22aabe77604756a654b6f1431f50360698fb))
-
-- Resolving merge conflicts
- ([fb1f64a](https://github.com/Vonage/vonage-dotnet-sdk/commit/fb1f64af2ce1706caee2f2b7135b4a4ef23fed7c))
-
-- Adding logging extension
- ([5ddddbe](https://github.com/Vonage/vonage-dotnet-sdk/commit/5ddddbe6974d24ffadfb935ad80224ce1772f88b))
-
-- Adding Microsoft.Extensions.Logging to cs file - synchonizing extensions at 1.1.2
- ([3c07b8c](https://github.com/Vonage/vonage-dotnet-sdk/commit/3c07b8c9186b31e3917251053c1904c921e6d007))
-
-- Adding nullable contingencies
- ([f7fc6a0](https://github.com/Vonage/vonage-dotnet-sdk/commit/f7fc6a09404f36465156089bc39bfecd50a4a750))
-
-- Adding logging extension
- ([a0ede24](https://github.com/Vonage/vonage-dotnet-sdk/commit/a0ede2490d31e6f9c1a459470184f79293bbf437))
-
-- Adding Microsoft.Extensions.Logging to cs file - synchonizing extensions at 1.1.2
- ([132ff4a](https://github.com/Vonage/vonage-dotnet-sdk/commit/132ff4a2ff4fe3faf47baeacdd50e473173c9841))
-
-- Adding nullable contingencies
- ([00c9583](https://github.com/Vonage/vonage-dotnet-sdk/commit/00c95833099b209b28788b529172fdf7403f8c29))
-
-- Removing old LibLog
- ([7bdd7da](https://github.com/Vonage/vonage-dotnet-sdk/commit/7bdd7da8b7ab771f6ad0312d0056bc5cd4c88ab6))
-
-- Axing merge flags
- ([07b1644](https://github.com/Vonage/vonage-dotnet-sdk/commit/07b1644a7e1be9fbd4068975b6dd210ed1eeec0e))
-
-- Changing exception handling
- ([d0568fb](https://github.com/Vonage/vonage-dotnet-sdk/commit/d0568fb4706e30828b50b1e7f6b1f64d1869be22))
-
-- Further cleanup and exception throwing
- ([c6e458c](https://github.com/Vonage/vonage-dotnet-sdk/commit/c6e458c52e56bcfc92396cf5e9fc5172951845e8))
-
-- Adding VerifyResponseException, moving common response stuff to VerifyResponseBase class, making Verify Request, Check, and Control throw VerifyResponseExceptions when a failure is detected
- ([731f53e](https://github.com/Vonage/vonage-dotnet-sdk/commit/731f53e0d4046b4063b4e7a4754815ee77c9a129))
-
-- Moving all requesting logic to ApiRequest - deleting VersionedApiRequest class pointing everything at the more common methods
- ([9e0e233](https://github.com/Vonage/vonage-dotnet-sdk/commit/9e0e2331193433c3175cd69a324ca2194deb2d83))
-
-- Cleaning up stuff for unit tests
- ([8242b17](https://github.com/Vonage/vonage-dotnet-sdk/commit/8242b1764c2f9378cdee67b6ec3521186146f752))
-
-- Merging with the v5.0.0 branch
- ([40a6481](https://github.com/Vonage/vonage-dotnet-sdk/commit/40a64819659b3958adf7065b975627a634c2dec2))
-
-- Adding some summary documentation, changing names of the tons of DoRequest calls
- ([8084e8b](https://github.com/Vonage/vonage-dotnet-sdk/commit/8084e8b431d671e63e3c82bb92c95a4b1c3887b0))
-
-- Adding summary docs to all the client methods indicating the new exception throws
- ([21a9a81](https://github.com/Vonage/vonage-dotnet-sdk/commit/21a9a81dfc3bb608ea3abc5b2ce1b4dfaf190b99))
-
-- Updating for error handling PR
- ([aea57a6](https://github.com/Vonage/vonage-dotnet-sdk/commit/aea57a6c3060f1dcea8b463160fa62e8da69fc6b))
-
-- Allowing loop for talk and stream and making the seralizer ignore if null and include if zero
- ([51c5019](https://github.com/Vonage/vonage-dotnet-sdk/commit/51c50198b2634a71948fa02bd571c2ae133031b4))
-
-- Removing OS description from User agent - making sure to scrub the runtimeVersion of any parentheses that could cause an error to propogate from the runtime.
- ([597873a](https://github.com/Vonage/vonage-dotnet-sdk/commit/597873a0641c6be8569350bb3465fd14fd4c0b7a))
-
-- Revving version for release
- ([e899ae6](https://github.com/Vonage/vonage-dotnet-sdk/commit/e899ae612a744682d2e54ab1b9dd33e095d63150))
-
-- Updating release notes for nuget package
- ([6171cee](https://github.com/Vonage/vonage-dotnet-sdk/commit/6171ceecd0e989225031c9b0f73cff45919243c2))
+- Updating release notes for nuget package ([6171cee](https://github.com/Vonage/vonage-dotnet-sdk/commit/6171ceecd0e989225031c9b0f73cff45919243c2))
 
 Full Changelog: [v4.3.0...v4.3.1](https://github.com/Vonage/vonage-dotnet-sdk/compare/v4.3.0...v4.3.1)
 
@@ -5997,8 +5696,7 @@ Full Changelog: [v4.3.0...v4.3.1](https://github.com/Vonage/vonage-dotnet-sdk/co
 
 ### Bug Fixes
 
-- Fixing private key formattign in readme
- ([e425bcb](https://github.com/Vonage/vonage-dotnet-sdk/commit/e425bcbcbea15662bfb4f648baeb74a117869901))
+- Fixing private key formattign in readme ([e425bcb](https://github.com/Vonage/vonage-dotnet-sdk/commit/e425bcbcbea15662bfb4f648baeb74a117869901))
 
 
 ### Merges
@@ -6011,11 +5709,9 @@ Add simple contributing file ([7fa539f](https://github.com/Vonage/vonage-dotnet-
 
 Adding badge for appveyor ([f70a7fa](https://github.com/Vonage/vonage-dotnet-sdk/commit/f70a7fa8ed036d167691837f3e41275377378f8f))
 
-- Merge branch 'master' into feature/add_list_own_numbers
- ([c10b536](https://github.com/Vonage/vonage-dotnet-sdk/commit/c10b536d4a840e264780e0f9e86c77c8f1e06195))
+- Merge branch 'master' into feature/add_list_own_numbers ([c10b536](https://github.com/Vonage/vonage-dotnet-sdk/commit/c10b536d4a840e264780e0f9e86c77c8f1e06195))
 
-- Merge branch 'feature/add_list_own_numbers' of https://github.com/Nexmo/nexmo-dotnet into feature/add_list_own_numbers
- ([bba34f2](https://github.com/Vonage/vonage-dotnet-sdk/commit/bba34f2b3daf2ef98f839531db3194b35f64eb1b))
+- Merge branch 'feature/add_list_own_numbers' of https://github.com/Nexmo/nexmo-dotnet into feature/add_list_own_numbers ([bba34f2](https://github.com/Vonage/vonage-dotnet-sdk/commit/bba34f2b3daf2ef98f839531db3194b35f64eb1b))
 
 - Merge pull request #180 from Nexmo/feature/add_list_own_numbers
 
@@ -6028,40 +5724,29 @@ making has_application nullable ([3b0d3c7](https://github.com/Vonage/vonage-dotn
 
 ### Other
 
-- Add simple contributing file
- ([e7bb590](https://github.com/Vonage/vonage-dotnet-sdk/commit/e7bb590ea885b2410b518b35f50fe6e035eeffa4))
+- Add simple contributing file ([e7bb590](https://github.com/Vonage/vonage-dotnet-sdk/commit/e7bb590ea885b2410b518b35f50fe6e035eeffa4))
 
-- Fixing Nexmo.Application.Key description
- ([c741f4b](https://github.com/Vonage/vonage-dotnet-sdk/commit/c741f4be8e75c909cdf26aa7cc49da8a4cdf84ee))
+- Fixing Nexmo.Application.Key description ([c741f4b](https://github.com/Vonage/vonage-dotnet-sdk/commit/c741f4be8e75c909cdf26aa7cc49da8a4cdf84ee))
 
-- Adding badge for appveyor
- ([275190a](https://github.com/Vonage/vonage-dotnet-sdk/commit/275190a1ef370eef7f65ddd4273609265d4639ad))
+- Adding badge for appveyor ([275190a](https://github.com/Vonage/vonage-dotnet-sdk/commit/275190a1ef370eef7f65ddd4273609265d4639ad))
 
-- Removing extra nuget badge
- ([d7968de](https://github.com/Vonage/vonage-dotnet-sdk/commit/d7968de5c1805d55d2fc9c1069ac8f880296ca5b))
+- Removing extra nuget badge ([d7968de](https://github.com/Vonage/vonage-dotnet-sdk/commit/d7968de5c1805d55d2fc9c1069ac8f880296ca5b))
 
 - Update README.md ([e952b56](https://github.com/Vonage/vonage-dotnet-sdk/commit/e952b56e3c081c264dbeb8fadc992ccd559df877))
 
-- Adding list own number request
- ([bb63bbb](https://github.com/Vonage/vonage-dotnet-sdk/commit/bb63bbbf0854fde0cffad58bd7b3cf85e5fc6529))
+- Adding list own number request ([bb63bbb](https://github.com/Vonage/vonage-dotnet-sdk/commit/bb63bbbf0854fde0cffad58bd7b3cf85e5fc6529))
 
-- Removing unecessary class
- ([50f2d5f](https://github.com/Vonage/vonage-dotnet-sdk/commit/50f2d5f0f597c35f8a9eb25b78b61c6e5450894f))
+- Removing unecessary class ([50f2d5f](https://github.com/Vonage/vonage-dotnet-sdk/commit/50f2d5f0f597c35f8a9eb25b78b61c6e5450894f))
 
-- Making jwt generation public, reving nuspec to 4.3.0
- ([e1564be](https://github.com/Vonage/vonage-dotnet-sdk/commit/e1564be68c8ee3c5acf72699acbc826764f7807d))
+- Making jwt generation public, reving nuspec to 4.3.0 ([e1564be](https://github.com/Vonage/vonage-dotnet-sdk/commit/e1564be68c8ee3c5acf72699acbc826764f7807d))
 
-- Making jwt generation public, reving nuspec to 4.2.2
- ([fbf94f2](https://github.com/Vonage/vonage-dotnet-sdk/commit/fbf94f21fef57e8920e5329a3990016cc0b399e2))
+- Making jwt generation public, reving nuspec to 4.2.2 ([fbf94f2](https://github.com/Vonage/vonage-dotnet-sdk/commit/fbf94f21fef57e8920e5329a3990016cc0b399e2))
 
-- Making jwt generation public, reving nuspec to 4.3.0
- ([b43c897](https://github.com/Vonage/vonage-dotnet-sdk/commit/b43c897f8a5aeacc2dbf876d8f3315c11c8a7cdc))
+- Making jwt generation public, reving nuspec to 4.3.0 ([b43c897](https://github.com/Vonage/vonage-dotnet-sdk/commit/b43c897f8a5aeacc2dbf876d8f3315c11c8a7cdc))
 
-- Removing newline
- ([7a1611d](https://github.com/Vonage/vonage-dotnet-sdk/commit/7a1611d09120b750a0a5db14a998cdb1dc2ab6bf))
+- Removing newline ([7a1611d](https://github.com/Vonage/vonage-dotnet-sdk/commit/7a1611d09120b750a0a5db14a998cdb1dc2ab6bf))
 
-- Updating assembly version
- ([0d0d8aa](https://github.com/Vonage/vonage-dotnet-sdk/commit/0d0d8aae9a7cb57d2289adf6b9949b1adf608fb1))
+- Updating assembly version ([0d0d8aa](https://github.com/Vonage/vonage-dotnet-sdk/commit/0d0d8aae9a7cb57d2289adf6b9949b1adf608fb1))
 
 - Making has_application nullable ([aa5b38c](https://github.com/Vonage/vonage-dotnet-sdk/commit/aa5b38c06aec5496ade8f18ea4cdc75ed8b4f9da))
 
@@ -6073,8 +5758,7 @@ Full Changelog: [v4.2.1...v4.3.0](https://github.com/Vonage/vonage-dotnet-sdk/co
 
 ### Merges
 
-- Merge branch 'bugfix/rsa-on-osx' of https://github.com/Nexmo/nexmo-dotnet into bugfix/rsa-on-osx
- ([b57dc8c](https://github.com/Vonage/vonage-dotnet-sdk/commit/b57dc8ca3fa7b355a46a07a23dab745c4085763b))
+- Merge branch 'bugfix/rsa-on-osx' of https://github.com/Nexmo/nexmo-dotnet into bugfix/rsa-on-osx ([b57dc8c](https://github.com/Vonage/vonage-dotnet-sdk/commit/b57dc8ca3fa7b355a46a07a23dab745c4085763b))
 
 - Merge pull request #155 from Nexmo/bugfix/rsa-on-osx
 
@@ -6091,32 +5775,23 @@ Fixing Ncco serialization bug ([f5683be](https://github.com/Vonage/vonage-dotnet
 
 ### Other
 
-- Fixing Ncco serialization bug
- ([39b3a7a](https://github.com/Vonage/vonage-dotnet-sdk/commit/39b3a7aaf2bd8d2d8b16f0e9dc77d04868ec4481))
+- Fixing Ncco serialization bug ([39b3a7a](https://github.com/Vonage/vonage-dotnet-sdk/commit/39b3a7aaf2bd8d2d8b16f0e9dc77d04868ec4481))
 
-- Avoiding creating RSACng on non-windows platforms
- ([5ac6d62](https://github.com/Vonage/vonage-dotnet-sdk/commit/5ac6d622001eb18ef8881ae8c32cf0db28c1e1cd))
+- Avoiding creating RSACng on non-windows platforms ([5ac6d62](https://github.com/Vonage/vonage-dotnet-sdk/commit/5ac6d622001eb18ef8881ae8c32cf0db28c1e1cd))
 
-- Avoiding creating RSACng on non-windows platforms
- ([2a9f319](https://github.com/Vonage/vonage-dotnet-sdk/commit/2a9f319912e1f053e6dfbf9bde4a927ff9116af9))
+- Avoiding creating RSACng on non-windows platforms ([2a9f319](https://github.com/Vonage/vonage-dotnet-sdk/commit/2a9f319912e1f053e6dfbf9bde4a927ff9116af9))
 
-- Adding Fauna5 to readme
- ([0b5e93f](https://github.com/Vonage/vonage-dotnet-sdk/commit/0b5e93fff5594fb2f0df72fe8eb47996c9a6c8b8))
+- Adding Fauna5 to readme ([0b5e93f](https://github.com/Vonage/vonage-dotnet-sdk/commit/0b5e93fff5594fb2f0df72fe8eb47996c9a6c8b8))
 
-- Fixing Unit tests, breaking out Application List get call to work the same way everything else doees, fixing Null Reference Exception Bugs, fixing dependency nuget issue
- ([f409c72](https://github.com/Vonage/vonage-dotnet-sdk/commit/f409c72acf9bf1fed535131042daeffcea5eacc9))
+- Fixing Unit tests, breaking out Application List get call to work the same way everything else doees, fixing Null Reference Exception Bugs, fixing dependency nuget issue ([f409c72](https://github.com/Vonage/vonage-dotnet-sdk/commit/f409c72acf9bf1fed535131042daeffcea5eacc9))
 
-- Adding other unit testing frameworks
- ([06efc55](https://github.com/Vonage/vonage-dotnet-sdk/commit/06efc550ebaa69974ec8803ddbe146233e2777ab))
+- Adding other unit testing frameworks ([06efc55](https://github.com/Vonage/vonage-dotnet-sdk/commit/06efc550ebaa69974ec8803ddbe146233e2777ab))
 
-- Updates
- ([69fea1c](https://github.com/Vonage/vonage-dotnet-sdk/commit/69fea1c46ace5d4cd54bc33dc63c79738eade60d))
+- Updates ([69fea1c](https://github.com/Vonage/vonage-dotnet-sdk/commit/69fea1c46ace5d4cd54bc33dc63c79738eade60d))
 
-- Changing payload to an object
- ([3b049f9](https://github.com/Vonage/vonage-dotnet-sdk/commit/3b049f978b70eec884bca73ccab0c60a3455be0b))
+- Changing payload to an object ([3b049f9](https://github.com/Vonage/vonage-dotnet-sdk/commit/3b049f978b70eec884bca73ccab0c60a3455be0b))
 
-- Adding auth string encoding for application gets
- ([ac3be56](https://github.com/Vonage/vonage-dotnet-sdk/commit/ac3be56a8c744e9d7793604e62ce0d228af42a5d))
+- Adding auth string encoding for application gets ([ac3be56](https://github.com/Vonage/vonage-dotnet-sdk/commit/ac3be56a8c744e9d7793604e62ce0d228af42a5d))
 
 Full Changelog: [v4.2.0...v4.2.1](https://github.com/Vonage/vonage-dotnet-sdk/compare/v4.2.0...v4.2.1)
 
@@ -6124,8 +5799,11 @@ Full Changelog: [v4.2.0...v4.2.1](https://github.com/Vonage/vonage-dotnet-sdk/co
 
 ### Merges
 
-- Mergeing with master
- ([dce8d83](https://github.com/Vonage/vonage-dotnet-sdk/commit/dce8d83a43c19f4b562686ab6029aa0138646277))
+- Merge branch 'refactor' of https://github.com/Nexmo/nexmo-dotnet into refactor ([e84edf7](https://github.com/Vonage/vonage-dotnet-sdk/commit/e84edf74e1d84117c040c6dccd91a1dac4365c51))
+
+- Merge branch 'master' into refactor ([c8a517f](https://github.com/Vonage/vonage-dotnet-sdk/commit/c8a517f44553ea5c22d0ae152c459808a61a3687))
+
+- Mergeing with master ([dce8d83](https://github.com/Vonage/vonage-dotnet-sdk/commit/dce8d83a43c19f4b562686ab6029aa0138646277))
 
 - Merge pull request #167 from Nexmo/refactor
 
@@ -6134,8 +5812,31 @@ Adding type-safe webhooks and NCCOs. Adding application_id and has_application t
 
 ### Other
 
-- Adding NccoObj field to CallCommand, creating CallCommandConverter to explicitly handle callCommand json serialization, fixing nuspec, creating Ncco converter to serialize NCCOs decorating Ncco field in CallCommand to obsolete
- ([7514230](https://github.com/Vonage/vonage-dotnet-sdk/commit/751423066dbc02240496d4224eba4ef3b0949d2b))
+- Fixing application update structures ([8b16fe2](https://github.com/Vonage/vonage-dotnet-sdk/commit/8b16fe2457e549741e8d07343f9788da8e5e3a2e))
+
+- Fixing redact api ([39ed469](https://github.com/Vonage/vonage-dotnet-sdk/commit/39ed469054178c6189c560430652e90540c10234))
+
+- Removing api_driver ([b23c703](https://github.com/Vonage/vonage-dotnet-sdk/commit/b23c7038bad7a8743eddbe0e7cb9fc4f2ff60eef))
+
+- Adding getRecordingRequest ([da6dd9c](https://github.com/Vonage/vonage-dotnet-sdk/commit/da6dd9c25e8991809d4a92877070be91b8e8b2ad))
+
+- Adding getRecording ([31e712e](https://github.com/Vonage/vonage-dotnet-sdk/commit/31e712ed812f5eddc6a89c19595957c319be70dd))
+
+- Cleanup ([423067c](https://github.com/Vonage/vonage-dotnet-sdk/commit/423067c3dda1bbba493fc8dc5ccb78ccecf6cc0a))
+
+- Reving version ([bce6c15](https://github.com/Vonage/vonage-dotnet-sdk/commit/bce6c15b31a0227dc1519f555f3dc14592bf5e60))
+
+- Revving version ([6dae360](https://github.com/Vonage/vonage-dotnet-sdk/commit/6dae360cf1633379f8804f9f408aa93c481db20e))
+
+- Adding NCCO And Input Classes ([90a8c07](https://github.com/Vonage/vonage-dotnet-sdk/commit/90a8c07326218d34652c6614a0ca176ec7a77316))
+
+- Adding NCCO And Input Classes ([acb780f](https://github.com/Vonage/vonage-dotnet-sdk/commit/acb780f466daf4f62ef8a6ea4c5d759c726d5b62))
+
+- Adding has_application and application_id to query for Numbers ([1dfc341](https://github.com/Vonage/vonage-dotnet-sdk/commit/1dfc341b6cd44d57117def5a7bd6a6e5ddab51e0))
+
+- Forcing ordinal values to prevent nulled serialization ([d851640](https://github.com/Vonage/vonage-dotnet-sdk/commit/d8516406114febcdf2e084d168a4ed99fd50f90d))
+
+- Adding NccoObj field to CallCommand, creating CallCommandConverter to explicitly handle callCommand json serialization, fixing nuspec, creating Ncco converter to serialize NCCOs decorating Ncco field in CallCommand to obsolete ([7514230](https://github.com/Vonage/vonage-dotnet-sdk/commit/751423066dbc02240496d4224eba4ef3b0949d2b))
 
 Full Changelog: [v4.1.2...v4.2.0](https://github.com/Vonage/vonage-dotnet-sdk/compare/v4.1.2...v4.2.0)
 
@@ -6143,17 +5844,12 @@ Full Changelog: [v4.1.2...v4.2.0](https://github.com/Vonage/vonage-dotnet-sdk/co
 
 ### Bug Fixes
 
-- Fixing url encoding issue with signed SMS
- ([32265d4](https://github.com/Vonage/vonage-dotnet-sdk/commit/32265d4e1e387022f9507b9acb3d38353a19c7ce))
+- Fixing url encoding issue with signed SMS ([32265d4](https://github.com/Vonage/vonage-dotnet-sdk/commit/32265d4e1e387022f9507b9acb3d38353a19c7ce))
 
 
 ### Merges
 
-- Merge branch 'redact_fixes' into application_fixes
- ([74f4c55](https://github.com/Vonage/vonage-dotnet-sdk/commit/74f4c5555cf5242b13927aefe7aa95ec1a7aa576))
-
-- Merge branch 'refactor' of https://github.com/Nexmo/nexmo-dotnet into refactor
- ([e84edf7](https://github.com/Vonage/vonage-dotnet-sdk/commit/e84edf74e1d84117c040c6dccd91a1dac4365c51))
+- Merge branch 'redact_fixes' into application_fixes ([74f4c55](https://github.com/Vonage/vonage-dotnet-sdk/commit/74f4c5555cf5242b13927aefe7aa95ec1a7aa576))
 
 - Merge pull request #163 from Nexmo/application_fixes
 
@@ -6161,9 +5857,7 @@ Application Update / List, Redact, GetRecording fixed or added ([c961129](https:
 
 - Merge pull request #166 from Nexmo/4_1_1
 
-Harmonizing dependencies  ([79b5551](https://github.com/Vonage/vonage-dotnet-sdk/commit/79b55510e5ce18d57424aab9b7670690596d3877))
-
-- Merge branch 'master' into refactor ([c8a517f](https://github.com/Vonage/vonage-dotnet-sdk/commit/c8a517f44553ea5c22d0ae152c459808a61a3687))
+Harmonizing dependencies ([79b5551](https://github.com/Vonage/vonage-dotnet-sdk/commit/79b55510e5ce18d57424aab9b7670690596d3877))
 
 - Merge pull request #168 from Nexmo/add_sms_signing
 
@@ -6176,98 +5870,43 @@ Adding sms signing ([629e5e7](https://github.com/Vonage/vonage-dotnet-sdk/commit
 
 This PR adds a Github action which is triggered when a release is published. The action adds a new entry to the public Nexmo changelog with the contents of the release notes ([f4db79e](https://github.com/Vonage/vonage-dotnet-sdk/commit/f4db79e99731df36154c36211b56dbc6bcfd250c))
 
-- Migrate Github Actions to YAML format
- ([cfb965d](https://github.com/Vonage/vonage-dotnet-sdk/commit/cfb965de4e80c420bbf3fa5955fee8cebe7c9f0d))
+- Migrate Github Actions to YAML format ([cfb965d](https://github.com/Vonage/vonage-dotnet-sdk/commit/cfb965de4e80c420bbf3fa5955fee8cebe7c9f0d))
 
-- Adding workflow_id to VerifyRequest
- ([f50aaff](https://github.com/Vonage/vonage-dotnet-sdk/commit/f50aaffc032e0f45a9fb5b6cb0d73a4a4b695c72))
+- Adding workflow_id to VerifyRequest ([f50aaff](https://github.com/Vonage/vonage-dotnet-sdk/commit/f50aaffc032e0f45a9fb5b6cb0d73a4a4b695c72))
 
-- Fixing application update structures
- ([8b16fe2](https://github.com/Vonage/vonage-dotnet-sdk/commit/8b16fe2457e549741e8d07343f9788da8e5e3a2e))
+- Adding workflow_id to VerifyRequest ([fff625e](https://github.com/Vonage/vonage-dotnet-sdk/commit/fff625e8e2970f1fcfca0e1c3a5474decbb70c08))
 
-- Fixing redact api
- ([39ed469](https://github.com/Vonage/vonage-dotnet-sdk/commit/39ed469054178c6189c560430652e90540c10234))
+- Fixing application update structures ([dca63d4](https://github.com/Vonage/vonage-dotnet-sdk/commit/dca63d43de50af15ab0250dae60192cc8ab51514))
 
-- Removing api_driver
- ([b23c703](https://github.com/Vonage/vonage-dotnet-sdk/commit/b23c7038bad7a8743eddbe0e7cb9fc4f2ff60eef))
+- Fixing redact api ([bdcb161](https://github.com/Vonage/vonage-dotnet-sdk/commit/bdcb16118767d8f9c1042a3ce6b4c8c53e081794))
 
-- Adding getRecordingRequest
- ([da6dd9c](https://github.com/Vonage/vonage-dotnet-sdk/commit/da6dd9c25e8991809d4a92877070be91b8e8b2ad))
+- Removing api_driver ([002d189](https://github.com/Vonage/vonage-dotnet-sdk/commit/002d189d89039e778eae8bfbd6e275d7eba11982))
 
-- Adding getRecording
- ([31e712e](https://github.com/Vonage/vonage-dotnet-sdk/commit/31e712ed812f5eddc6a89c19595957c319be70dd))
+- Adding getRecordingRequest ([e2e1ebe](https://github.com/Vonage/vonage-dotnet-sdk/commit/e2e1ebe8e9fba714bcacd147ec3ab3d6045ae7a8))
 
-- Cleanup
- ([423067c](https://github.com/Vonage/vonage-dotnet-sdk/commit/423067c3dda1bbba493fc8dc5ccb78ccecf6cc0a))
+- Adding getRecording ([9470836](https://github.com/Vonage/vonage-dotnet-sdk/commit/9470836107f09c489c6cbd516fa6afc65b030652))
 
-- Reving version
- ([bce6c15](https://github.com/Vonage/vonage-dotnet-sdk/commit/bce6c15b31a0227dc1519f555f3dc14592bf5e60))
+- Cleanup ([1dad5d3](https://github.com/Vonage/vonage-dotnet-sdk/commit/1dad5d3c087f70be9a75186715dd18581f080635))
 
-- Revving version
- ([6dae360](https://github.com/Vonage/vonage-dotnet-sdk/commit/6dae360cf1633379f8804f9f408aa93c481db20e))
+- Reving version ([11be7a9](https://github.com/Vonage/vonage-dotnet-sdk/commit/11be7a94d1416f395e4dc4157f6330213d7d4345))
 
-- Adding NCCO And Input Classes
- ([90a8c07](https://github.com/Vonage/vonage-dotnet-sdk/commit/90a8c07326218d34652c6614a0ca176ec7a77316))
+- Revving version ([32b39cb](https://github.com/Vonage/vonage-dotnet-sdk/commit/32b39cb6e3e0ee15c7b372b62d6f6760dcb9ffb5))
 
-- Adding workflow_id to VerifyRequest
- ([fff625e](https://github.com/Vonage/vonage-dotnet-sdk/commit/fff625e8e2970f1fcfca0e1c3a5474decbb70c08))
+- Fixing Configuration.Abstractions incorrect assembly loading issue ([93eb62e](https://github.com/Vonage/vonage-dotnet-sdk/commit/93eb62ee031eb4bd5e4d8a7dff960799babb9519))
 
-- Fixing application update structures
- ([dca63d4](https://github.com/Vonage/vonage-dotnet-sdk/commit/dca63d43de50af15ab0250dae60192cc8ab51514))
+- Harmonizing Dependencies ([fb6833a](https://github.com/Vonage/vonage-dotnet-sdk/commit/fb6833afeaa914e7219449ee95930f4f3b358a97))
 
-- Fixing redact api
- ([bdcb161](https://github.com/Vonage/vonage-dotnet-sdk/commit/bdcb16118767d8f9c1042a3ce6b4c8c53e081794))
+- Removing aspnetcore from the regular .NET packages ([7928779](https://github.com/Vonage/vonage-dotnet-sdk/commit/7928779025aa381ce054bfb49d909becef1d0eb0))
 
-- Removing api_driver
- ([002d189](https://github.com/Vonage/vonage-dotnet-sdk/commit/002d189d89039e778eae8bfbd6e275d7eba11982))
+- Fixing indentation ([ee63942](https://github.com/Vonage/vonage-dotnet-sdk/commit/ee63942f901cf59d0d2cd271ced9ef49aefa02fe))
 
-- Adding getRecordingRequest
- ([e2e1ebe](https://github.com/Vonage/vonage-dotnet-sdk/commit/e2e1ebe8e9fba714bcacd147ec3ab3d6045ae7a8))
+- Fixing SMS Signing for Hash and adding HMAC SMS signing ([929c3bc](https://github.com/Vonage/vonage-dotnet-sdk/commit/929c3bc06bafcecb193ebc8f79a3a4e2c048b8c7))
 
-- Adding getRecording
- ([9470836](https://github.com/Vonage/vonage-dotnet-sdk/commit/9470836107f09c489c6cbd516fa6afc65b030652))
+- Cleanup ([ea32c59](https://github.com/Vonage/vonage-dotnet-sdk/commit/ea32c59143fc2be0fb8ff16fac08ba4b714f3dcf))
 
-- Cleanup
- ([1dad5d3](https://github.com/Vonage/vonage-dotnet-sdk/commit/1dad5d3c087f70be9a75186715dd18581f080635))
+- Enhancing so user doesn't have to generate their own signature string ([890e26a](https://github.com/Vonage/vonage-dotnet-sdk/commit/890e26afb2576c8f58144f054e02825c8eacd2eb))
 
-- Reving version
- ([11be7a9](https://github.com/Vonage/vonage-dotnet-sdk/commit/11be7a94d1416f395e4dc4157f6330213d7d4345))
-
-- Revving version
- ([32b39cb](https://github.com/Vonage/vonage-dotnet-sdk/commit/32b39cb6e3e0ee15c7b372b62d6f6760dcb9ffb5))
-
-- Adding NCCO And Input Classes
- ([acb780f](https://github.com/Vonage/vonage-dotnet-sdk/commit/acb780f466daf4f62ef8a6ea4c5d759c726d5b62))
-
-- Adding has_application and application_id to query for Numbers
- ([1dfc341](https://github.com/Vonage/vonage-dotnet-sdk/commit/1dfc341b6cd44d57117def5a7bd6a6e5ddab51e0))
-
-- Forcing ordinal values to prevent nulled serialization
- ([d851640](https://github.com/Vonage/vonage-dotnet-sdk/commit/d8516406114febcdf2e084d168a4ed99fd50f90d))
-
-- Fixing Configuration.Abstractions incorrect assembly loading issue
- ([93eb62e](https://github.com/Vonage/vonage-dotnet-sdk/commit/93eb62ee031eb4bd5e4d8a7dff960799babb9519))
-
-- Harmonizing Dependencies
- ([fb6833a](https://github.com/Vonage/vonage-dotnet-sdk/commit/fb6833afeaa914e7219449ee95930f4f3b358a97))
-
-- Removing aspnetcore from the regular .NET packages
- ([7928779](https://github.com/Vonage/vonage-dotnet-sdk/commit/7928779025aa381ce054bfb49d909becef1d0eb0))
-
-- Fixing indentation
- ([ee63942](https://github.com/Vonage/vonage-dotnet-sdk/commit/ee63942f901cf59d0d2cd271ced9ef49aefa02fe))
-
-- Fixing SMS Signing for Hash and adding HMAC SMS signing
- ([929c3bc](https://github.com/Vonage/vonage-dotnet-sdk/commit/929c3bc06bafcecb193ebc8f79a3a4e2c048b8c7))
-
-- Cleanup
- ([ea32c59](https://github.com/Vonage/vonage-dotnet-sdk/commit/ea32c59143fc2be0fb8ff16fac08ba4b714f3dcf))
-
-- Enhancing so user doesn't have to generate their own signature string
- ([890e26a](https://github.com/Vonage/vonage-dotnet-sdk/commit/890e26afb2576c8f58144f054e02825c8eacd2eb))
-
-- Changing data type to IDictionary and adding release notes to nuspec
- ([54621bd](https://github.com/Vonage/vonage-dotnet-sdk/commit/54621bdbb30abc43190790c8709a550dfe396f6f))
+- Changing data type to IDictionary and adding release notes to nuspec ([54621bd](https://github.com/Vonage/vonage-dotnet-sdk/commit/54621bdbb30abc43190790c8709a550dfe396f6f))
 
 Full Changelog: [v4.0.0...v4.1.2](https://github.com/Vonage/vonage-dotnet-sdk/compare/v4.0.0...v4.1.2)
 
@@ -6275,11 +5914,9 @@ Full Changelog: [v4.0.0...v4.1.2](https://github.com/Vonage/vonage-dotnet-sdk/co
 
 ### Bug Fixes
 
-- Fixes to use the right authorization
- ([81d57f1](https://github.com/Vonage/vonage-dotnet-sdk/commit/81d57f1cab5df88cc61f30d292431fb77dee4a52))
+- Fixes to use the right authorization ([81d57f1](https://github.com/Vonage/vonage-dotnet-sdk/commit/81d57f1cab5df88cc61f30d292431fb77dee4a52))
 
-- Fixed method signature
- ([f7a9ab7](https://github.com/Vonage/vonage-dotnet-sdk/commit/f7a9ab7fc7ac1461e3d3bee13ddd23682054a8f0))
+- Fixed method signature ([f7a9ab7](https://github.com/Vonage/vonage-dotnet-sdk/commit/f7a9ab7fc7ac1461e3d3bee13ddd23682054a8f0))
 
 
 ### Merges
@@ -6291,26 +5928,19 @@ Application v2 - READY TO MERGE ([369cc93](https://github.com/Vonage/vonage-dotn
 
 ### Other
 
-- [WIP] : Application V2 first commit
- ([2814e13](https://github.com/Vonage/vonage-dotnet-sdk/commit/2814e136551917f1bcca0ea4226f7d6edc837814))
+- [WIP] : Application V2 first commit ([2814e13](https://github.com/Vonage/vonage-dotnet-sdk/commit/2814e136551917f1bcca0ea4226f7d6edc837814))
 
-- Hacky fix for GET Application
- ([d746057](https://github.com/Vonage/vonage-dotnet-sdk/commit/d746057ee594fc3a27be99f2126521f7b699a1b2))
+- Hacky fix for GET Application ([d746057](https://github.com/Vonage/vonage-dotnet-sdk/commit/d746057ee594fc3a27be99f2126521f7b699a1b2))
 
-- Hacky fix for GET List until the API is properly fixed
- ([5c9505b](https://github.com/Vonage/vonage-dotnet-sdk/commit/5c9505bde26c85eea89bc202de47897138636d34))
+- Hacky fix for GET List until the API is properly fixed ([5c9505b](https://github.com/Vonage/vonage-dotnet-sdk/commit/5c9505bde26c85eea89bc202de47897138636d34))
 
-- Fixing all the typos from coding at 1AM
- ([0f67b10](https://github.com/Vonage/vonage-dotnet-sdk/commit/0f67b10068adbc1df03c9878a9da16119dd381aa))
+- Fixing all the typos from coding at 1AM ([0f67b10](https://github.com/Vonage/vonage-dotnet-sdk/commit/0f67b10068adbc1df03c9878a9da16119dd381aa))
 
-- Fixed capabilities objects, we can only have one WebHook per type
- ([b73ea3e](https://github.com/Vonage/vonage-dotnet-sdk/commit/b73ea3e4523a606c7ed8aea4472f0b82e4a3ad0a))
+- Fixed capabilities objects, we can only have one WebHook per type ([b73ea3e](https://github.com/Vonage/vonage-dotnet-sdk/commit/b73ea3e4523a606c7ed8aea4472f0b82e4a3ad0a))
 
-- Added tests for Application V2
- ([687c3b8](https://github.com/Vonage/vonage-dotnet-sdk/commit/687c3b8c671439800a1f98ccd2f6a45f338fc9f8))
+- Added tests for Application V2 ([687c3b8](https://github.com/Vonage/vonage-dotnet-sdk/commit/687c3b8c671439800a1f98ccd2f6a45f338fc9f8))
 
-- API was fixed
- ([731ca4c](https://github.com/Vonage/vonage-dotnet-sdk/commit/731ca4c0fda225125f3a0e5d1b04bd2c2b9d4665))
+- API was fixed ([731ca4c](https://github.com/Vonage/vonage-dotnet-sdk/commit/731ca4c0fda225125f3a0e5d1b04bd2c2b9d4665))
 
 Full Changelog: [v3.4.0...v4.0.0](https://github.com/Vonage/vonage-dotnet-sdk/compare/v3.4.0...v4.0.0)
 
@@ -6318,11 +5948,9 @@ Full Changelog: [v3.4.0...v4.0.0](https://github.com/Vonage/vonage-dotnet-sdk/co
 
 ### Bug Fixes
 
-- Fixing code and renaming creds to credentials
- ([1fdac31](https://github.com/Vonage/vonage-dotnet-sdk/commit/1fdac31aaf3b802d142bb8c6b07c4d75d58170b0))
+- Fixing code and renaming creds to credentials ([1fdac31](https://github.com/Vonage/vonage-dotnet-sdk/commit/1fdac31aaf3b802d142bb8c6b07c4d75d58170b0))
 
-- Fixed conflict
- ([a9f1d87](https://github.com/Vonage/vonage-dotnet-sdk/commit/a9f1d87834963640be6d3e12596c39f84f782371))
+- Fixed conflict ([a9f1d87](https://github.com/Vonage/vonage-dotnet-sdk/commit/a9f1d87834963640be6d3e12596c39f84f782371))
 
 
 ### Merges
@@ -6334,35 +5962,28 @@ Feature completion ([93f41fb](https://github.com/Vonage/vonage-dotnet-sdk/commit
 
 ### Other
 
-- Added package properties
- ([545c479](https://github.com/Vonage/vonage-dotnet-sdk/commit/545c47904b3c0a882942907a183c5075969b0286))
+- Added package properties ([545c479](https://github.com/Vonage/vonage-dotnet-sdk/commit/545c47904b3c0a882942907a183c5075969b0286))
 
-- Added GetPrefixPricing method
- ([80d4f16](https://github.com/Vonage/vonage-dotnet-sdk/commit/80d4f1627d45e4467f29f6d614e99f21d6e86234))
+- Added GetPrefixPricing method ([80d4f16](https://github.com/Vonage/vonage-dotnet-sdk/commit/80d4f1627d45e4467f29f6d614e99f21d6e86234))
 
-- Added submitConversion method and tests
- ([41309f3](https://github.com/Vonage/vonage-dotnet-sdk/commit/41309f3ebf82e373d4fb835b8716b576579b8392))
+- Added submitConversion method and tests ([41309f3](https://github.com/Vonage/vonage-dotnet-sdk/commit/41309f3ebf82e373d4fb835b8716b576579b8392))
 
-- Changed creds to credentials based on MAnik's review
- ([5582b1b](https://github.com/Vonage/vonage-dotnet-sdk/commit/5582b1b26c84362243fdbc598e313646997f9048))
+- Changed creds to credentials based on MAnik's review ([5582b1b](https://github.com/Vonage/vonage-dotnet-sdk/commit/5582b1b26c84362243fdbc598e313646997f9048))
 
 - GetRecording ([6546e31](https://github.com/Vonage/vonage-dotnet-sdk/commit/6546e31afad4fc190cdc2ab442fee2de25654818))
 
-- More merge conflicts
- ([35434a0](https://github.com/Vonage/vonage-dotnet-sdk/commit/35434a0d18088105fe1ed338763e550949645711))
+- More merge conflicts ([35434a0](https://github.com/Vonage/vonage-dotnet-sdk/commit/35434a0d18088105fe1ed338763e550949645711))
 
 
 ### Reverts
 
 - Revert "changed creds to credentials based on MAnik's review"
 
-This reverts commit 5582b1b26c84362243fdbc598e313646997f9048.
- ([38c54c2](https://github.com/Vonage/vonage-dotnet-sdk/commit/38c54c2753f2bedded497fddbd6b57c4d3d85a46))
+This reverts commit 5582b1b26c84362243fdbc598e313646997f9048. ([38c54c2](https://github.com/Vonage/vonage-dotnet-sdk/commit/38c54c2753f2bedded497fddbd6b57c4d3d85a46))
 
 - Revert "WIP: getRecording"
 
-This reverts commit 6546e31afad4fc190cdc2ab442fee2de25654818.
- ([d2695ed](https://github.com/Vonage/vonage-dotnet-sdk/commit/d2695ed42e85cf4eaf5f044bfcbf49218f23bee9))
+This reverts commit 6546e31afad4fc190cdc2ab442fee2de25654818. ([d2695ed](https://github.com/Vonage/vonage-dotnet-sdk/commit/d2695ed42e85cf4eaf5f044bfcbf49218f23bee9))
 
 Full Changelog: [v3.3.1...v3.4.0](https://github.com/Vonage/vonage-dotnet-sdk/compare/v3.3.1...v3.4.0)
 
@@ -6393,39 +6014,29 @@ Implemented NCCO param for creating a call ([3c0bddb](https://github.com/Vonage/
 
 ### Other
 
-- Updated changelog.md
- ([66e186b](https://github.com/Vonage/vonage-dotnet-sdk/commit/66e186bc0a490341833e4ed8ef0ccbffe77ea50b))
+- Updated changelog.md ([66e186b](https://github.com/Vonage/vonage-dotnet-sdk/commit/66e186bc0a490341833e4ed8ef0ccbffe77ea50b))
 
 - Update README.md (#118)
 
 Fixing Link for Redacting a message ([edce7ce](https://github.com/Vonage/vonage-dotnet-sdk/commit/edce7ce26cf28cf399a1cecdea435b43485e0742))
 
-- Fix mismatch on casing on the name of the folder Nexmo.Api (#119)
+- Fix mismatch on casing on the name of the folder Nexmo.Api (#119) ([34f09f4](https://github.com/Vonage/vonage-dotnet-sdk/commit/34f09f44b048918bf92307175caaaad2076a4fbc))
 
- ([34f09f4](https://github.com/Vonage/vonage-dotnet-sdk/commit/34f09f44b048918bf92307175caaaad2076a4fbc))
-
-- Update README.md (#120)
-
- ([921e0f5](https://github.com/Vonage/vonage-dotnet-sdk/commit/921e0f5e02b5ffb48650a8964dd332ae48597691))
+- Update README.md (#120) ([921e0f5](https://github.com/Vonage/vonage-dotnet-sdk/commit/921e0f5e02b5ffb48650a8964dd332ae48597691))
 
 - Updated readme small text fixes
 
 Added a dot to the end of the License-section and removed an unused Create Account-link. ([4056681](https://github.com/Vonage/vonage-dotnet-sdk/commit/4056681a5bf60117d6061617af7e41d459ebfb8e))
 
-- Removed unused App.config from project
- ([b84ab0a](https://github.com/Vonage/vonage-dotnet-sdk/commit/b84ab0a54316c1c19591095b2337c87b06cf91b5))
+- Removed unused App.config from project ([b84ab0a](https://github.com/Vonage/vonage-dotnet-sdk/commit/b84ab0a54316c1c19591095b2337c87b06cf91b5))
 
-- Fixed Destination in call command
- ([5d52ab6](https://github.com/Vonage/vonage-dotnet-sdk/commit/5d52ab655fcd7a9222e1c41feb9c95a80f52b86d))
+- Fixed Destination in call command ([5d52ab6](https://github.com/Vonage/vonage-dotnet-sdk/commit/5d52ab655fcd7a9222e1c41feb9c95a80f52b86d))
 
-- Updated test dependencies
- ([abc375c](https://github.com/Vonage/vonage-dotnet-sdk/commit/abc375cf9319c387f583013a18d3f41069b04dce))
+- Updated test dependencies ([abc375c](https://github.com/Vonage/vonage-dotnet-sdk/commit/abc375cf9319c387f583013a18d3f41069b04dce))
 
-- Fixed bug 124
- ([56a2481](https://github.com/Vonage/vonage-dotnet-sdk/commit/56a248160f629f7a77550a6db5ccff274261f424))
+- Fixed bug 124 ([56a2481](https://github.com/Vonage/vonage-dotnet-sdk/commit/56a248160f629f7a77550a6db5ccff274261f424))
 
-- Implemented NCCO param for creating a call
- ([4915afc](https://github.com/Vonage/vonage-dotnet-sdk/commit/4915afc2eebbc14a4a5bc7b8c8dfba28c880620f))
+- Implemented NCCO param for creating a call ([4915afc](https://github.com/Vonage/vonage-dotnet-sdk/commit/4915afc2eebbc14a4a5bc7b8c8dfba28c880620f))
 
 Full Changelog: [v3.2.0...v3.3.1](https://github.com/Vonage/vonage-dotnet-sdk/compare/v3.2.0...v3.3.1)
 
@@ -6440,11 +6051,9 @@ Implement API Secret calls ([7a7a3ab](https://github.com/Vonage/vonage-dotnet-sd
 
 ### Other
 
-- Implement API Secret calls
- ([6d3aee5](https://github.com/Vonage/vonage-dotnet-sdk/commit/6d3aee5fc8fd165486e6a6703a2e4aeb9a98fb9c))
+- Implement API Secret calls ([6d3aee5](https://github.com/Vonage/vonage-dotnet-sdk/commit/6d3aee5fc8fd165486e6a6703a2e4aeb9a98fb9c))
 
-- Renamed methods to meet specs
- ([d768981](https://github.com/Vonage/vonage-dotnet-sdk/commit/d7689818ea6195db001a6b2c2d454eed164d856c))
+- Renamed methods to meet specs ([d768981](https://github.com/Vonage/vonage-dotnet-sdk/commit/d7689818ea6195db001a6b2c2d454eed164d856c))
 
 Full Changelog: [v3.1.1...v3.2.0](https://github.com/Vonage/vonage-dotnet-sdk/compare/v3.1.1...v3.2.0)
 
@@ -6459,11 +6068,9 @@ adding default constructor to credentials class ([9173182](https://github.com/Vo
 
 ### Other
 
-- Adding default constructor to credentials class
- ([6bf91d3](https://github.com/Vonage/vonage-dotnet-sdk/commit/6bf91d334326d3a1fa4da2919e2780927387f276))
+- Adding default constructor to credentials class ([6bf91d3](https://github.com/Vonage/vonage-dotnet-sdk/commit/6bf91d334326d3a1fa4da2919e2780927387f276))
 
-- Updated CHANGELOG and Client Lib version for release
- ([b395a29](https://github.com/Vonage/vonage-dotnet-sdk/commit/b395a29cbd06224687e9e529d3e1bd64d653177f))
+- Updated CHANGELOG and Client Lib version for release ([b395a29](https://github.com/Vonage/vonage-dotnet-sdk/commit/b395a29cbd06224687e9e529d3e1bd64d653177f))
 
 Full Changelog: [v3.1.0...v3.1.1](https://github.com/Vonage/vonage-dotnet-sdk/compare/v3.1.0...v3.1.1)
 
@@ -6482,8 +6089,7 @@ Redact implementation ([f26578d](https://github.com/Vonage/vonage-dotnet-sdk/com
 
 * Adding constructors for basic and full auth ([2391678](https://github.com/Vonage/vonage-dotnet-sdk/commit/2391678e63881915a9538f0e25e78ca71880f073))
 
-- VS added services for test running
- ([175693c](https://github.com/Vonage/vonage-dotnet-sdk/commit/175693cf557cdd205d269ca6f5741fc4d79e4618))
+- VS added services for test running ([175693c](https://github.com/Vonage/vonage-dotnet-sdk/commit/175693cf557cdd205d269ca6f5741fc4d79e4618))
 
 - Switch to liblog (#101)
 
@@ -6493,20 +6099,15 @@ Switch to LibLog ([1eab5f7](https://github.com/Vonage/vonage-dotnet-sdk/commit/1
 
 - Add issue template ([bce19aa](https://github.com/Vonage/vonage-dotnet-sdk/commit/bce19aac778b937ea7808586e320ab6c68a85e9d))
 
-- Added redact transaction functionnality
- ([0c770a3](https://github.com/Vonage/vonage-dotnet-sdk/commit/0c770a3e064096fd4d780f6f3dafe487eca5b87a))
+- Added redact transaction functionnality ([0c770a3](https://github.com/Vonage/vonage-dotnet-sdk/commit/0c770a3e064096fd4d780f6f3dafe487eca5b87a))
 
-- Added Redact
- ([7a78cf8](https://github.com/Vonage/vonage-dotnet-sdk/commit/7a78cf8f59516c8e7b01bfd605c146a05eac9c3c))
+- Added Redact ([7a78cf8](https://github.com/Vonage/vonage-dotnet-sdk/commit/7a78cf8f59516c8e7b01bfd605c146a05eac9c3c))
 
-- Updated README
- ([acff6e3](https://github.com/Vonage/vonage-dotnet-sdk/commit/acff6e3f28aacebf5db89ac023e160f7d092334e))
+- Updated README ([acff6e3](https://github.com/Vonage/vonage-dotnet-sdk/commit/acff6e3f28aacebf5db89ac023e160f7d092334e))
 
-- Updated CHANGELOG
- ([b2af336](https://github.com/Vonage/vonage-dotnet-sdk/commit/b2af336e786ff40ea5d1fb19742fb53d6f786e1c))
+- Updated CHANGELOG ([b2af336](https://github.com/Vonage/vonage-dotnet-sdk/commit/b2af336e786ff40ea5d1fb19742fb53d6f786e1c))
 
-- Renaming some methods
- ([07b5d0a](https://github.com/Vonage/vonage-dotnet-sdk/commit/07b5d0a2d38f2fa4faa3eca5ad15108b40d87d4a))
+- Renaming some methods ([07b5d0a](https://github.com/Vonage/vonage-dotnet-sdk/commit/07b5d0a2d38f2fa4faa3eca5ad15108b40d87d4a))
 
 Full Changelog: [v3.0.1...v3.1.0](https://github.com/Vonage/vonage-dotnet-sdk/compare/v3.0.1...v3.1.0)
 
@@ -6514,18 +6115,14 @@ Full Changelog: [v3.0.1...v3.1.0](https://github.com/Vonage/vonage-dotnet-sdk/co
 
 ### Bug Fixes
 
-- Fixed missed NumberInsight instanciation (#90)
-
- ([1030abe](https://github.com/Vonage/vonage-dotnet-sdk/commit/1030abe90b38efad7a2dba5cb6325f3e1af17f5e))
+- Fixed missed NumberInsight instanciation (#90) ([1030abe](https://github.com/Vonage/vonage-dotnet-sdk/commit/1030abe90b38efad7a2dba5cb6325f3e1af17f5e))
 
 
 ### Other
 
-- Move integration tests to mstest; update mstest version
- ([12773ae](https://github.com/Vonage/vonage-dotnet-sdk/commit/12773ae3c535ebad25fa843148002663e677d56a))
+- Move integration tests to mstest; update mstest version ([12773ae](https://github.com/Vonage/vonage-dotnet-sdk/commit/12773ae3c535ebad25fa843148002663e677d56a))
 
-- 3.0.1
- ([53d397c](https://github.com/Vonage/vonage-dotnet-sdk/commit/53d397c12b90eefef27a63e0e5f695689c27ab3e))
+- 3.0.1 ([53d397c](https://github.com/Vonage/vonage-dotnet-sdk/commit/53d397c12b90eefef27a63e0e5f695689c27ab3e))
 
 Full Changelog: [v3.0.0...v3.0.1](https://github.com/Vonage/vonage-dotnet-sdk/compare/v3.0.0...v3.0.1)
 
@@ -6533,32 +6130,51 @@ Full Changelog: [v3.0.0...v3.0.1](https://github.com/Vonage/vonage-dotnet-sdk/co
 
 ### Bug Fixes
 
-- Fixed 'roaming' property to match the json (#74)
-
- ([6a8100c](https://github.com/Vonage/vonage-dotnet-sdk/commit/6a8100c3d4461e228508decfd80b528f25fc07a0))
+- Fixed 'roaming' property to match the json (#74) ([6a8100c](https://github.com/Vonage/vonage-dotnet-sdk/commit/6a8100c3d4461e228508decfd80b528f25fc07a0))
 
 
 ### Merges
 
 - Merge branch 'master' into 3.0
 
-(v2.2.2 to v2.3.1)
- ([838a9d3](https://github.com/Vonage/vonage-dotnet-sdk/commit/838a9d3f3381214dc1d6b2c53442eb02bf90c8be))
+(v2.2.2 to v2.3.1) ([838a9d3](https://github.com/Vonage/vonage-dotnet-sdk/commit/838a9d3f3381214dc1d6b2c53442eb02bf90c8be))
 
-- Merge remote-tracking branch 'origin/master' into 3.0
- ([52d0c57](https://github.com/Vonage/vonage-dotnet-sdk/commit/52d0c5743c3b09df33832702714d2a3071795362))
+- Merge remote-tracking branch 'origin/master' into 3.0 ([52d0c57](https://github.com/Vonage/vonage-dotnet-sdk/commit/52d0c5743c3b09df33832702714d2a3071795362))
 
-- Merge remote-tracking branch 'origin/master' into 3.0
- ([66177f6](https://github.com/Vonage/vonage-dotnet-sdk/commit/66177f6744e2ee444eaa747c746eec69f2338f01))
+- Merge remote-tracking branch 'origin/master' into 3.0 ([66177f6](https://github.com/Vonage/vonage-dotnet-sdk/commit/66177f6744e2ee444eaa747c746eec69f2338f01))
 
-- Merge remote-tracking branch 'origin/master' into 3.0
- ([0994053](https://github.com/Vonage/vonage-dotnet-sdk/commit/099405388e6ea21f9e32293b9010990a42cc3a55))
+- Merge remote-tracking branch 'origin/master' into 3.0 ([0994053](https://github.com/Vonage/vonage-dotnet-sdk/commit/099405388e6ea21f9e32293b9010990a42cc3a55))
 
 
 ### Other
 
-- No samples in 3.0
- ([886635c](https://github.com/Vonage/vonage-dotnet-sdk/commit/886635cced2a566229cd7e675fba7130487416b8))
+- Tag 3.0.0 ([b31d3fc](https://github.com/Vonage/vonage-dotnet-sdk/commit/b31d3fcb92611c465c03e3cfd60d634131b7d8f8))
+
+- Remove support for configuration via web.config. ([24ee263](https://github.com/Vonage/vonage-dotnet-sdk/commit/24ee26355c240a14d4da4a232b831b296006070c))
+
+- Removing examples as they will be pushed to the community samples repo ([85e7adb](https://github.com/Vonage/vonage-dotnet-sdk/commit/85e7adb6581ebde1cda561c24212c5a9f119982b))
+
+- Move to VS2017 ([faddc8b](https://github.com/Vonage/vonage-dotnet-sdk/commit/faddc8bef832b40d17d9eed38514968adef4ea7f))
+
+- Move unit tests to mstest ([542667f](https://github.com/Vonage/vonage-dotnet-sdk/commit/542667fb990ade31ca90e50d4be58697c4674678))
+
+- Instance client ([f10bebc](https://github.com/Vonage/vonage-dotnet-sdk/commit/f10bebcb18b9ca01cf8bee98bbbe12a44bc7c0d2))
+
+- Nuget prerelease 1 ([de63c12](https://github.com/Vonage/vonage-dotnet-sdk/commit/de63c120c74a0fa42e80d72c8eebc8fd34531b01))
+
+- Update jose-jwt to 2.3.0 ([42a50d2](https://github.com/Vonage/vonage-dotnet-sdk/commit/42a50d2892787e70ae112a0b79776daa76f02cc5))
+
+- Move to .NET Standard 2.0, update deps, release pre2. Closes #37 ([97aae55](https://github.com/Vonage/vonage-dotnet-sdk/commit/97aae55608b75a08ebb3366892fb131210c048ea))
+
+- Bring back netstandard1.6 support; Remove unused System.Xml.* dependencies; netstandard2.0 should use Microsoft.Extensions.DependencyInjection v2.0 ([961dddd](https://github.com/Vonage/vonage-dotnet-sdk/commit/961dddd470f4aaa68600ecb19430c8b2542fed10))
+
+- Pass credentials into SetUserAgent so when file config isn't being used the option to send app version is still available ([7eba9cb](https://github.com/Vonage/vonage-dotnet-sdk/commit/7eba9cb1e71df935fab2246db4180b5fa5cb44cd))
+
+- Back to keeping standard1.6 ([660df22](https://github.com/Vonage/vonage-dotnet-sdk/commit/660df22fc4a1fbe64945059e0b28b6b643626069))
+
+- Bring back 1.6 ([e63e26d](https://github.com/Vonage/vonage-dotnet-sdk/commit/e63e26de0b90b7dfdecb751ad375ae5cdfcb0f1a))
+
+- No samples in 3.0 ([886635c](https://github.com/Vonage/vonage-dotnet-sdk/commit/886635cced2a566229cd7e675fba7130487416b8))
 
 - Ni refresh (#62)
 
@@ -6566,55 +6182,41 @@ Full Changelog: [v3.0.0...v3.0.1](https://github.com/Vonage/vonage-dotnet-sdk/co
 
 * Number Insight : updated Endpoints + fixed naming
 
-* converting all properties name to follow c# convention + mapping to Json properties
- ([aa7b9bb](https://github.com/Vonage/vonage-dotnet-sdk/commit/aa7b9bb627b86e12a5426e165c54e8c31c27a3da))
+* converting all properties name to follow c# convention + mapping to Json properties ([aa7b9bb](https://github.com/Vonage/vonage-dotnet-sdk/commit/aa7b9bb627b86e12a5426e165c54e8c31c27a3da))
 
-- Fix #78 : event_url returns the url and other meta data thus it is a string[] (#81)
-
- ([e2710e6](https://github.com/Vonage/vonage-dotnet-sdk/commit/e2710e671c06e8abf0188d7ae5e418143b4b9568))
+- Fix #78 : event_url returns the url and other meta data thus it is a string[] (#81) ([e2710e6](https://github.com/Vonage/vonage-dotnet-sdk/commit/e2710e671c06e8abf0188d7ae5e418143b4b9568))
 
 - #36 Updated README (#84)
 
 * Updated README
 
-* fixed typo
- ([94e81ae](https://github.com/Vonage/vonage-dotnet-sdk/commit/94e81ae40cc4f244c55c0d73f1f2b9b89587ee59))
+* fixed typo ([94e81ae](https://github.com/Vonage/vonage-dotnet-sdk/commit/94e81ae40cc4f244c55c0d73f1f2b9b89587ee59))
 
 - Fix silly copy & paste error with request.ip ([234e1e2](https://github.com/Vonage/vonage-dotnet-sdk/commit/234e1e201613de8dd4079e796b96d6e172b31040))
 
-- 2018!
- ([988a159](https://github.com/Vonage/vonage-dotnet-sdk/commit/988a159ad71f9d5655a37d5827ed2aa99d1364e0))
+- 2018! ([988a159](https://github.com/Vonage/vonage-dotnet-sdk/commit/988a159ad71f9d5655a37d5827ed2aa99d1364e0))
 
-- Remove deprecated PackageTargetFallback
- ([ac77c2b](https://github.com/Vonage/vonage-dotnet-sdk/commit/ac77c2b0085367e5291d114d456c363ff931d4a1))
+- Remove deprecated PackageTargetFallback ([ac77c2b](https://github.com/Vonage/vonage-dotnet-sdk/commit/ac77c2b0085367e5291d114d456c363ff931d4a1))
 
-- Remove IO dependency; expect contents of private key and not path to key
- ([660d6a5](https://github.com/Vonage/vonage-dotnet-sdk/commit/660d6a57fca927107d4645b69402fec8311d0ac1))
+- Remove IO dependency; expect contents of private key and not path to key ([660d6a5](https://github.com/Vonage/vonage-dotnet-sdk/commit/660d6a57fca927107d4645b69402fec8311d0ac1))
 
-- Document credentials fields
- ([d8aed10](https://github.com/Vonage/vonage-dotnet-sdk/commit/d8aed10820d45a61c2de7bcfeabe7bff3c58a886))
+- Document credentials fields ([d8aed10](https://github.com/Vonage/vonage-dotnet-sdk/commit/d8aed10820d45a61c2de7bcfeabe7bff3c58a886))
 
-- Call static methods instead of copying code; add missing doc; add missing VersionedApi Call calls
- ([3aab135](https://github.com/Vonage/vonage-dotnet-sdk/commit/3aab135584ec5e39d9aad2fdd5a482ccc8c86a8e))
+- Call static methods instead of copying code; add missing doc; add missing VersionedApi Call calls ([3aab135](https://github.com/Vonage/vonage-dotnet-sdk/commit/3aab135584ec5e39d9aad2fdd5a482ccc8c86a8e))
 
 - #82 fixed message_timestamp deserialization issue by changing the property to DateTime instead of string (#86)
 
 * #82 fixed message_timestamp deserialization issue by changing the property to DateTime instead of string ([cb587be](https://github.com/Vonage/vonage-dotnet-sdk/commit/cb587be9b70c69566f97eb746e01f268f2f8a05e))
 
-- Minor doc updates for v3.0
- ([662a3ea](https://github.com/Vonage/vonage-dotnet-sdk/commit/662a3ea3327548e0ea8e50db8bf5804ddf21f230))
+- Minor doc updates for v3.0 ([662a3ea](https://github.com/Vonage/vonage-dotnet-sdk/commit/662a3ea3327548e0ea8e50db8bf5804ddf21f230))
 
-- Add missing using
- ([89e5fe9](https://github.com/Vonage/vonage-dotnet-sdk/commit/89e5fe9c1812b3c4f349ffd39c77ed26a12945b9))
+- Add missing using ([89e5fe9](https://github.com/Vonage/vonage-dotnet-sdk/commit/89e5fe9c1812b3c4f349ffd39c77ed26a12945b9))
 
-- Upgrade System.Security.Cryptography as that seems to stop #83 from happening
- ([d14c064](https://github.com/Vonage/vonage-dotnet-sdk/commit/d14c064b6a5e24e62ed9ee0b775e3bab78c8ebe9))
+- Upgrade System.Security.Cryptography as that seems to stop #83 from happening ([d14c064](https://github.com/Vonage/vonage-dotnet-sdk/commit/d14c064b6a5e24e62ed9ee0b775e3bab78c8ebe9))
 
-- Ensure netstandard2.0 uses correct crypto
- ([7f556aa](https://github.com/Vonage/vonage-dotnet-sdk/commit/7f556aadbedbac2f7a95acdb073208f5079bf4f1))
+- Ensure netstandard2.0 uses correct crypto ([7f556aa](https://github.com/Vonage/vonage-dotnet-sdk/commit/7f556aadbedbac2f7a95acdb073208f5079bf4f1))
 
-- Update a few deps; explicitly call out target frameworks as nuget likes that better
- ([c86ffbe](https://github.com/Vonage/vonage-dotnet-sdk/commit/c86ffbea424ed043a3192718aa33c3e6e14bef1f))
+- Update a few deps; explicitly call out target frameworks as nuget likes that better ([c86ffbe](https://github.com/Vonage/vonage-dotnet-sdk/commit/c86ffbea424ed043a3192718aa33c3e6e14bef1f))
 
 - Correct v3.0 date ([c0aa26e](https://github.com/Vonage/vonage-dotnet-sdk/commit/c0aa26ec3c427411aed2cee709e852ced9a071b0))
 
@@ -6624,13 +6226,11 @@ Full Changelog: [v2.3.1...v3.0.0](https://github.com/Vonage/vonage-dotnet-sdk/co
 
 ### Other
 
-- Clarify NumberInsight changes
- ([284f785](https://github.com/Vonage/vonage-dotnet-sdk/commit/284f785fe03b4ce94efd4213ec2239bd52bbefa5))
+- Clarify NumberInsight changes ([284f785](https://github.com/Vonage/vonage-dotnet-sdk/commit/284f785fe03b4ce94efd4213ec2239bd52bbefa5))
 
 - Put the NI changes under the correct item... ([410e68c](https://github.com/Vonage/vonage-dotnet-sdk/commit/410e68c9a157b4e364bc127c9f4632e1ecb2e80d))
 
-- V2.3.1; Set Json serialization DefaultValueHandling to ignore (addresses Voice API usage regression)
- ([6c1de97](https://github.com/Vonage/vonage-dotnet-sdk/commit/6c1de977fd68ec5e5e913ab7f5d00458c0fc7a51))
+- V2.3.1; Set Json serialization DefaultValueHandling to ignore (addresses Voice API usage regression) ([6c1de97](https://github.com/Vonage/vonage-dotnet-sdk/commit/6c1de977fd68ec5e5e913ab7f5d00458c0fc7a51))
 
 - V2.3.1 changelog ([3b494a2](https://github.com/Vonage/vonage-dotnet-sdk/commit/3b494a2f4cce54f7acd3a3785c470a2ff549072d))
 
@@ -6646,45 +6246,33 @@ Full Changelog: [v2.3.0...v2.3.1](https://github.com/Vonage/vonage-dotnet-sdk/co
 
 * updated ReadMe to contain more building blocks
 
-* updated list of examples and links to point to the new NDP + formatting
- ([1b80649](https://github.com/Vonage/vonage-dotnet-sdk/commit/1b806490a10bc240cf91a7ce14330ca5e539b757))
+* updated list of examples and links to point to the new NDP + formatting ([1b80649](https://github.com/Vonage/vonage-dotnet-sdk/commit/1b806490a10bc240cf91a7ce14330ca5e539b757))
 
 - Minor formatting ([362a400](https://github.com/Vonage/vonage-dotnet-sdk/commit/362a400879077f25ea7046185c951ffd1f02803c))
 
 - V3.0 note ([ab327be](https://github.com/Vonage/vonage-dotnet-sdk/commit/ab327be272d57b77436a5bf0084ab97f45d23772))
 
-- Specify .NET Core SDK via global.json; fixes #69
- ([5753698](https://github.com/Vonage/vonage-dotnet-sdk/commit/5753698a3327d9178968f57e9b9f1e66eac47de1))
+- Specify .NET Core SDK via global.json; fixes #69 ([5753698](https://github.com/Vonage/vonage-dotnet-sdk/commit/5753698a3327d9178968f57e9b9f1e66eac47de1))
 
-- Start/end time can return as null
- ([4855691](https://github.com/Vonage/vonage-dotnet-sdk/commit/4855691e05fbe4dce9be3154128ebcb101b4ffc4))
+- Start/end time can return as null ([4855691](https://github.com/Vonage/vonage-dotnet-sdk/commit/4855691e05fbe4dce9be3154128ebcb101b4ffc4))
 
-- API and doc refresh; GetBalance and NI breaking changes
- ([3da2d67](https://github.com/Vonage/vonage-dotnet-sdk/commit/3da2d67c67c9acf0cd83f5bf497fdb35fa9b75a0))
+- API and doc refresh; GetBalance and NI breaking changes ([3da2d67](https://github.com/Vonage/vonage-dotnet-sdk/commit/3da2d67c67c9acf0cd83f5bf497fdb35fa9b75a0))
 
-- Support additional call endpoint types; closes #70
- ([360a7da](https://github.com/Vonage/vonage-dotnet-sdk/commit/360a7dac3d453cdb67d63fcf64c579eb626dfeff))
+- Support additional call endpoint types; closes #70 ([360a7da](https://github.com/Vonage/vonage-dotnet-sdk/commit/360a7dac3d453cdb67d63fcf64c579eb626dfeff))
 
-- Add Nexmo.Api.EnsureSuccessStatusCode configuration option
- ([b1ff8ee](https://github.com/Vonage/vonage-dotnet-sdk/commit/b1ff8ee21ebea2886d3482d11269d2ea811be9b0))
+- Add Nexmo.Api.EnsureSuccessStatusCode configuration option ([b1ff8ee](https://github.com/Vonage/vonage-dotnet-sdk/commit/b1ff8ee21ebea2886d3482d11269d2ea811be9b0))
 
-- Address ShortCode.RequestAlert request bug
- ([50e026c](https://github.com/Vonage/vonage-dotnet-sdk/commit/50e026c8cda529682a0bdaa72e2694494dda726b))
+- Address ShortCode.RequestAlert request bug ([50e026c](https://github.com/Vonage/vonage-dotnet-sdk/commit/50e026c8cda529682a0bdaa72e2694494dda726b))
 
-- Test updates for 2.3.0
- ([3ad6af2](https://github.com/Vonage/vonage-dotnet-sdk/commit/3ad6af2ad971acdb814cb3d1e6904da98d1637c7))
+- Test updates for 2.3.0 ([3ad6af2](https://github.com/Vonage/vonage-dotnet-sdk/commit/3ad6af2ad971acdb814cb3d1e6904da98d1637c7))
 
-- Prep samples for v2.3.0
- ([4028daf](https://github.com/Vonage/vonage-dotnet-sdk/commit/4028daf38ebd1964eda3d13bf8471e3ed267f4ec))
+- Prep samples for v2.3.0 ([4028daf](https://github.com/Vonage/vonage-dotnet-sdk/commit/4028daf38ebd1964eda3d13bf8471e3ed267f4ec))
 
-- Expose the configuration ILoggerFactory for use with external logging implementations.
- ([f3390a5](https://github.com/Vonage/vonage-dotnet-sdk/commit/f3390a57d8dd64085fb689b2713909593f594e3b))
+- Expose the configuration ILoggerFactory for use with external logging implementations. ([f3390a5](https://github.com/Vonage/vonage-dotnet-sdk/commit/f3390a57d8dd64085fb689b2713909593f594e3b))
 
-- Prep for 2.3.0
- ([5a2c3c9](https://github.com/Vonage/vonage-dotnet-sdk/commit/5a2c3c93bcc70bf21b8097ab733221191624644e))
+- Prep for 2.3.0 ([5a2c3c9](https://github.com/Vonage/vonage-dotnet-sdk/commit/5a2c3c93bcc70bf21b8097ab733221191624644e))
 
-- Attribution to @RabebOthmani for NI!
- ([2f0256c](https://github.com/Vonage/vonage-dotnet-sdk/commit/2f0256c3345e6f7fb3701ed699b94fecea04da7d))
+- Attribution to @RabebOthmani for NI! ([2f0256c](https://github.com/Vonage/vonage-dotnet-sdk/commit/2f0256c3345e6f7fb3701ed699b94fecea04da7d))
 
 Full Changelog: [v2.2.2...v2.3.0](https://github.com/Vonage/vonage-dotnet-sdk/compare/v2.2.2...v2.3.0)
 
@@ -6692,53 +6280,13 @@ Full Changelog: [v2.2.2...v2.3.0](https://github.com/Vonage/vonage-dotnet-sdk/co
 
 ### Other
 
-- Switch to RSACng for .NET 4.6+
- ([70d409a](https://github.com/Vonage/vonage-dotnet-sdk/commit/70d409ac2af583bb3f33332b0e21a23d50340dd7))
-
-- Tag 3.0.0
- ([b31d3fc](https://github.com/Vonage/vonage-dotnet-sdk/commit/b31d3fcb92611c465c03e3cfd60d634131b7d8f8))
-
-- Remove support for configuration via web.config.
- ([24ee263](https://github.com/Vonage/vonage-dotnet-sdk/commit/24ee26355c240a14d4da4a232b831b296006070c))
-
-- Removing examples as they will be pushed to the community samples repo
- ([85e7adb](https://github.com/Vonage/vonage-dotnet-sdk/commit/85e7adb6581ebde1cda561c24212c5a9f119982b))
-
-- Move to VS2017
- ([faddc8b](https://github.com/Vonage/vonage-dotnet-sdk/commit/faddc8bef832b40d17d9eed38514968adef4ea7f))
-
-- Move unit tests to mstest
- ([542667f](https://github.com/Vonage/vonage-dotnet-sdk/commit/542667fb990ade31ca90e50d4be58697c4674678))
-
-- Instance client
- ([f10bebc](https://github.com/Vonage/vonage-dotnet-sdk/commit/f10bebcb18b9ca01cf8bee98bbbe12a44bc7c0d2))
-
-- Nuget prerelease 1
- ([de63c12](https://github.com/Vonage/vonage-dotnet-sdk/commit/de63c120c74a0fa42e80d72c8eebc8fd34531b01))
-
-- Update jose-jwt to 2.3.0
- ([42a50d2](https://github.com/Vonage/vonage-dotnet-sdk/commit/42a50d2892787e70ae112a0b79776daa76f02cc5))
-
-- Move to .NET Standard 2.0, update deps, release pre2. Closes #37
- ([97aae55](https://github.com/Vonage/vonage-dotnet-sdk/commit/97aae55608b75a08ebb3366892fb131210c048ea))
-
-- Bring back netstandard1.6 support; Remove unused System.Xml.* dependencies; netstandard2.0 should use Microsoft.Extensions.DependencyInjection v2.0
- ([961dddd](https://github.com/Vonage/vonage-dotnet-sdk/commit/961dddd470f4aaa68600ecb19430c8b2542fed10))
-
-- Pass credentials into SetUserAgent so when file config isn't being used the option to send app version is still available
- ([7eba9cb](https://github.com/Vonage/vonage-dotnet-sdk/commit/7eba9cb1e71df935fab2246db4180b5fa5cb44cd))
-
-- Back to keeping standard1.6
- ([660df22](https://github.com/Vonage/vonage-dotnet-sdk/commit/660df22fc4a1fbe64945059e0b28b6b643626069))
-
-- Bring back 1.6 ([e63e26d](https://github.com/Vonage/vonage-dotnet-sdk/commit/e63e26de0b90b7dfdecb751ad375ae5cdfcb0f1a))
+- Switch to RSACng for .NET 4.6+ ([70d409a](https://github.com/Vonage/vonage-dotnet-sdk/commit/70d409ac2af583bb3f33332b0e21a23d50340dd7))
 
 - Style improvements (#31)
 
 Changed Call API to Voice API and other stylistic improvements ([1ee98e8](https://github.com/Vonage/vonage-dotnet-sdk/commit/1ee98e82dba6b7209d1a2504d3b1aa774d30ca6a))
 
-- V2.2.2; Updated jose-jwt to 2.3.0 which is reported to address key loading issues.
- ([1e338b7](https://github.com/Vonage/vonage-dotnet-sdk/commit/1e338b7b7d2c924cad216c5369636656b6f091c2))
+- V2.2.2; Updated jose-jwt to 2.3.0 which is reported to address key loading issues. ([1e338b7](https://github.com/Vonage/vonage-dotnet-sdk/commit/1e338b7b7d2c924cad216c5369636656b6f091c2))
 
 Full Changelog: [v2.2.1...v2.2.2](https://github.com/Vonage/vonage-dotnet-sdk/compare/v2.2.1...v2.2.2)
 
@@ -6746,14 +6294,11 @@ Full Changelog: [v2.2.1...v2.2.2](https://github.com/Vonage/vonage-dotnet-sdk/co
 
 ### Other
 
-- Dependency updates
- ([1326374](https://github.com/Vonage/vonage-dotnet-sdk/commit/1326374f2ba7b5edee181d19b8d577a362d7a76b))
+- Dependency updates ([1326374](https://github.com/Vonage/vonage-dotnet-sdk/commit/1326374f2ba7b5edee181d19b8d577a362d7a76b))
 
-- Add link to separate examples repo in README
- ([e83278b](https://github.com/Vonage/vonage-dotnet-sdk/commit/e83278b791c1a16231be59a4d6f7feea9af51f8e))
+- Add link to separate examples repo in README ([e83278b](https://github.com/Vonage/vonage-dotnet-sdk/commit/e83278b791c1a16231be59a4d6f7feea9af51f8e))
 
-- Fixed NuGet dependencies
- ([6f6a3ed](https://github.com/Vonage/vonage-dotnet-sdk/commit/6f6a3ed881d8e4024e6e13f13381c26fdb22ad06))
+- Fixed NuGet dependencies ([6f6a3ed](https://github.com/Vonage/vonage-dotnet-sdk/commit/6f6a3ed881d8e4024e6e13f13381c26fdb22ad06))
 
 Full Changelog: [v2.2.0...v2.2.1](https://github.com/Vonage/vonage-dotnet-sdk/compare/v2.2.0...v2.2.1)
 
@@ -6761,11 +6306,9 @@ Full Changelog: [v2.2.0...v2.2.1](https://github.com/Vonage/vonage-dotnet-sdk/co
 
 ### Other
 
-- Syntax
- ([daaa215](https://github.com/Vonage/vonage-dotnet-sdk/commit/daaa2157a01a1bdc2ddf71680c61073fa7006d62))
+- Syntax ([daaa215](https://github.com/Vonage/vonage-dotnet-sdk/commit/daaa2157a01a1bdc2ddf71680c61073fa7006d62))
 
-- 2.2.0
- ([5b96307](https://github.com/Vonage/vonage-dotnet-sdk/commit/5b9630727ff1c245b2fa12aa69965752f60f7a58))
+- 2.2.0 ([5b96307](https://github.com/Vonage/vonage-dotnet-sdk/commit/5b9630727ff1c245b2fa12aa69965752f60f7a58))
 
 Full Changelog: [v2.2.0-rc2...v2.2.0](https://github.com/Vonage/vonage-dotnet-sdk/compare/v2.2.0-rc2...v2.2.0)
 
@@ -6773,11 +6316,9 @@ Full Changelog: [v2.2.0-rc2...v2.2.0](https://github.com/Vonage/vonage-dotnet-sd
 
 ### Other
 
-- Allow PKCS#8 formatted private keys; auth key parser logging
- ([094c9e0](https://github.com/Vonage/vonage-dotnet-sdk/commit/094c9e05c4f4504fba74f8fa8544d5330134bb65))
+- Allow PKCS#8 formatted private keys; auth key parser logging ([094c9e0](https://github.com/Vonage/vonage-dotnet-sdk/commit/094c9e05c4f4504fba74f8fa8544d5330134bb65))
 
-- 2.2.0-rc2
- ([fe462c5](https://github.com/Vonage/vonage-dotnet-sdk/commit/fe462c520f7e2f7a1937e7d0fa0fa22632ca7833))
+- 2.2.0-rc2 ([fe462c5](https://github.com/Vonage/vonage-dotnet-sdk/commit/fe462c520f7e2f7a1937e7d0fa0fa22632ca7833))
 
 Full Changelog: [v2.2.0-rc1...v2.2.0-rc2](https://github.com/Vonage/vonage-dotnet-sdk/compare/v2.2.0-rc1...v2.2.0-rc2)
 
@@ -6785,44 +6326,31 @@ Full Changelog: [v2.2.0-rc1...v2.2.0-rc2](https://github.com/Vonage/vonage-dotne
 
 ### Other
 
-- Support optional throttling (#19)
+- Support optional throttling (#19) ([df131cc](https://github.com/Vonage/vonage-dotnet-sdk/commit/df131cce7b3354ec8cf2bd30305339a7afdc6bd7))
 
- ([df131cc](https://github.com/Vonage/vonage-dotnet-sdk/commit/df131cce7b3354ec8cf2bd30305339a7afdc6bd7))
-
-- Prep for 2.2.0
- ([d410dc7](https://github.com/Vonage/vonage-dotnet-sdk/commit/d410dc759ebaf026cffc1a1c51481f4a0ce1c0d9))
+- Prep for 2.2.0 ([d410dc7](https://github.com/Vonage/vonage-dotnet-sdk/commit/d410dc759ebaf026cffc1a1c51481f4a0ce1c0d9))
 
 - Add nuget shield ([947cb0a](https://github.com/Vonage/vonage-dotnet-sdk/commit/947cb0a1bb8e4a0fe99eb329455bd765d8721100))
 
-- Initial support for signing requests; quick example of verifying signature
- ([b6f7634](https://github.com/Vonage/vonage-dotnet-sdk/commit/b6f763434139e258621476e49dc56e583c66acc3))
+- Initial support for signing requests; quick example of verifying signature ([b6f7634](https://github.com/Vonage/vonage-dotnet-sdk/commit/b6f763434139e258621476e49dc56e583c66acc3))
 
-- Sig verify refactoring
- ([f7c0f44](https://github.com/Vonage/vonage-dotnet-sdk/commit/f7c0f448f4950b5bba87c919852b089dbca56b9b))
+- Sig verify refactoring ([f7c0f44](https://github.com/Vonage/vonage-dotnet-sdk/commit/f7c0f448f4950b5bba87c919852b089dbca56b9b))
 
-- Config and request logging. Addresses the majority of #9
- ([4c8df8e](https://github.com/Vonage/vonage-dotnet-sdk/commit/4c8df8efbe4740105fcd3148aba51ce0bd2225b4))
+- Config and request logging. Addresses the majority of #9 ([4c8df8e](https://github.com/Vonage/vonage-dotnet-sdk/commit/4c8df8efbe4740105fcd3148aba51ce0bd2225b4))
 
-- Cleanup
- ([5a7787e](https://github.com/Vonage/vonage-dotnet-sdk/commit/5a7787e5b067dd3348504b89522a76b5fef77c0a))
+- Cleanup ([5a7787e](https://github.com/Vonage/vonage-dotnet-sdk/commit/5a7787e5b067dd3348504b89522a76b5fef77c0a))
 
-- Make account calls conform internally to the rest of the API
- ([67cddcc](https://github.com/Vonage/vonage-dotnet-sdk/commit/67cddcc1e7fdae30809a55d20ae69ff06e0d3475))
+- Make account calls conform internally to the rest of the API ([67cddcc](https://github.com/Vonage/vonage-dotnet-sdk/commit/67cddcc1e7fdae30809a55d20ae69ff06e0d3475))
 
-- Allow override of credentials per request. Closes #18
- ([667e9c4](https://github.com/Vonage/vonage-dotnet-sdk/commit/667e9c418999de9ae4f01ea550d99b2a795b005a))
+- Allow override of credentials per request. Closes #18 ([667e9c4](https://github.com/Vonage/vonage-dotnet-sdk/commit/667e9c418999de9ae4f01ea550d99b2a795b005a))
 
-- 🎉 2017! 🎉
- ([c87b890](https://github.com/Vonage/vonage-dotnet-sdk/commit/c87b890550c0afe4b71d851a244cacecd193abe8))
+- 🎉 2017! 🎉 ([c87b890](https://github.com/Vonage/vonage-dotnet-sdk/commit/c87b890550c0afe4b71d851a244cacecd193abe8))
 
-- Expose API request methods to allow custom API calls from library consumers
- ([fef75b5](https://github.com/Vonage/vonage-dotnet-sdk/commit/fef75b50fa45c251abf11adbe553031341b7023c))
+- Expose API request methods to allow custom API calls from library consumers ([fef75b5](https://github.com/Vonage/vonage-dotnet-sdk/commit/fef75b50fa45c251abf11adbe553031341b7023c))
 
-- Update documentation
- ([f107383](https://github.com/Vonage/vonage-dotnet-sdk/commit/f1073838a380a41dde342fa4a0e1940378114af7))
+- Update documentation ([f107383](https://github.com/Vonage/vonage-dotnet-sdk/commit/f1073838a380a41dde342fa4a0e1940378114af7))
 
-- Push 2.2.0-rc1
- ([c9943a8](https://github.com/Vonage/vonage-dotnet-sdk/commit/c9943a84bebce772bcafc84556f8bbb058d87ec9))
+- Push 2.2.0-rc1 ([c9943a8](https://github.com/Vonage/vonage-dotnet-sdk/commit/c9943a84bebce772bcafc84556f8bbb058d87ec9))
 
 Full Changelog: [v2.1.2...v2.2.0-rc1](https://github.com/Vonage/vonage-dotnet-sdk/compare/v2.1.2...v2.2.0-rc1)
 
@@ -6832,8 +6360,7 @@ Full Changelog: [v2.1.2...v2.2.0-rc1](https://github.com/Vonage/vonage-dotnet-sd
 
 - * Look for appsettings.json (netcore webapp convention)
 * Ensure XML config parser only looks for keyvalues inside appSettings and connectionStrings elements.
-* Gracefully ignore elements with key attribute but not value attribute.
- ([4e9ffc9](https://github.com/Vonage/vonage-dotnet-sdk/commit/4e9ffc924f651db249d445a5d59251c082e1208b))
+* Gracefully ignore elements with key attribute but not value attribute. ([4e9ffc9](https://github.com/Vonage/vonage-dotnet-sdk/commit/4e9ffc924f651db249d445a5d59251c082e1208b))
 
 Full Changelog: [v2.1.1...v2.1.2](https://github.com/Vonage/vonage-dotnet-sdk/compare/v2.1.1...v2.1.2)
 
@@ -6841,11 +6368,9 @@ Full Changelog: [v2.1.1...v2.1.2](https://github.com/Vonage/vonage-dotnet-sdk/co
 
 ### Other
 
-- Remove accidental writeline
- ([094cfe9](https://github.com/Vonage/vonage-dotnet-sdk/commit/094cfe9c2d6f94ba66536195b7ec4abfb128c998))
+- Remove accidental writeline ([094cfe9](https://github.com/Vonage/vonage-dotnet-sdk/commit/094cfe9c2d6f94ba66536195b7ec4abfb128c998))
 
-- 2.1.1 - look for legacy app.config convention of [exec process].exe.config
- ([6096405](https://github.com/Vonage/vonage-dotnet-sdk/commit/6096405315fcb988f11d81f8496d7fb02dd6d17a))
+- 2.1.1 - look for legacy app.config convention of [exec process].exe.config ([6096405](https://github.com/Vonage/vonage-dotnet-sdk/commit/6096405315fcb988f11d81f8496d7fb02dd6d17a))
 
 Full Changelog: [v2.1.0...v2.1.1](https://github.com/Vonage/vonage-dotnet-sdk/compare/v2.1.0...v2.1.1)
 
@@ -6853,17 +6378,13 @@ Full Changelog: [v2.1.0...v2.1.1](https://github.com/Vonage/vonage-dotnet-sdk/co
 
 ### Other
 
-- Read settings from web.config; fixes #14
- ([86a8544](https://github.com/Vonage/vonage-dotnet-sdk/commit/86a854413887ac4652aa2fce09ea051aba223153))
+- Read settings from web.config; fixes #14 ([86a8544](https://github.com/Vonage/vonage-dotnet-sdk/commit/86a854413887ac4652aa2fce09ea051aba223153))
 
-- Implement user-agent support. Fixes #10
- ([701b7b7](https://github.com/Vonage/vonage-dotnet-sdk/commit/701b7b714a3e619319603b70ffab1548ef208a4c))
+- Implement user-agent support. Fixes #10 ([701b7b7](https://github.com/Vonage/vonage-dotnet-sdk/commit/701b7b714a3e619319603b70ffab1548ef208a4c))
 
-- .NET Core web example
- ([0baa1e4](https://github.com/Vonage/vonage-dotnet-sdk/commit/0baa1e41dd7cd11b208a7d3d81c4440f9c85b90f))
+- .NET Core web example ([0baa1e4](https://github.com/Vonage/vonage-dotnet-sdk/commit/0baa1e41dd7cd11b208a7d3d81c4440f9c85b90f))
 
-- 2.1.0 version bump and doc changes
- ([7428b60](https://github.com/Vonage/vonage-dotnet-sdk/commit/7428b608bf742156411d4202c40e0978491e10bf))
+- 2.1.0 version bump and doc changes ([7428b60](https://github.com/Vonage/vonage-dotnet-sdk/commit/7428b608bf742156411d4202c40e0978491e10bf))
 
 Full Changelog: [v2.0.0...v2.1.0](https://github.com/Vonage/vonage-dotnet-sdk/compare/v2.0.0...v2.1.0)
 
@@ -6878,53 +6399,37 @@ Full Changelog: [v2.0.0...v2.1.0](https://github.com/Vonage/vonage-dotnet-sdk/co
 
 ### Other
 
-- Update gitignore
- ([13458cb](https://github.com/Vonage/vonage-dotnet-sdk/commit/13458cb10cbee72339937f69fc9aac434b8d44e6))
+- Update gitignore ([13458cb](https://github.com/Vonage/vonage-dotnet-sdk/commit/13458cb10cbee72339937f69fc9aac434b8d44e6))
 
-- NumberInsight basic + standard
- ([31a7a57](https://github.com/Vonage/vonage-dotnet-sdk/commit/31a7a5717f8ce9b75f5f3b743f7b67d95ec93a51))
+- NumberInsight basic + standard ([31a7a57](https://github.com/Vonage/vonage-dotnet-sdk/commit/31a7a5717f8ce9b75f5f3b743f7b67d95ec93a51))
 
-- Implement Verify Control call
- ([99ba720](https://github.com/Vonage/vonage-dotnet-sdk/commit/99ba7205b73538a1388252b79f21be48e3f7ad51))
+- Implement Verify Control call ([99ba720](https://github.com/Vonage/vonage-dotnet-sdk/commit/99ba7205b73538a1388252b79f21be48e3f7ad51))
 
-- Update README
- ([51faf8c](https://github.com/Vonage/vonage-dotnet-sdk/commit/51faf8ce00e4c6721fdd7e588e5fb0391c0e3792))
+- Update README ([51faf8c](https://github.com/Vonage/vonage-dotnet-sdk/commit/51faf8ce00e4c6721fdd7e588e5fb0391c0e3792))
 
-- Update README
- ([fb9307d](https://github.com/Vonage/vonage-dotnet-sdk/commit/fb9307d6da1a810ca6f5ee0649562f762b1c2248))
+- Update README ([fb9307d](https://github.com/Vonage/vonage-dotnet-sdk/commit/fb9307d6da1a810ca6f5ee0649562f762b1c2248))
 
-- Application API
- ([b1d1d71](https://github.com/Vonage/vonage-dotnet-sdk/commit/b1d1d71c773b9deefb32306855943e06013404f7))
+- Application API ([b1d1d71](https://github.com/Vonage/vonage-dotnet-sdk/commit/b1d1d71c773b9deefb32306855943e06013404f7))
 
-- Initial JWT support
- ([7bb116b](https://github.com/Vonage/vonage-dotnet-sdk/commit/7bb116b0dce5bd1b242d0c4a54238f193a417c19))
+- Initial JWT support ([7bb116b](https://github.com/Vonage/vonage-dotnet-sdk/commit/7bb116b0dce5bd1b242d0c4a54238f193a417c19))
 
-- Cleanup tests a bit; remove deprecated voice api; implement remainder of call-specific api calls
- ([3485e73](https://github.com/Vonage/vonage-dotnet-sdk/commit/3485e73ce51f559b0bdfa4842c69740f4e9bb367))
+- Cleanup tests a bit; remove deprecated voice api; implement remainder of call-specific api calls ([3485e73](https://github.com/Vonage/vonage-dotnet-sdk/commit/3485e73ce51f559b0bdfa4842c69740f4e9bb367))
 
-- Implement remainder of voice calls
- ([287747b](https://github.com/Vonage/vonage-dotnet-sdk/commit/287747b779af4e076d5c06b778eb9b9a82209fa9))
+- Implement remainder of voice calls ([287747b](https://github.com/Vonage/vonage-dotnet-sdk/commit/287747b779af4e076d5c06b778eb9b9a82209fa9))
 
-- Working on core port
- ([3ee603d](https://github.com/Vonage/vonage-dotnet-sdk/commit/3ee603da227dd4b6299664c6c91886dbdc4f5e4e))
+- Working on core port ([3ee603d](https://github.com/Vonage/vonage-dotnet-sdk/commit/3ee603da227dd4b6299664c6c91886dbdc4f5e4e))
 
-- Minor changes to tts sample
- ([6b2dd44](https://github.com/Vonage/vonage-dotnet-sdk/commit/6b2dd44f9a19ba8f96fafec2b03874aec3cfa873))
+- Minor changes to tts sample ([6b2dd44](https://github.com/Vonage/vonage-dotnet-sdk/commit/6b2dd44f9a19ba8f96fafec2b03874aec3cfa873))
 
-- Reworking tests, nuspec, project
- ([050792e](https://github.com/Vonage/vonage-dotnet-sdk/commit/050792eb8d7984560287904c2436bcbaccc7865b))
+- Reworking tests, nuspec, project ([050792e](https://github.com/Vonage/vonage-dotnet-sdk/commit/050792eb8d7984560287904c2436bcbaccc7865b))
 
-- Update readmes
- ([f7b3caa](https://github.com/Vonage/vonage-dotnet-sdk/commit/f7b3caa74fe0b08cc1747d557c5f9856915274a5))
+- Update readmes ([f7b3caa](https://github.com/Vonage/vonage-dotnet-sdk/commit/f7b3caa74fe0b08cc1747d557c5f9856915274a5))
 
-- Add note re: config file change
- ([fc6e5e5](https://github.com/Vonage/vonage-dotnet-sdk/commit/fc6e5e59bae61d88e4b3bdfef1ce9f52faa22d9e))
+- Add note re: config file change ([fc6e5e5](https://github.com/Vonage/vonage-dotnet-sdk/commit/fc6e5e59bae61d88e4b3bdfef1ce9f52faa22d9e))
 
-- Fix JWT generation (key import fail) on OSX/Linux
- ([e348b39](https://github.com/Vonage/vonage-dotnet-sdk/commit/e348b39a7bcb40c2d9534b2e3ff2b4a2665738c9))
+- Fix JWT generation (key import fail) on OSX/Linux ([e348b39](https://github.com/Vonage/vonage-dotnet-sdk/commit/e348b39a7bcb40c2d9534b2e3ff2b4a2665738c9))
 
-- Dependency marking for netstandard1.6; dep cleanup
- ([688298b](https://github.com/Vonage/vonage-dotnet-sdk/commit/688298b0327ac0aa20862ef7aa3d53badb5e0db2))
+- Dependency marking for netstandard1.6; dep cleanup ([688298b](https://github.com/Vonage/vonage-dotnet-sdk/commit/688298b0327ac0aa20862ef7aa3d53badb5e0db2))
 
 Full Changelog: [v1.0.0...v2.0.0](https://github.com/Vonage/vonage-dotnet-sdk/compare/v1.0.0...v2.0.0)
 
@@ -6939,8 +6444,7 @@ Implement SMS send ([956fa90](https://github.com/Vonage/vonage-dotnet-sdk/commit
 
 ### Other
 
-- Initial public release.
- ([9686632](https://github.com/Vonage/vonage-dotnet-sdk/commit/9686632cf46b6981519e16a4e56fd075078f1aa3))
+- Initial public release. ([9686632](https://github.com/Vonage/vonage-dotnet-sdk/commit/9686632cf46b6981519e16a4e56fd075078f1aa3))
 
 - Update SMS.cs ([1e36ed0](https://github.com/Vonage/vonage-dotnet-sdk/commit/1e36ed0a2e7c9e7e3fe03430c6c004cf3669bca9))
 
@@ -6948,61 +6452,42 @@ Implement SMS send ([956fa90](https://github.com/Vonage/vonage-dotnet-sdk/commit
 
 - Update ApiRequest.cs ([be7e509](https://github.com/Vonage/vonage-dotnet-sdk/commit/be7e50969bb86598b1440f00f3a96137f7a11366))
 
-- Minor cleanup
- ([0517349](https://github.com/Vonage/vonage-dotnet-sdk/commit/0517349171abb55dd39182ea22f4db64fe6a57ba))
+- Minor cleanup ([0517349](https://github.com/Vonage/vonage-dotnet-sdk/commit/0517349171abb55dd39182ea22f4db64fe6a57ba))
 
-- Add SMS type and response codes (thanks @DJFliX)
- ([9eae86e](https://github.com/Vonage/vonage-dotnet-sdk/commit/9eae86edce1dc6a8b7587ccb975e593344584151))
+- Add SMS type and response codes (thanks @DJFliX) ([9eae86e](https://github.com/Vonage/vonage-dotnet-sdk/commit/9eae86edce1dc6a8b7587ccb975e593344584151))
 
-- Starting unit and integration tests, bit of refactoring
- ([90fa677](https://github.com/Vonage/vonage-dotnet-sdk/commit/90fa6778a17667ffdef08f1ab0bed596a7875a15))
+- Starting unit and integration tests, bit of refactoring ([90fa677](https://github.com/Vonage/vonage-dotnet-sdk/commit/90fa6778a17667ffdef08f1ab0bed596a7875a15))
 
-- Move to 4.5.2
- ([e633514](https://github.com/Vonage/vonage-dotnet-sdk/commit/e633514c98321273cffe6241134bb7a296b6572e))
+- Move to 4.5.2 ([e633514](https://github.com/Vonage/vonage-dotnet-sdk/commit/e633514c98321273cffe6241134bb7a296b6572e))
 
-- Implement Number calls
- ([3b907d0](https://github.com/Vonage/vonage-dotnet-sdk/commit/3b907d0c04576bae91fe9a3d3b7fbec8afc8cb60))
+- Implement Number calls ([3b907d0](https://github.com/Vonage/vonage-dotnet-sdk/commit/3b907d0c04576bae91fe9a3d3b7fbec8afc8cb60))
 
-- Cleanup; sms test
- ([2de0c77](https://github.com/Vonage/vonage-dotnet-sdk/commit/2de0c77dbcd1de827b16f6b125d73e98345c1a09))
+- Cleanup; sms test ([2de0c77](https://github.com/Vonage/vonage-dotnet-sdk/commit/2de0c77dbcd1de827b16f6b125d73e98345c1a09))
 
-- Update sample configs
- ([c4f95b9](https://github.com/Vonage/vonage-dotnet-sdk/commit/c4f95b982f06e2aff628e9af73b2cab70d5a76dc))
+- Update sample configs ([c4f95b9](https://github.com/Vonage/vonage-dotnet-sdk/commit/c4f95b982f06e2aff628e9af73b2cab70d5a76dc))
 
-- Implement SMS inbound and receipt
- ([4fae9ac](https://github.com/Vonage/vonage-dotnet-sdk/commit/4fae9ac2bd831382839b9612e4568b2962771fdd))
+- Implement SMS inbound and receipt ([4fae9ac](https://github.com/Vonage/vonage-dotnet-sdk/commit/4fae9ac2bd831382839b9612e4568b2962771fdd))
 
-- Implement search
- ([7ec36d3](https://github.com/Vonage/vonage-dotnet-sdk/commit/7ec36d35d1e4a8722823f2a7595e2be29be6c9a7))
+- Implement search ([7ec36d3](https://github.com/Vonage/vonage-dotnet-sdk/commit/7ec36d35d1e4a8722823f2a7595e2be29be6c9a7))
 
-- Implement remainder of account calls
- ([cbe022a](https://github.com/Vonage/vonage-dotnet-sdk/commit/cbe022a7992939782526ac8c408a4e74b6020d77))
+- Implement remainder of account calls ([cbe022a](https://github.com/Vonage/vonage-dotnet-sdk/commit/cbe022a7992939782526ac8c408a4e74b6020d77))
 
-- Implement short code calls
- ([a97bee5](https://github.com/Vonage/vonage-dotnet-sdk/commit/a97bee5f6e92502869c36ed4c8e633d82efcc990))
+- Implement short code calls ([a97bee5](https://github.com/Vonage/vonage-dotnet-sdk/commit/a97bee5f6e92502869c36ed4c8e633d82efcc990))
 
-- Update packages - mainly for JSON.net 8
- ([aaa3878](https://github.com/Vonage/vonage-dotnet-sdk/commit/aaa3878ddef3414c29ad2ca768a6cc70941a79f6))
+- Update packages - mainly for JSON.net 8 ([aaa3878](https://github.com/Vonage/vonage-dotnet-sdk/commit/aaa3878ddef3414c29ad2ca768a6cc70941a79f6))
 
-- Implement voice call and TTS
- ([e5fbb05](https://github.com/Vonage/vonage-dotnet-sdk/commit/e5fbb05f7dd66fbcf3d10eeb20bc292b120d849d))
+- Implement voice call and TTS ([e5fbb05](https://github.com/Vonage/vonage-dotnet-sdk/commit/e5fbb05f7dd66fbcf3d10eeb20bc292b120d849d))
 
-- Prep for nuget release
- ([89cb66d](https://github.com/Vonage/vonage-dotnet-sdk/commit/89cb66dd2b6cd91ae6c6e14e5c2afb0a96013c8e))
+- Prep for nuget release ([89cb66d](https://github.com/Vonage/vonage-dotnet-sdk/commit/89cb66dd2b6cd91ae6c6e14e5c2afb0a96013c8e))
 
-- Minor API updates
- ([a068d67](https://github.com/Vonage/vonage-dotnet-sdk/commit/a068d674db37a2ae3a335eafb1ea1adf5f31a73d))
+- Minor API updates ([a068d67](https://github.com/Vonage/vonage-dotnet-sdk/commit/a068d674db37a2ae3a335eafb1ea1adf5f31a73d))
 
-- Rename SMS.SendSMS to SMS.Send
- ([489b800](https://github.com/Vonage/vonage-dotnet-sdk/commit/489b8005b680d6fb1e3c92efb29390051ff57bc6))
+- Rename SMS.SendSMS to SMS.Send ([489b800](https://github.com/Vonage/vonage-dotnet-sdk/commit/489b8005b680d6fb1e3c92efb29390051ff57bc6))
 
-- Update packages
- ([6e703f7](https://github.com/Vonage/vonage-dotnet-sdk/commit/6e703f7d7d4aa2c2fa48786a18aa986bfb772c0d))
+- Update packages ([6e703f7](https://github.com/Vonage/vonage-dotnet-sdk/commit/6e703f7d7d4aa2c2fa48786a18aa986bfb772c0d))
 
-- Minor nuget spec change
- ([f314bc3](https://github.com/Vonage/vonage-dotnet-sdk/commit/f314bc32d73b31abb36dcba2223a8aabadb21466))
+- Minor nuget spec change ([f314bc3](https://github.com/Vonage/vonage-dotnet-sdk/commit/f314bc32d73b31abb36dcba2223a8aabadb21466))
 
-- Support for 4.5.2-4.6.1; housekeeping
- ([a470e35](https://github.com/Vonage/vonage-dotnet-sdk/commit/a470e357a2561a1987c9f5120030d20ef4b66e49))
+- Support for 4.5.2-4.6.1; housekeeping ([a470e35](https://github.com/Vonage/vonage-dotnet-sdk/commit/a470e357a2561a1987c9f5120030d20ef4b66e49))
 
 
