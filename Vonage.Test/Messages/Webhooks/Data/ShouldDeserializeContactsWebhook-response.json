@@ -1,0 +1,51 @@
+{
+  "channel": "whatsapp",
+  "message_uuid": "52afe398-e31a-4362-8c42-beb0c3b1d098",
+  "to": "447700900000",
+  "from": "447700900001",
+  "timestamp": "2020-01-01T14:00:00.000Z",
+  "message_type": "contacts",
+  "contacts": [
+    {
+      "addresses": [
+        {
+          "street": "1 Main Street",
+          "type": "home",
+          "city": "London",
+          "state": "Greater London",
+          "postal_code": "N1 1AA",
+          "country": "United Kingdom",
+          "country_code": "GB"
+        }
+      ],
+      "birthday": "1990-01-01",
+      "emails": [
+        {
+          "email": "bob@example.com",
+          "type": "work"
+        }
+      ],
+      "name": {
+        "formatted_name": "Mr Bob John Smith Jr",
+        "first_name": "Bob",
+        "last_name": "Smith",
+        "middle_name": "John",
+        "prefix": "Mr",
+        "suffix": "Jr"
+      },
+      "phones": [
+        {
+          "phone": "16127779311",
+          "type": "home"
+        }
+      ],
+      "urls": [
+        {
+          "url": "https://example.com",
+          "type": "work"
+        }
+      ],
+      "origin": "contact_request"
+    }
+  ]
+}

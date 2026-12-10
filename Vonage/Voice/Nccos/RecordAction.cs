@@ -1,4 +1,5 @@
 ﻿#region
+using System.Collections.Generic;
 using System.Net.Http;
 using System.Runtime.Serialization;
 using Newtonsoft.Json;
@@ -139,5 +140,37 @@ public class RecordAction : NccoAction
         /// </summary>
         [JsonProperty("sentimentAnalysis", Order = 3)]
         public bool SentimentAnalysis { get; set; }
+
+        /// <summary>
+        ///     The transcription provider to use (Amazon or Deepgram). If not specified, the default Vonage engine is used.
+        ///     <see cref="SentimentAnalysis" /> is ignored with a provider; use the provider's sentiment option instead.
+        /// </summary>
+        [JsonProperty("provider", Order = 4)]
+        [JsonConverter(typeof(StringEnumConverter))]
+        public TranscriptionProvider? Provider { get; set; }
+
+        /// <summary>
+        ///     Provider-specific options. The available options depend on the selected <see cref="Provider" />, for example
+        ///     speaker_labels and sentiment for Amazon, or model, diarize and smart_format for Deepgram. Ignored without a
+        ///     provider.
+        /// </summary>
+        [JsonProperty("providerOptions", Order = 5)]
+        public Dictionary<string, object> ProviderOptions { get; set; }
+    }
+
+    /// <summary>
+    ///     Defines the provider to use for transcription.
+    /// </summary>
+    public enum TranscriptionProvider
+    {
+        /// <summary>
+        ///     Use Amazon Transcribe as the transcription provider.
+        /// </summary>
+        [EnumMember(Value = "amazon")] Amazon,
+
+        /// <summary>
+        ///     Use Deepgram as the transcription provider.
+        /// </summary>
+        [EnumMember(Value = "deepgram")] Deepgram,
     }
 }

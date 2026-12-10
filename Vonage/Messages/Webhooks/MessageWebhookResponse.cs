@@ -194,6 +194,13 @@ public class MessageWebhookResponse
     public UrlDetails? Video { get; set; }
 
     /// <summary>
+    ///     Contacts shared by the user in a WhatsApp contacts message.
+    /// </summary>
+    [JsonPropertyName("contacts")]
+    [JsonProperty("contacts")]
+    public List<ContactDetails> Contacts { get; set; }
+
+    /// <summary>
     ///     Information about the origin network.
     /// </summary>
     [JsonPropertyName("origin")]

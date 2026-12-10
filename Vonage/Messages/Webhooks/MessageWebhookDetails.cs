@@ -357,3 +357,159 @@ public record WhatsAppReferral(
     [property: JsonPropertyName("ctwa_clid")]
     [property: JsonProperty("ctwa_clid")]
     string ClickId);
+
+/// <summary>
+///     Represents a contact shared in a WhatsApp contacts message.
+/// </summary>
+public class ContactDetails
+{
+    /// <summary>
+    ///     The addresses of the contact.
+    /// </summary>
+    [JsonPropertyName("addresses")]
+    [JsonProperty("addresses")]
+    public List<ContactAddress> Addresses { get; set; }
+
+    /// <summary>
+    ///     The birthday of the contact.
+    /// </summary>
+    [JsonPropertyName("birthday")]
+    [JsonProperty("birthday")]
+    public string Birthday { get; set; }
+
+    /// <summary>
+    ///     The email addresses of the contact.
+    /// </summary>
+    [JsonPropertyName("emails")]
+    [JsonProperty("emails")]
+    public List<ContactEmail> Emails { get; set; }
+
+    /// <summary>
+    ///     The name of the contact.
+    /// </summary>
+    [JsonPropertyName("name")]
+    [JsonProperty("name")]
+    public ContactName Name { get; set; }
+
+    /// <summary>
+    ///     How the contact was shared: "contact_request" when the user tapped a REQUEST_CONTACT_INFO button, or "other".
+    /// </summary>
+    [JsonPropertyName("origin")]
+    [JsonProperty("origin")]
+    public string Origin { get; set; }
+
+    /// <summary>
+    ///     The phone numbers of the contact.
+    /// </summary>
+    [JsonPropertyName("phones")]
+    [JsonProperty("phones")]
+    public List<ContactPhone> Phones { get; set; }
+
+    /// <summary>
+    ///     The URLs of the contact.
+    /// </summary>
+    [JsonPropertyName("urls")]
+    [JsonProperty("urls")]
+    public List<ContactUrl> Urls { get; set; }
+}
+
+/// <summary>
+///     Represents an address of a shared contact.
+/// </summary>
+/// <param name="Street">The street.</param>
+/// <param name="Type">The type of address, "home" or "work".</param>
+/// <param name="City">The city.</param>
+/// <param name="State">The state.</param>
+/// <param name="PostalCode">The postal or zip code.</param>
+/// <param name="Country">The country.</param>
+/// <param name="CountryCode">The country code.</param>
+public record ContactAddress(
+    [property: JsonPropertyName("street")]
+    [property: JsonProperty("street")]
+    string Street,
+    [property: JsonPropertyName("type")]
+    [property: JsonProperty("type")]
+    string Type,
+    [property: JsonPropertyName("city")]
+    [property: JsonProperty("city")]
+    string City,
+    [property: JsonPropertyName("state")]
+    [property: JsonProperty("state")]
+    string State,
+    [property: JsonPropertyName("postal_code")]
+    [property: JsonProperty("postal_code")]
+    string PostalCode,
+    [property: JsonPropertyName("country")]
+    [property: JsonProperty("country")]
+    string Country,
+    [property: JsonPropertyName("country_code")]
+    [property: JsonProperty("country_code")]
+    string CountryCode);
+
+/// <summary>
+///     Represents an email address of a shared contact.
+/// </summary>
+/// <param name="Email">The email address.</param>
+/// <param name="Type">The type of email address, "home" or "work".</param>
+public record ContactEmail(
+    [property: JsonPropertyName("email")]
+    [property: JsonProperty("email")]
+    string Email,
+    [property: JsonPropertyName("type")]
+    [property: JsonProperty("type")]
+    string Type);
+
+/// <summary>
+///     Represents the name of a shared contact.
+/// </summary>
+/// <param name="FormattedName">The full name.</param>
+/// <param name="FirstName">The first name.</param>
+/// <param name="LastName">The last name.</param>
+/// <param name="MiddleName">The middle name.</param>
+/// <param name="Prefix">The prefix.</param>
+/// <param name="Suffix">The suffix.</param>
+public record ContactName(
+    [property: JsonPropertyName("formatted_name")]
+    [property: JsonProperty("formatted_name")]
+    string FormattedName,
+    [property: JsonPropertyName("first_name")]
+    [property: JsonProperty("first_name")]
+    string FirstName,
+    [property: JsonPropertyName("last_name")]
+    [property: JsonProperty("last_name")]
+    string LastName,
+    [property: JsonPropertyName("middle_name")]
+    [property: JsonProperty("middle_name")]
+    string MiddleName,
+    [property: JsonPropertyName("prefix")]
+    [property: JsonProperty("prefix")]
+    string Prefix,
+    [property: JsonPropertyName("suffix")]
+    [property: JsonProperty("suffix")]
+    string Suffix);
+
+/// <summary>
+///     Represents a phone number of a shared contact.
+/// </summary>
+/// <param name="Phone">The phone number.</param>
+/// <param name="Type">The type of phone number, "home" or "work".</param>
+public record ContactPhone(
+    [property: JsonPropertyName("phone")]
+    [property: JsonProperty("phone")]
+    string Phone,
+    [property: JsonPropertyName("type")]
+    [property: JsonProperty("type")]
+    string Type);
+
+/// <summary>
+///     Represents a URL of a shared contact.
+/// </summary>
+/// <param name="Url">The URL.</param>
+/// <param name="Type">The type of URL, "home" or "work".</param>
+public record ContactUrl(
+    [property: JsonPropertyName("url")]
+    [property: JsonProperty("url")]
+    string Url,
+    [property: JsonPropertyName("type")]
+    [property: JsonProperty("type")]
+    string Type);

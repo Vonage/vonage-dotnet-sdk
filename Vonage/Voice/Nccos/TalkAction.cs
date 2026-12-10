@@ -1,4 +1,5 @@
 ﻿#region
+using System;
 using System.Collections.Generic;
 using System.Runtime.Serialization;
 using Newtonsoft.Json;
@@ -18,19 +19,33 @@ public class TalkAction : NccoAction
     public enum TalkProvider
     {
         /// <summary>
-        ///     Use ElevenLabs as the text-to-speech provider.
+        ///     ElevenLabs is not supported by the Voice API.
         /// </summary>
-        [EnumMember(Value = "ElevenLabs")] ElevenLabs,
+        [Obsolete("ElevenLabs is not supported by the Voice API.")]
+        [EnumMember(Value = "ElevenLabs")]
+        ElevenLabs,
 
         /// <summary>
-        ///     Use Google as the text-to-speech provider.
+        ///     Use Google Cloud Text-to-Speech as the text-to-speech provider.
         /// </summary>
-        [EnumMember(Value = "Google")] Google,
+        [EnumMember(Value = "google")] Google,
+
+        /// <summary>
+        ///     The Voice API does not accept "Polly". Use <see cref="Amazon" /> for Amazon Polly.
+        /// </summary>
+        [Obsolete("The Voice API does not accept \"Polly\". Use Amazon for Amazon Polly.")]
+        [EnumMember(Value = "Polly")]
+        Polly,
 
         /// <summary>
         ///     Use Amazon Polly as the text-to-speech provider.
         /// </summary>
-        [EnumMember(Value = "Polly")] Polly,
+        [EnumMember(Value = "amazon")] Amazon,
+
+        /// <summary>
+        ///     Use Deepgram Aura as the text-to-speech provider.
+        /// </summary>
+        [EnumMember(Value = "deepgram")] Deepgram,
     }
 
     /// <inheritdoc />
@@ -100,15 +115,31 @@ public class TalkAction : NccoAction
     public string Text { get; set; }
 
     /// <summary>
-    ///     The text-to-speech provider to use (ElevenLabs, Google, or Polly). If not specified, the default Vonage TTS engine is used.
+    ///     The text-to-speech provider to use (Google, Amazon, or Deepgram). If not specified, the default Vonage TTS engine
+    ///     is used. Requires provider options, and cannot be combined with <see cref="Premium" />, <see cref="Style" />, or a
+    ///     <see cref="Language" /> other than en-US.
     /// </summary>
     [JsonProperty("provider", Order = 9)]
     [JsonConverter(typeof(StringEnumConverter))]
     public TalkProvider? Provider { get; set; }
 
     /// <summary>
-    ///     Provider-specific options as key-value pairs. The available options depend on the selected <see cref="Provider"/>.
+    ///     Provider-specific options with string values only. Use <see cref="ProviderSettings" /> for numbers, booleans, or
+    ///     nested objects.
     /// </summary>
-    [JsonProperty("providerOptions", Order = 10)]
+    [JsonIgnore]
+    [Obsolete("Use ProviderSettings, which also accepts numbers, booleans, and nested objects.")]
     public Dictionary<string, string> ProviderOptions { get; set; }
+
+    /// <summary>
+    ///     Provider-specific options. The available options depend on the selected <see cref="Provider" />, for example
+    ///     name, language_code and audio_config for Google, voice_id and engine for Amazon, or model and speed for Deepgram.
+    /// </summary>
+    [JsonIgnore]
+    public Dictionary<string, object> ProviderSettings { get; set; }
+
+#pragma warning disable CS0618
+    [JsonProperty("providerOptions", Order = 10)]
+    private object SerializedProviderOptions => (object) this.ProviderSettings ?? this.ProviderOptions;
+#pragma warning restore CS0618
 }
