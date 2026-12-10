@@ -1,0 +1,14 @@
+.github/workflows/release.yml
+  h_b0b759f4c5cf9e 11,41-45,47,49
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "2ea270d5ad85e12f6b8e8f703efbc6e29926f9ed",
+  "prompts": {},
+  "humans": {
+    "h_b0b759f4c5cf9e": {
+      "author": "Chris Tankersley <chris@ctankersley.com>"
+    }
+  }
+}
