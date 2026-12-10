@@ -142,6 +142,38 @@ public class SerializationTest
     [Theory]
     [InlineData(JsonSerializerType.Newtonsoft)]
     [InlineData(JsonSerializerType.SystemTextJson)]
+    public void ShouldDeserializeContactsWebhook(JsonSerializerType serializer) =>
+        Deserialize<MessageWebhookResponse>(ReadJson(), serializer)
+            .Should().BeEquivalentTo(new MessageWebhookResponse
+            {
+                Channel = "whatsapp",
+                MessageUuid = new Guid("52afe398-e31a-4362-8c42-beb0c3b1d098"),
+                To = "447700900000",
+                From = "447700900001",
+                Timestamp = DateTimeOffset.Parse("2020-01-01T14:00:00.000Z"),
+                MessageType = "contacts",
+                Contacts =
+                [
+                    new ContactDetails
+                    {
+                        Addresses =
+                        [
+                            new ContactAddress("1 Main Street", "home", "London", "Greater London", "N1 1AA",
+                                "United Kingdom", "GB"),
+                        ],
+                        Birthday = "1990-01-01",
+                        Emails = [new ContactEmail("bob@example.com", "work")],
+                        Name = new ContactName("Mr Bob John Smith Jr", "Bob", "Smith", "John", "Mr", "Jr"),
+                        Phones = [new ContactPhone("16127779311", "home")],
+                        Urls = [new ContactUrl("https://example.com", "work")],
+                        Origin = "contact_request",
+                    },
+                ],
+            });
+
+    [Theory]
+    [InlineData(JsonSerializerType.Newtonsoft)]
+    [InlineData(JsonSerializerType.SystemTextJson)]
     public void ShouldDeserializeStatus(JsonSerializerType serializer) =>
         Deserialize<MessageStatusResponse>(ReadJson(), serializer)
             .Should().BeEquivalentTo(new MessageStatusResponse
