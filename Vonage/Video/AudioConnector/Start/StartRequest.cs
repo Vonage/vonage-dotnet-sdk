@@ -90,9 +90,9 @@ public record WebSocket(
     /// <summary>
     ///     Selects which streams the WebSocket subscribes to.
     /// </summary>
-    [JsonConverter(typeof(EnumDescriptionJsonConverter<SubscritionModes>))]
+    [JsonConverter(typeof(EnumDescriptionJsonConverter<SubscriptionModes>))]
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingDefault)]
-    public SubscritionModes SubscriptionMode { get; init; }
+    public SubscriptionModes SubscriptionMode { get; init; }
 }
 
 /// <summary>
@@ -182,7 +182,7 @@ public enum SupportedAudioRates
 /// <summary>
 ///     Defines the supported WebSocket subscription modes.
 /// </summary>
-public enum SubscritionModes
+public enum SubscriptionModes
 {
     /// <summary>
     ///     Subscribes to the selected streams.

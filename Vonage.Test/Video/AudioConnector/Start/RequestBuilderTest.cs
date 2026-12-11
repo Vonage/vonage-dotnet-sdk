@@ -102,10 +102,10 @@ public class RequestBuilderTest
             .BeSuccess(rate);
 
     [Theory]
-    [InlineData(SubscritionModes.Selected)]
-    [InlineData(SubscritionModes.All)]
-    [InlineData(SubscritionModes.None)]
-    public void Build_ShouldSetSubscriptionMode(SubscritionModes mode) =>
+    [InlineData(SubscriptionModes.Selected)]
+    [InlineData(SubscriptionModes.All)]
+    [InlineData(SubscriptionModes.None)]
+    public void Build_ShouldSetSubscriptionMode(SubscriptionModes mode) =>
         this.BuildValidRequest()
             .WithSubscriptionMode(mode)
             .Create()
