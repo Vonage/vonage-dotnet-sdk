@@ -21,6 +21,7 @@
       "static_fields": {
         "call_id": "abc123"
       }
-    }
+    },
+    "subscriptionMode": "selected"
   }
 }
