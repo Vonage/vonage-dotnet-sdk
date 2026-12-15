@@ -1,0 +1,15 @@
+[
+  {
+    "action": "record",
+    "transcription": {
+      "language": "en-US",
+      "eventMethod": "POST",
+      "provider": "deepgram",
+      "providerOptions": {
+        "model": "nova-3",
+        "diarize": true,
+        "smart_format": true
+      }
+    }
+  }
+]

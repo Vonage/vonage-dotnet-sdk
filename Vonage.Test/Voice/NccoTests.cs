@@ -5,6 +5,7 @@ using System.Runtime.CompilerServices;
 using System.Text.RegularExpressions;
 using FluentAssertions;
 using Newtonsoft.Json;
+using Vonage.Common.Exceptions;
 using Vonage.Serialization;
 using Vonage.Test.Common;
 using Vonage.Voice;
@@ -92,6 +93,30 @@ public class NccoTests
                 AdvancedMachineDetectionProperties.MachineDetectionBehavior.Continue,
                 AdvancedMachineDetectionProperties.MachineDetectionMode.Detect, 45),
         });
+
+    [Fact]
+    public void TestConnectWithCallScreener() =>
+        VerifyNccoAction(this.helper.GetRequestJson(), new ConnectAction
+        {
+            Endpoint = new Endpoint[] {new PhoneEndpoint {Number = "447700900001"}},
+            AdvancedMachineDetection = new AdvancedMachineDetectionProperties(
+                AdvancedMachineDetectionProperties.MachineDetectionBehavior.Continue,
+                AdvancedMachineDetectionProperties.MachineDetectionMode.Default, 45, true),
+        });
+
+    [Theory]
+    [InlineData(AdvancedMachineDetectionProperties.MachineDetectionBehavior.Hangup,
+        AdvancedMachineDetectionProperties.MachineDetectionMode.Default)]
+    [InlineData(AdvancedMachineDetectionProperties.MachineDetectionBehavior.Continue,
+        AdvancedMachineDetectionProperties.MachineDetectionMode.Detect)]
+    public void CallScreener_ShouldThrow_GivenUnsupportedBehaviorOrMode(
+        AdvancedMachineDetectionProperties.MachineDetectionBehavior behavior,
+        AdvancedMachineDetectionProperties.MachineDetectionMode mode)
+    {
+        var act = () => new AdvancedMachineDetectionProperties(behavior, mode, 45, true);
+        act.Should().Throw<VonageException>()
+            .WithMessage("Call Screener requires the Continue behavior and the Default mode.");
+    }
 
     [Fact]
     public void TestConversation() =>
@@ -208,11 +233,44 @@ public class NccoTests
             Level = "0",
             Language = "en-US",
             Style = 0,
+#pragma warning disable CS0618
             Provider = TalkAction.TalkProvider.ElevenLabs,
             ProviderOptions = new Dictionary<string, string>
             {
                 {"test", "value"},
                 {"foo", "bar"},
+            },
+#pragma warning restore CS0618
+        });
+
+    [Fact]
+    public void TestTalkWithProviderSettings() =>
+        VerifyNccoAction(this.helper.GetRequestJson(), new TalkAction
+        {
+            Text = "Hello World",
+            Provider = TalkAction.TalkProvider.Google,
+            ProviderSettings = new Dictionary<string, object>
+            {
+                {"name", "en-US-Chirp3-HD-Charon"},
+                {"language_code", "en-US"},
+                {"audio_config", new Dictionary<string, object> {{"speaking_rate", 1.1}}},
+            },
+        });
+
+    [Fact]
+    public void TestRecordWithTranscriptionProvider() =>
+        VerifyNccoAction(this.helper.GetRequestJson(), new RecordAction
+        {
+            Transcription = new RecordAction.TranscriptionSettings
+            {
+                Language = "en-US",
+                Provider = RecordAction.TranscriptionProvider.Deepgram,
+                ProviderOptions = new Dictionary<string, object>
+                {
+                    {"model", "nova-3"},
+                    {"diarize", true},
+                    {"smart_format", true},
+                },
             },
         });
 

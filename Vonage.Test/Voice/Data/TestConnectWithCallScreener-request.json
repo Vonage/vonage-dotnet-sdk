@@ -1,0 +1,17 @@
+[
+  {
+    "action": "connect",
+    "endpoint": [
+      {
+        "number": "447700900001",
+        "type": "phone"
+      }
+    ],
+    "advanced_machine_detection": {
+      "behavior": "continue",
+      "mode": "default",
+      "beep_timeout": 45,
+      "call_screener": true
+    }
+  }
+]

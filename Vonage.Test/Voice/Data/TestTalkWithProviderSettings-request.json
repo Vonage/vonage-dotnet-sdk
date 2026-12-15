@@ -1,0 +1,14 @@
+[
+  {
+    "action": "talk",
+    "text": "Hello World",
+    "provider": "google",
+    "providerOptions": {
+      "name": "en-US-Chirp3-HD-Charon",
+      "language_code": "en-US",
+      "audio_config": {
+        "speaking_rate": 1.1
+      }
+    }
+  }
+]
