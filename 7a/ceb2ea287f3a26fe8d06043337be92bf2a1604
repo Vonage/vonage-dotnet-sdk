@@ -1,0 +1,14 @@
+Vonage/Voice/AdvancedMachineDetectionProperties.cs
+  h_b0b759f4c5cf9e 107,118-120
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "7aceb2ea287f3a26fe8d06043337be92bf2a1604",
+  "prompts": {},
+  "humans": {
+    "h_b0b759f4c5cf9e": {
+      "author": "Chris Tankersley <chris@ctankersley.com>"
+    }
+  }
+}
