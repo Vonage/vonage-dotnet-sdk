@@ -1,0 +1,16 @@
+Vonage.SourceGenerator.Test/Vonage.SourceGenerator.Test.csproj
+  h_b0b759f4c5cf9e 23
+Vonage.Test/Vonage.Test.csproj
+  h_b0b759f4c5cf9e 29
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "512d9b5fe21c8302e1616a3ceee1753aabb2ca0f",
+  "prompts": {},
+  "humans": {
+    "h_b0b759f4c5cf9e": {
+      "author": "Chris Tankersley <chris@ctankersley.com>"
+    }
+  }
+}
