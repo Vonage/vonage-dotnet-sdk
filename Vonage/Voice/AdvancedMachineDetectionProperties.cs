@@ -104,8 +104,7 @@ public record AdvancedMachineDetectionProperties
             throw new VonageException("Beep Timeout has a minimal value of 45, and a maximal value of 120.");
         }
 
-        if (callScreener &&
-            (behavior != MachineDetectionBehavior.Continue || mode != MachineDetectionMode.Default))
+        if (callScreener && !SupportsCallScreener(behavior, mode))
         {
             throw new VonageException("Call Screener requires the Continue behavior and the Default mode.");
         }
@@ -115,6 +114,9 @@ public record AdvancedMachineDetectionProperties
         this.BeepTimeout = beepTimeout;
         this.CallScreener = callScreener;
     }
+
+    private static bool SupportsCallScreener(MachineDetectionBehavior behavior, MachineDetectionMode mode) =>
+        behavior == MachineDetectionBehavior.Continue && mode == MachineDetectionMode.Default;
 
     /// <summary>
     ///     Maximum time in seconds Vonage should wait for a machine beep to be detected. A machine event
