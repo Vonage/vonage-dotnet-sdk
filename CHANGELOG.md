@@ -1,4 +1,29 @@
 # Changelog
+## [v8.37.0](https://github.com/Vonage/vonage-dotnet-sdk/releases/tag/v8.37.0) (2026-12-15)
+
+### Bug Fixes
+
+- Bump Microsoft.NET.Test.Sdk to 18.7.1 (CVE-2026-105544) ([512d9b5](https://github.com/Vonage/vonage-dotnet-sdk/commit/512d9b5fe21c8302e1616a3ceee1753aabb2ca0f))
+
+
+### Features
+
+- Add call screener, provider options and WhatsApp contacts ([12ead05](https://github.com/Vonage/vonage-dotnet-sdk/commit/12ead05feb1c1bb505bbb7c587cbe1fb679f0afa))
+
+
+### Merges
+
+- Merge pull request #649 from Vonage/DEVX-11818-voice-whatsapp-updates
+
+feat: add call screener, provider options and WhatsApp contacts ([46994da](https://github.com/Vonage/vonage-dotnet-sdk/commit/46994da619829f45858e48bf4465e2c4c57e1704))
+
+
+### Refactoring
+
+- Extract call screener check ([7aceb2e](https://github.com/Vonage/vonage-dotnet-sdk/commit/7aceb2ea287f3a26fe8d06043337be92bf2a1604))
+
+Full Changelog: [v8.36.0...v8.37.0](https://github.com/Vonage/vonage-dotnet-sdk/compare/v8.36.0...v8.37.0)
+
 ## [v8.36.0](https://github.com/Vonage/vonage-dotnet-sdk/releases/tag/v8.36.0) (2026-12-10)
 
 ### Documentation
