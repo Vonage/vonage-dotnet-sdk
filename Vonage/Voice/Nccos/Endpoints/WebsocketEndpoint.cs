@@ -40,9 +40,9 @@ public class WebsocketEndpoint : Endpoint
 ///     Optional configuration defining how the Authorization HTTP header is set in the WebSocket opening handshake.
 /// </summary>
 /// <param name="Type">
-///     Defines the authorization mode: * vonage – the Voice API includes the same JWT used for signed
+///     Defines the authorization mode: * vonage - the Voice API includes the same JWT used for signed
 ///     webhooks in the Authorization header ("Bearer
-///     <JWT>"). * custom – a developer-supplied Authorization header value is sent verbatim.
+///     <JWT>"). * custom - a developer-supplied Authorization header value is sent verbatim.
 /// </param>
 /// <param name="Value">
 ///     Required only when authorization.type = "custom". The raw header value to include, e.g. "Bearer
