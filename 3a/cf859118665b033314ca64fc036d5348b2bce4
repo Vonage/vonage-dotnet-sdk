@@ -1,0 +1,16 @@
+CHANGELOG.md
+  h_b0b759f4c5cf9e 2-26
+Vonage/Vonage.csproj
+  h_b0b759f4c5cf9e 15,18
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "3acf859118665b033314ca64fc036d5348b2bce4",
+  "prompts": {},
+  "humans": {
+    "h_b0b759f4c5cf9e": {
+      "author": "Chris Tankersley <chris@ctankersley.com>"
+    }
+  }
+}
