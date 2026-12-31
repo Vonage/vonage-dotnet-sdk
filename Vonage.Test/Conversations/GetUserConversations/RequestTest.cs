@@ -24,6 +24,8 @@ public class RequestTest
         "/v1/users/US-123/conversations?page_size=10&order=asc&order_by=other")]
     [InlineData(null, null, null, "2023-12-18T09:56:08.152Z", false, null,
         "/v1/users/US-123/conversations?page_size=10&order=asc&order_by=created&date_start=2023-12-18T09%3A56%3A08Z")]
+    [InlineData(null, null, null, "2023-12-18T11:56:08+02:00", false, null,
+        "/v1/users/US-123/conversations?page_size=10&order=asc&order_by=created&date_start=2023-12-18T09%3A56%3A08Z")]
     [InlineData(null, null, null, null, true, null,
         "/v1/users/US-123/conversations?page_size=10&order=asc&order_by=created&include_custom_data=true")]
     [InlineData(null, null, null, null, false, State.Invited,

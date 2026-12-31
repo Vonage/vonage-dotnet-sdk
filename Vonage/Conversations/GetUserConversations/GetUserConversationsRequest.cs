@@ -79,7 +79,8 @@ public readonly struct GetUserConversationsRequest : IVonageRequest
             {"order_by", this.OrderBy},
         };
         this.StartDate.IfSome(value =>
-            parameters.Add("date_start", value.ToString(ExpectedDateFormat, CultureInfo.InvariantCulture)));
+            parameters.Add("date_start",
+                value.ToUniversalTime().ToString(ExpectedDateFormat, CultureInfo.InvariantCulture)));
         if (this.IncludeCustomData)
         {
             parameters.Add("include_custom_data", "true");
