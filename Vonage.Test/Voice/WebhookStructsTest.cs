@@ -85,6 +85,7 @@ public class WebhookStructsTest
             Uuid = Uuid,
             ConversationUuid = ConversationId,
             Status = "machine",
+            SubState = "beep_start",
             Direction = Direction.outbound,
             TimeStamp = StandardTimestamp,
         };

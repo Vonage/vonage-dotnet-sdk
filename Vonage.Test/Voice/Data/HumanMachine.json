@@ -4,6 +4,7 @@
   "call_uuid": "aaaaaaaa-bbbb-cccc-dddd-0123456789ab",
   "conversation_uuid": "CON-aaaaaaaa-bbbb-cccc-dddd-0123456789ab",
   "status": "machine",
+  "sub_state": "beep_start",
   "direction": "outbound",
   "timestamp": "2020-01-01T12:00:00.000Z"
 }
