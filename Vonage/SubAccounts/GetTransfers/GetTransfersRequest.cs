@@ -68,8 +68,8 @@ public readonly partial struct GetTransfersRequest : IVonageRequest
 
     private Dictionary<string, string> GetQueryStringParameters()
     {
-        var parameters = new Dictionary<string, string> {{"start_date", this.StartDate.ToString(DateFormat)}};
-        this.EndDate.IfSome(value => parameters.Add("end_date", value.ToString(DateFormat)));
+        var parameters = new Dictionary<string, string> {{"start_date", this.StartDate.ToUniversalTime().ToString(DateFormat)}};
+        this.EndDate.IfSome(value => parameters.Add("end_date", value.ToUniversalTime().ToString(DateFormat)));
         this.SubAccountKey.IfSome(value => parameters.Add("subaccount", value));
         return parameters;
     }

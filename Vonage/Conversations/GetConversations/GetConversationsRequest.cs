@@ -61,9 +61,11 @@ public readonly struct GetConversationsRequest : IVonageRequest
             {"order", this.Order.AsString(EnumFormat.Description)},
         };
         this.StartDate.IfSome(value =>
-            parameters.Add("date_start", value.ToString(ExpectedDateFormat, CultureInfo.InvariantCulture)));
+            parameters.Add("date_start",
+                value.ToUniversalTime().ToString(ExpectedDateFormat, CultureInfo.InvariantCulture)));
         this.EndDate.IfSome(value =>
-            parameters.Add("date_end", value.ToString(ExpectedDateFormat, CultureInfo.InvariantCulture)));
+            parameters.Add("date_end",
+                value.ToUniversalTime().ToString(ExpectedDateFormat, CultureInfo.InvariantCulture)));
         this.Cursor.IfSome(value => parameters.Add("cursor", value));
         return parameters;
     }
